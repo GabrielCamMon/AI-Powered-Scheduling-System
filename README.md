@@ -1,6 +1,7 @@
 # AI-Powered Employee Scheduling System
 
 ## Overview
+![image](https://github.com/user-attachments/assets/d586750a-8e4f-43a0-8fcf-a475e7b4254c)
 
 This repository contains the source code for an **AI-powered, super scalable, reliable, secure, and cost-effective employee scheduling system**. The solution utilizes **Google AI** to automate and optimize employee scheduling, balancing business demand, employee availability, and labor laws, while ensuring efficiency and cost savings.
 
