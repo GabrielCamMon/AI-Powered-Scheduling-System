@@ -2,117 +2,115 @@
 
 import chainlit as cl
 from chainlit.types import ThreadDict
-from models.schema import EmployeeScheduleSchema
 from agent import setup_agent
-from utils import (
-    parse_business_hours,
-    parse_staff_requirement,
-    parse_employee_details,
-    create_default_schedule
-)
+from models.schema import OnboardingData, EmployeeDetails
+from parsers import parsers
 from pydantic import ValidationError
-
+from langchain_core.messages.human import HumanMessage
+import uuid
+import asyncio
 # Initialize the agent
 graph = setup_agent()
 
+
+thread_id = str(uuid.uuid4())
+
+config = {
+    "thread_id": thread_id,
+}
+
+
 @cl.on_chat_start
 async def on_chat_start():
-    cl.user_session.set("state", {"messages": [], "employer_info": {}})
-    cl.user_session.set("stage", "ask_business_hours")
-    await cl.Message("Welcome to the Employee Scheduling System setup! Let's get started.").send()
+    await cl.Message(content="Welcome to the Employee Scheduling System setup! Let's get started. Please provide the business hours, staff requirement, and the first employee's details.").send()
+    cl.user_session.set("state", {"messages": [], "onboarding_data": OnboardingData().dict()})
+    cl.user_session.set("awaiting_confirmation", False)
 
 @cl.on_message
 async def main(message: cl.Message):
     state = cl.user_session.get("state")
-    stage = cl.user_session.get("stage")
-    
-    if stage == "ask_business_hours":
+    onboarding_data = OnboardingData(**state.get("onboarding_data", {}))
+    previous_onboarding_data = onboarding_data.model_copy(deep=True)
+    user_input = message.content
+
+    # Append user's message to messages in state
+    messages = state.get('messages', [])
+    messages.append({'role': 'user', 'content': user_input})
+    state['messages'] = messages
+
+    parsing_successful = False
+
+    # Define an async function to run parser.invoke in a thread
+    async def parse_with_parser(parser_name, user_input):
         try:
-            business_info = parse_business_hours(message.content)
-            state["employer_info"].update(business_info)
-            cl.user_session.set("state", state)
-            cl.user_session.set("stage", "ask_staff_requirement")
-            await cl.Message(
-                f"OK, your business is open {business_info['days']} from {business_info['opening_time']} to {business_info['closing_time']}. "
-                "How many staff do you need per shift?"
-            ).send()
+            # Run the blocking invoke method in a separate thread
+            result = await asyncio.to_thread(parsers[parser_name].invoke, {"query": user_input})
+            if result and any(result.dict().values()):
+                return (parser_name, result)
         except ValidationError:
-            await cl.Message(
-                "I couldn't understand your business hours. Please provide them in the format: 'My business is open [Days] between [Opening Time]-[Closing Time]'."
-            ).send()
-    
-    elif stage == "ask_staff_requirement":
-        try:
-            staff_info = parse_staff_requirement(message.content)
-            staff_required = staff_info["staff_per_shift"]
-            state["employer_info"]["staff_per_shift"] = staff_required
-            cl.user_session.set("state", state)
-            cl.user_session.set("stage", "confirm_setup")
-            # Create default schedule
-            schedule = create_default_schedule(staff_required)
-            state["schedule"] = schedule.dict()
-            cl.user_session.set("state", state)
-            await cl.Message(
-                f"Perfect. I have set up {staff_required} staff for each shift. Let's add your first employee."
-            ).send()
-            cl.user_session.set("stage", "add_employee")
-            await cl.Message(
-                "Please provide the details of your first employee (e.g., 'John Doe, Manager, Available')."
-            ).send()
-        except ValidationError:
-            await cl.Message(
-                "I couldn't understand the number of staff required. Please enter a valid number."
-            ).send()
-    
-    elif stage == "add_employee":
-        try:
-            employee_info = parse_employee_details(message.content)
-            employee = employee_info
-            if "employees" not in state["employer_info"]:
-                state["employer_info"]["employees"] = []
-            state["employer_info"]["employees"].append(employee)
-            cl.user_session.set("state", state)
-            await cl.Message(f"Added employee: {employee['name']}, Role: {employee['role']}, Availability: {employee['availability']}.").send()
-            cl.user_session.set("stage", "ask_add_another_employee")
-            await cl.Message(
-                "Would you like to add another employee? (yes/no)"
-            ).send()
-        except ValidationError:
-            await cl.Message(
-                "I couldn't understand the employee details. Please provide them in the format: 'Name, Role, Availability'."
-            ).send()
-    
-    elif stage == "ask_add_another_employee":
-        response = message.content.strip().lower()
-        if response in ["yes", "y"]:
-            cl.user_session.set("stage", "add_employee")
-            await cl.Message(
-                "Please provide the details of the next employee (e.g., 'Jane Smith, Chef, Maybe')."
-            ).send()
-        elif response in ["no", "n"]:
-            cl.user_session.set("stage", "completed")
-            # Here you can process the collected data or save it to a database
-            await cl.Message("Great! Your employee scheduling system has been set up successfully.").send()
-            await cl.Message("Here's a summary of your setup:").send() 
-            try:
-                schedule = EmployeeScheduleSchema(**state["schedule"])
-                await cl.Message(schedule.json(indent=2)).send()
-                await cl.Message(f"Employees:\n" + "\n".join([f"- {e['name']}, {e['role']}, {e['availability']}" for e in state["employer_info"]["employees"]])).send()
-            except ValidationError:
-                await cl.Message("There was an error in setting up the schedule.").send()
-        else:
-            await cl.Message("Please respond with 'yes' or 'no'. Would you like to add another employee?").send()
-    
-    elif stage == "completed":
-        await cl.Message("Your onboarding is already completed. If you need to make changes, please restart the setup.").send()
-    
+            pass
+        return (parser_name, None)
+
+    # Create parsing tasks for all parsers
+    parsing_tasks = [
+        parse_with_parser("business_hours", user_input),
+        parse_with_parser("staff_requirement", user_input),
+        parse_with_parser("employee_details", user_input),
+    ]
+
+    # Run all parsing tasks concurrently
+    parsing_results = await asyncio.gather(*parsing_tasks)
+
+    # Process parsing results
+    for parser_name, result in parsing_results:
+        if result:
+            parsing_successful = True
+            if parser_name == "business_hours":
+                for field, value in result.dict().items():
+                    if value:
+                        setattr(onboarding_data.business_hours, field, value)
+            elif parser_name == "staff_requirement":
+                if result.staff_per_shift is not None:
+                    onboarding_data.staff_requirement.staff_per_shift = result.staff_per_shift
+            elif parser_name == "employee_details":
+                employee = EmployeeDetails(**result.dict())
+                onboarding_data.employees.append(employee)
+
+    # Update the state with new onboarding data
+    state["previous_onboarding_data"] = previous_onboarding_data.dict()
+    state["onboarding_data"] = onboarding_data.dict()
+    cl.user_session.set("state", state)
+
+    # Invoke the graph
+    result = await graph.ainvoke(state, config)
+
+    # Update state with result
+    messages = result.get('messages', [])
+    state['messages'] = messages
+    onboarding_data = OnboardingData(**result.get('onboarding_data', {}))
+    state['onboarding_data'] = onboarding_data.dict()
+    cl.user_session.set('state', state)
+
+    # Find the last assistant message
+    assistant_messages = [msg for msg in messages if not isinstance(msg, HumanMessage)]
+    if assistant_messages:
+        assistant_message = assistant_messages[-1].content # AIMessage
+        await cl.Message(content=assistant_message).send()
+
+    # Check if onboarding is complete
+    if result.get('onboarding_complete'):
+        await cl.Message(content="Thank you! Your onboarding is complete.").send()
+        # Proceed to save data or next steps
+
+        # TODO: send to db or something
     else:
-        await cl.Message("I'm not sure how to help with that. Please follow the onboarding steps.").send()
+        # Continue the conversation
+        pass
 
 @cl.on_chat_end
-def on_chat_end():
+async def on_chat_end():
     print("The user disconnected!")
 
 @cl.on_stop
-def on_stop():
+async def on_stop():
     print("The user wants to stop the task!")
