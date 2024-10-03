@@ -1,0 +1,9 @@
+langserve[all]==0.3.0
+# langchain-cli==0.0.31
+google-api-python-client==2.147.0
+google-cloud-aiplatform==1.69.0
+langchain-google-vertexai==2.0.3
+langchain-google-genai==2.0.0
+chainlit==1.2.0
+langgraph
+langchain-community
