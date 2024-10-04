@@ -42,7 +42,7 @@ class Step(Base):
     type = Column(String, nullable=False)
     threadId = Column(String, ForeignKey('threads.id'))
     parentId = Column(String, ForeignKey('steps.id'))
-    disableFeedback = Column(Boolean, nullable=False)
+    disableFeedback = Column(Boolean, nullable=True)
     streaming = Column(Boolean, nullable=False)
     waitForAnswer = Column(Boolean)
     isError = Column(Boolean)

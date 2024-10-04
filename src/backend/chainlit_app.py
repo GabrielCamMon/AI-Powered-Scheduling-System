@@ -61,11 +61,12 @@ async def main(message: cl.Message):
     ]
 
     # Run all parsing tasks concurrently
-    parsing_results = await asyncio.gather(*parsing_tasks)
+    parsing_results = await asyncio.gather(*parsing_tasks, return_exceptions=True)
+    parsing_successful = False
 
     # Process parsing results
     for parser_name, result in parsing_results:
-        if result:
+        if result not in (None, Exception()):
             parsing_successful = True
             if parser_name == "business_hours":
                 for field, value in result.dict().items():
