@@ -43,3 +43,64 @@ class OnboardingData(BaseModel):
                 if not employee.availability:
                     missing.append(f'employees[{i}].availability')
         return missing
+
+
+
+class PersistedUser(BaseModel):
+    id: str
+    identifier: str
+    metadata: dict
+    createdAt: str
+
+class PersistedThread(BaseModel):
+    id: str
+    createdAt: str
+    name: str
+    userId: str
+    userIdentifier: str
+    tags: Optional[dict] = None
+    metadata: dict
+
+class PersistedStep(BaseModel):
+    id: str
+    name: str
+    type: str
+    threadId: str
+    parentId: Optional[str] = None
+    disableFeedback: bool
+    streaming: bool
+    waitForAnswer: Optional[bool] = None
+    isError: Optional[bool] = None
+    metadata: Optional[dict] = None
+    tags: Optional[dict] = None
+    input: Optional[str] = None
+    output: Optional[str] = None
+    createdAt: Optional[str] = None
+    start: Optional[str] = None
+    end: Optional[str] = None
+    generation: Optional[dict] = None
+    showInput: Optional[str] = None
+    language: Optional[str] = None
+    indent: Optional[int] = None
+
+class PersistedElement(BaseModel):
+    id: str
+    threadId: str
+    type: str
+    url: Optional[str] = None
+    chainlitKey: Optional[str] = None
+    name: str
+    display: Optional[str] = None
+    objectKey: Optional[str] = None
+    size: Optional[str] = None
+    page: Optional[int] = None
+    language: Optional[str] = None
+    forId: Optional[str] = None
+    mime: Optional[str] = None
+
+class PersistedFeedback(BaseModel):
+    id: str
+    forId: str
+    threadId: str
+    value: int
+    comment: Optional[str] = None
