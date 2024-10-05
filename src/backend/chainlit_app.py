@@ -7,6 +7,8 @@ from models.schema import OnboardingData, EmployeeDetails
 from parsers import parsers
 from pydantic import ValidationError
 from langchain_core.messages.human import HumanMessage
+import chainlit.data as cl_data
+from cl_data_persistence import SQLiteDataLayer
 import uuid
 import asyncio
 # Initialize the agent
@@ -59,11 +61,12 @@ async def main(message: cl.Message):
     ]
 
     # Run all parsing tasks concurrently
-    parsing_results = await asyncio.gather(*parsing_tasks)
+    parsing_results = await asyncio.gather(*parsing_tasks, return_exceptions=True)
+    parsing_successful = False
 
     # Process parsing results
     for parser_name, result in parsing_results:
-        if result:
+        if result not in (None, Exception()):
             parsing_successful = True
             if parser_name == "business_hours":
                 for field, value in result.dict().items():
@@ -114,3 +117,8 @@ async def on_chat_end():
 @cl.on_stop
 async def on_stop():
     print("The user wants to stop the task!")
+
+
+
+# Initialize the custom data layer
+cl_data._data_layer = SQLiteDataLayer()
