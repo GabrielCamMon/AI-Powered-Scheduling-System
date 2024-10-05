@@ -106,7 +106,7 @@ const EmployeeForm = () => {
                 slotProps={{
                   input: {
                     style: {
-                      backgroundColor: "#f0f0f0", // Fundo cinza
+                      backgroundColor: "#f0f0f0",
                     },
                   },
                 }}
@@ -123,7 +123,7 @@ const EmployeeForm = () => {
                 slotProps={{
                   input: {
                     style: {
-                      backgroundColor: "#f0f0f0", // Fundo cinza
+                      backgroundColor: "#f0f0f0",
                     },
                   },
                 }}
@@ -144,7 +144,7 @@ const EmployeeForm = () => {
                   },
                   input: {
                     style: {
-                      backgroundColor: "#f0f0f0", // Fundo cinza
+                      backgroundColor: "#f0f0f0",
                     },
                   },
                 }}
@@ -161,7 +161,7 @@ const EmployeeForm = () => {
                 slotProps={{
                   input: {
                     style: {
-                      backgroundColor: "#f0f0f0", // Fundo cinza
+                      backgroundColor: "#f0f0f0",
                     },
                   },
                 }}
