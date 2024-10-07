@@ -4,8 +4,12 @@ import os
 import firebase_admin
 from firebase_admin import credentials, firestore
 from chainlit.utils import mount_chainlit
-from models.dbModels import Employee, Employer, Schedule  # Import models here
+from models.dbModels import Employee, Employer, Schedule, PredictedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability  # Import models here
 from pathlib import Path
+from datetime import datetime, timezone, timedelta
+import uuid
+import random
+
 # Check that there's an API key for Gemini, else raise an error
 if not os.getenv("GEMINI_API_KEY"):
     raise ValueError("GEMINI_API_KEY is not set, get one at https://ai.google.dev/")
@@ -84,11 +88,8 @@ async def update_schedule(schedule_id: str, schedule: Schedule):
     return schedule
 
 
-from models.dbModels import Schedule
-import uuid
-
 # Schedule Generation Endpoint
-@app.post("/generate-schedule", response_model=Schedule)
+@app.post("/generate-schedule", response_model=PredictedSchedule)
 async def generate_schedule(schedule: Schedule):
     # Here you would implement the logic to generate a schedule
     # This function now takes a Schedule object as input
@@ -102,12 +103,46 @@ async def generate_schedule(schedule: Schedule):
     
     # Save the generated schedule to the database
     doc_ref = db.collection('Schedules').document(schedule.schedule_id)
-    doc_ref.set(schedule.model_dump())
 
     # save the predicted schedule to the database
-    # todo
     
-    return schedule
+
+    # Generate a dummy generated schedule for 2 weeks ahead
+    start_date = datetime.now(timezone.utc)
+    end_date = start_date + timedelta(days=14)
+    
+    # Create dummy employee schedules
+    employee_schedules = []
+    for i in range(3):  # Assuming 3 employees for this example
+        weekly_shifts = []
+        for week in range(2):  # 2 weeks
+            availabilities = []
+            for day in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]:
+                shift_availability = [random.choice([True, False]) for _ in range(3)]  # 3 shifts per day
+                availabilities.append(Availability(day=day, shift_availability=shift_availability))
+            
+            weekly_shifts.append(WeeklyAvailability(
+                time_range=TimeRange(
+                    start_time=start_date + timedelta(weeks=week),
+                    end_time=start_date + timedelta(weeks=week+1),
+                    start_date=start_date + timedelta(weeks=week),
+                    end_date=start_date + timedelta(weeks=week+1)
+                ),
+                availabilities=availabilities
+            ))
+        
+        employee_schedules.append(EmployeeSchedule(
+            employee_id=f"E{i+1}",
+            weekly_shifts=weekly_shifts
+        ))
+    
+    predicted_schedule = PredictedSchedule(
+        employer_id=schedule.employer_id,
+        schedule_id=schedule.schedule_id,
+        employee_schedules=employee_schedules
+    )
+    
+    return predicted_schedule
 
 
 # Main function to run the app
