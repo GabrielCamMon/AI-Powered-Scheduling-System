@@ -1,23 +1,19 @@
 {
   "en": {
-    "onboarding": {
-      
-    },
-    "addemployees": {
-
-    },
-    "employees": {
-
-    },
-    "schedule": {
-
-    },
-    "employeeprofile": {
-
-    },
-    "notfound": {
-      
-    }
+      "log_in": "Log in",
+      "onboarding": "Onboarding",
+      "message_ai": "Message AI",
+      "add_employee": "Add employee",
+      "name": "Name",
+      "email": "Email",
+      "address": "Address",
+      "date_of_birth": "Date of Birth",
+      "emergency_contact": "In case of emergency contact",
+      "manage_your_employees": "Manage your employees",
+      "let_me_know_for_help": "Let me know if you need any help",
+      "location": "Location",
+      "title": "Title",
+      "availability": "Availability"
   },
   "sv": {
 

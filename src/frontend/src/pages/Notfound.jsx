@@ -2,7 +2,7 @@
 import { Box, Typography, Button } from '@mui/material';
 import { Link } from 'react-router-dom';
 
-const NotFound = () => {
+const NotFound = ({language, setLanguage, nr}) => {
   return (
     <Box 
       sx={{ 
@@ -15,7 +15,7 @@ const NotFound = () => {
       }}
     >
       <Typography variant="h1" component="div" gutterBottom>
-        404
+        {nr}
       </Typography>
       <Typography variant="h4" gutterBottom>
         Página não encontrada

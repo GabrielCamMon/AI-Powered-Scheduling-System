@@ -24,7 +24,7 @@ import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
 import { useState } from "react";
 
-const ProfileEmployee = () => {
+const ProfileEmployee = ({language, setLanguage}) => {
   const user = {
     name: "Peter Dahl",
     pronouns: "(he/him)",

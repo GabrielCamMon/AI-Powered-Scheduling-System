@@ -7,17 +7,74 @@ import EmployeeProfile from "../pages/EmployeeProfile";
 
 import NotFound from "../pages/Notfound";
 
-const AppRoutes = () => (
-  <Router>
+import languages from "../assets/jsons/languages.json"
+import { useState } from "react";
+
+const AppRoutes = ({nr}) => {
+  const [lang, setLang] = useState("en");
+  const language = languages[lang];
+
+  return (
+    <Router>
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/addemployees" element={<EmployeesForm />} />
-      <Route path="/employees" element={<Employees />} />
-      <Route path="/schedule" element={<Schedule />} />
-      <Route path="/employeeprofile" element={<EmployeeProfile />} />
-      <Route path="*" element={<NotFound />} />
+      <Route 
+        path="/"
+        element={
+          <Home 
+            language={language}
+            setLang={setLang}
+          />
+        } 
+      />
+      <Route
+        path="/addemployees"
+        element={
+          <EmployeesForm
+            language={language}
+            setLang={setLang}
+          />
+        } 
+      />
+      <Route 
+        path="/employees"
+        element={
+          <Employees
+            language={language}
+            setLang={setLang}
+          />
+        }
+      />
+      <Route
+        path="/schedule" 
+        element={
+          <Schedule
+            language={language}
+            setLang={setLang}
+          />
+        }
+      />
+      <Route 
+        path="/employeeprofile"
+        element={
+          <EmployeeProfile
+            language={language}
+            setLang={setLang}
+          />
+        }
+      />
+      <Route
+        path="*"
+        element={
+          <NotFound
+            language={language}
+            setLang={setLang}
+            nr={nr}
+          />
+        }
+      />
     </Routes>
   </Router>
-);
+  );
+};
 
 export default AppRoutes;

@@ -2,15 +2,15 @@ import { useState } from "react";
 import {
   Box,
   Container,
-  TextField,
   Button,
   Typography,
   Avatar,
   Grid2 as Grid,
 } from "@mui/material";
 import PersonIcon from "@mui/icons-material/Person"; // Ícone de usuário
+import FormFields from "../components/FormFields";
 
-const EmployeeForm = () => {
+const EmployeeForm = ({language, setLanguage}) => {
   const [employee, setEmployee] = useState({
     name: "",
     email: "",
@@ -20,14 +20,6 @@ const EmployeeForm = () => {
   });
 
   const [photo, setPhoto] = useState(null); // Estado para armazenar a foto
-
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setEmployee({
-      ...employee,
-      [name]: value,
-    });
-  };
 
   const handlePhotoChange = (e) => {
     const file = e.target.files[0];
@@ -42,14 +34,43 @@ const EmployeeForm = () => {
     console.log("Employee added:", employee);
   };
 
+  const fields = [
+    {
+      name: "name",
+      label: language.name,
+      type: "text"
+    },
+    {
+      name: "email",
+      label: language.email,
+      type: "text"
+    },
+    {
+      name: "adress",
+      label: language.address,
+      type: "text"
+    },
+    {
+      name: "dob",
+      label: "",
+      type: "date"
+    },
+    {
+      name: "emergencyContact",
+      label: language.emergency_contact,
+      type: "text"
+    }
+  ]
+
   return (
     <Container maxWidth="sm">
       <Box sx={{ my: 4 }}>
         <Typography variant="h4" gutterBottom>
-          Add Employee
+          {language.add_employee}
         </Typography>
         <form onSubmit={handleSubmit}>
           <Grid container spacing={2} direction="column">
+            {/* Upload image */}
             <Grid container alignItems="center" spacing={2}>
               <Grid item>
                 {/* Avatar clicável */}
@@ -77,96 +98,15 @@ const EmployeeForm = () => {
                 </label>
               </Grid>
             </Grid>
-
-            <Grid xs={12}>
-              <TextField
-                fullWidth
-                label="Name"
-                name="name"
-                value={employee.name}
-                onChange={handleChange}
-                required
-                slotProps={{
-                  input: {
-                    style: {
-                      backgroundColor: "#f0f0f0", // Fundo cinza
-                    },
-                  },
-                }}
-              />
-            </Grid>
-            <Grid xs={12}>
-              <TextField
-                fullWidth
-                label="Email"
-                name="email"
-                value={employee.email}
-                onChange={handleChange}
-                required
-                slotProps={{
-                  input: {
-                    style: {
-                      backgroundColor: "#f0f0f0",
-                    },
-                  },
-                }}
-              />
-            </Grid>
-            <Grid xs={12}>
-              <TextField
-                fullWidth
-                label="Address"
-                name="address"
-                value={employee.address}
-                onChange={handleChange}
-                required
-                slotProps={{
-                  input: {
-                    style: {
-                      backgroundColor: "#f0f0f0",
-                    },
-                  },
-                }}
-              />
-            </Grid>
-            <Grid xs={12}>
-              <TextField
-                fullWidth
-                label="Date of Birth"
-                name="dob"
-                type="date"
-                value={employee.dob}
-                onChange={handleChange}
-                required
-                slotProps={{
-                  inputLabel: {
-                    shrink: true,
-                  },
-                  input: {
-                    style: {
-                      backgroundColor: "#f0f0f0",
-                    },
-                  },
-                }}
-              />
-            </Grid>
-            <Grid xs={12}>
-              <TextField
-                fullWidth
-                label="In case of emergency contact"
-                name="emergencyContact"
-                value={employee.emergencyContact}
-                onChange={handleChange}
-                required
-                slotProps={{
-                  input: {
-                    style: {
-                      backgroundColor: "#f0f0f0",
-                    },
-                  },
-                }}
-              />
-            </Grid>
+            {/* Fields */}
+            <FormFields
+              language={language}
+              setLanguage={setLanguage}
+              employee={employee}
+              setEmployee={setEmployee}
+              fields={fields}
+            />
+            {/* Button */}
             <Grid container justifyContent="flex-end" xs={12}>
               <Button
                 type="submit"
@@ -178,9 +118,10 @@ const EmployeeForm = () => {
                   textTransform: "none", // Aumentando o border-radius do botão
                 }}
               >
-                Add Employee
+                {language.add_employee}
               </Button>
             </Grid>
+
           </Grid>
         </form>
       </Box>

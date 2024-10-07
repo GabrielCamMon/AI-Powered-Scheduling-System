@@ -77,7 +77,7 @@ const employees = [
   },
 ];
 
-const ScheduleScreen = () => {
+const ScheduleScreen = ({language, setLanguage}) => {
   const [schedule, setSchedule] = useState(employees);
   const [filter, setFilter] = useState("");
   const [monthYear, setMonthYear] = useState("Jun 2024");

@@ -45,7 +45,7 @@ const StyledAvatar = styled(Avatar)(() => ({
   marginRight: 16,
 }));
 
-const Employees = () => {
+const Employees = ({language, setLanguage}) => {
   const [filterName, setFilterName] = useState("");
   const [filterLocation, setFilterLocation] = useState("");
   const [filterTitle, setFilterTitle] = useState("");
@@ -72,14 +72,14 @@ const Employees = () => {
         >
           <Box>
             <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              Manage your employees
+              {language.manage_your_employees}
             </Typography>
             <Typography
               variant="subtitle1"
               gutterBottom
               sx={{ color: "#666", mt: "-8px" }}
             >
-              Let me know if you need any help
+              {language.let_me_know_for_help}
             </Typography>
           </Box>
           <Box>
@@ -89,7 +89,7 @@ const Employees = () => {
               onClick={() => console.log("Add Employee clicked")}
               sx={{ textTransform: "none", mr: 1 }}
             >
-              Add Employee
+              {language.add_employee}
             </Button>
           </Box>
         </Box>
@@ -113,7 +113,7 @@ const Employees = () => {
             }}
           >
             <Typography variant="body1" sx={{ mr: 0.5, color: "black" }}>
-              Name
+              {language.name}
             </Typography>
             {sortAsc ? (
               <ArrowUpwardIcon sx={{ color: "black" }} />
@@ -137,7 +137,7 @@ const Employees = () => {
               inputProps={{ "aria-label": "Location" }}
             >
               <MenuItem value="">
-                <em>Location</em>
+                <em>{language.location}</em>
               </MenuItem>
               <MenuItem value="New York">New York</MenuItem>
               <MenuItem value="London">London</MenuItem>
@@ -159,7 +159,7 @@ const Employees = () => {
               inputProps={{ "aria-label": "Title" }}
             >
               <MenuItem value="">
-                <em>Title</em>
+                <em>{language.title}</em>
               </MenuItem>
               <MenuItem value="Engineer">Engineer</MenuItem>
               <MenuItem value="Manager">Manager</MenuItem>
@@ -181,7 +181,7 @@ const Employees = () => {
               inputProps={{ "aria-label": "Availability" }}
             >
               <MenuItem value="">
-                <em>Availability</em>
+                <em>{language.availability}</em>
               </MenuItem>
               <MenuItem value="Full-time">Full-time</MenuItem>
               <MenuItem value="Part-time">Part-time</MenuItem>
