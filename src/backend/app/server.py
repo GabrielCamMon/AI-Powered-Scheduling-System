@@ -16,12 +16,17 @@ if not os.getenv("GEMINI_API_KEY"):
 
 app = FastAPI()
 
-mount_chainlit(app=app, target="chainlit_app.py", path="/chainlit")
+# mount_chainlit(app=app, target="chainlit_app.py", path="/chainlit")
+mount_chainlit(app=app, target="chainlit_tools_app.py", path="/chainlit-tool")
 
 # Firebase DB - private key JSON
 
 cred = credentials.Certificate(Path(__file__).parent.parent / 'db' / 'scheduling-sys-db-firebase.json')
-firebase_admin.initialize_app(cred)
+try:
+    firebase_admin.initialize_app(cred)
+except ValueError:
+    # App already initialized, retrieve the existing app
+    firebase_admin.get_app()
 db = firestore.client()
 
 # Employee Endpoints

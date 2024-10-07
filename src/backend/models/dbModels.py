@@ -1,5 +1,5 @@
 # models.py
-from typing import List, Optional
+from typing import List, Optional, Dict, Any
 from datetime import datetime, date
 from pydantic import BaseModel
 from enum import Enum
@@ -18,7 +18,6 @@ class WeeklyAvailability(BaseModel):
     availabilities: List[Availability]
 
 class Employee(BaseModel):
-    employee_id: str
     id: str
     name: str
     contact: str
@@ -59,4 +58,7 @@ class PredictedSchedule(BaseModel):
     schedule_id: str
     employee_schedules: List[EmployeeSchedule]
 
-
+class CreateEvent(BaseModel):
+    type: str  # e.g., "create"
+    data_type: str  # e.g., "Employee"
+    data: Dict[str, Any]  # Data of the model

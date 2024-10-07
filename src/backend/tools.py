@@ -1,0 +1,337 @@
+from enum import Enum
+from langchain_core.tools import BaseTool
+from google.cloud import firestore
+from pydantic import BaseModel, Field
+from typing import Any, Dict, Optional, List
+from langchain_core.tools import ToolException  # Adjust the import path as necessary
+from langchain.callbacks.manager import (
+    AsyncCallbackManagerForToolRun,
+    CallbackManagerForToolRun,
+)
+from typing import Type
+from models.dbModels import Employee, Employer, Schedule, PredictedSchedule  # Importing data models
+from firebase_admin import credentials, firestore
+from pathlib import Path
+import firebase_admin
+
+cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
+try:
+    firebase_admin.initialize_app(cred)
+except ValueError:
+    # App already initialized, retrieve the existing app
+    firebase_admin.get_app()
+db = firestore.client()
+
+class FirestoreBaseTool:
+    """Base tool for interacting with Firestore."""
+
+    @staticmethod
+    async def _query_firestore(collection: str, field: str, value: Any) -> Dict[str, Any]:
+        try:
+            docs = db.collection(collection).where(field, "==", value).stream()
+            result = {}
+            for doc in docs:
+                result[doc.id] = doc.to_dict()
+            return result
+        except Exception as e:
+            raise ToolException(f"Failed to query Firestore: {e}")
+
+    @staticmethod
+    async def _create_firestore(collection: str, data: Dict[str, Any]) -> bool:
+        try:
+            doc_ref = db.collection(collection).document()
+            doc_ref.set(data)
+            return True
+        except Exception as e:
+            raise ToolException(f"Failed to create document in Firestore: {e}")
+
+    @staticmethod
+    async def _read_firestore(collection: str, doc_id: str) -> Dict[str, Any]:
+        try:
+            doc = db.collection(collection).document(doc_id).get()
+            if doc.exists:
+                return doc.to_dict()
+            else:
+                raise ToolException(f"Document with ID '{doc_id}' does not exist in '{collection}'.")
+        except Exception as e:
+            raise ToolException(f"Failed to read document from Firestore: {e}")
+
+
+class EmployeeCreationInput(BaseModel):
+    id: str = Field(description="Internal ID for the employee.")
+    name: str = Field(description="Name of the employee.")
+    contact: str = Field(description="Contact information of the employee.")
+    # weekly_availability: List[Dict[str, Any]] = Field(
+    #     description="Weekly availability details of the employee."
+    # )
+    phone: str = Field(description="Phone number of the employee.")
+    role: str = Field(description="Role of the employee within the organization.")
+
+class EmployeesReadInput(BaseModel):
+    field: str = Field(description="Field to query in the Employees collection.")
+    value: str = Field(description="Value to match in the specified field.")
+
+class EmployersReadInput(BaseModel):
+    field: str = Field(description="Field to query in the Employers collection.")
+    value: str = Field(description="Value to match in the specified field.")
+
+
+class EmployerCreationInput(BaseModel):
+    employer_id: str = Field(description="Unique identifier for the employer.")
+    id: str = Field(description="Internal ID for the employer.")
+    name: str = Field(description="Name of the employer.")
+    contact: str = Field(description="Contact information of the employer.")
+
+class SchedulesReadInput(BaseModel):
+    field: str = Field(description="Field to query in the Schedules collection.")
+    value: str = Field(description="Value to match in the specified field.")
+
+class ScheduleCreationInput(BaseModel):
+    schedule_id: str = Field(description="Unique identifier for the schedule.")
+    id: str = Field(description="Internal ID for the schedule.")
+    employee_id: str = Field(description="ID of the employee associated with the schedule.")
+    employer_id: str = Field(description="ID of the employer associated with the schedule.")
+
+
+class PredictedSchedulesReadInput(BaseModel):
+    field: str = Field(description="Field to query in the PredictedSchedules collection.")
+    value: str = Field(description="Value to match in the specified field.")
+
+class PredictedScheduleCreationInput(BaseModel):
+    predicted_schedule_id: str = Field(description="Unique identifier for the predicted schedule.")
+    id: str = Field(description="Internal ID for the predicted schedule.")
+    employee_id: str = Field(description="ID of the employee associated with the predicted schedule.")
+    employer_id: str = Field(description="ID of the employer associated with the predicted schedule.")
+
+class EmployeesReadTool(BaseTool):
+    """Tool to read data from the Employees collection in Firestore."""
+
+    name: str = "EmployeesReadTool"
+    description: str = (
+        "A tool to query the Employees collection in Google Firestore. "
+        "Use this tool to retrieve employee documents based on specific fields."
+    )
+    args_schema: Type[BaseModel] = EmployeesReadInput
+    return_direct: bool = False
+
+    async def _run(
+        self, field: str, value: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        return await FirestoreBaseTool._query_firestore("Employees",  field, value)
+
+    async def _arun(
+        self, field: str, value: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(field, value, run_manager)
+
+class EmployeesWriteTool(BaseTool):
+    """Tool to create new employee documents in Firestore."""
+
+    name: str = "EmployeesWriteTool"
+    description: str = (
+        "A tool to create new documents in the Employees collection in Google Firestore. "
+        "Use this tool to add new employees by providing complete employee data."
+    )
+    args_schema: Type[BaseModel] = EmployeeCreationInput
+    return_direct: bool = False
+
+    async def _run(
+        self, id: str, name: str, contact: str, phone: str, role: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        employee_data = {
+            "id": id,
+            "name": name,
+            "contact": contact,
+            "phone": phone,
+            "role": role
+        }
+        success = await FirestoreBaseTool._create_firestore("Employees", employee_data)
+        return {"success": success}
+
+    async def _arun(
+        self, id: str, name: str, contact: str, phone: str, role: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(id, name, contact, phone, role, run_manager)
+
+class EmployersReadTool(BaseTool):
+    """Tool to read data from the Employers collection in Firestore."""
+
+    name: str = "EmployersReadTool"
+    description: str = (
+        "A tool to query the Employers collection in Google Firestore. "
+        "Use this tool to retrieve employer documents based on specific fields."
+    )
+    args_schema: Type[BaseModel] = EmployersReadInput
+    return_direct: bool = False
+
+    async def _run(
+        self, field: str, value: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        return await FirestoreBaseTool._query_firestore("Employers", field, value)
+
+    async def _arun(
+        self, field: str, value: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(field, value, run_manager)
+
+class EmployersWriteTool(BaseTool):
+    """Tool to create new employer documents in Firestore."""
+
+    name: str = "EmployersWriteTool"
+    description: str = (
+        "A tool to create new documents in the Employers collection in Google Firestore. "
+        "Use this tool to add new employers by providing complete employer data."
+    )
+    args_schema: Type[BaseModel] = EmployerCreationInput
+    return_direct: bool = False
+
+    async def _run(
+        self, employer_id: str, id: str, name: str, contact: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        employer_data = {
+            "employer_id": employer_id,
+            "id": id,
+            "name": name,
+            "contact": contact
+        }
+        success = await FirestoreBaseTool._create_firestore("Employers", employer_data)
+        return {"success": success}
+
+    async def _arun(
+        self, employer_id: str, id: str, name: str, contact: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(employer_id, id, name, contact, run_manager)
+
+class SchedulesReadTool(BaseTool):
+    """Tool to read data from the Schedules collection in Firestore."""
+
+    name: str = "SchedulesReadTool"
+    description: str = (
+        "A tool to query the Schedules collection in Google Firestore. "
+        "Use this tool to retrieve schedule documents based on specific fields."
+    )
+    args_schema: Type[BaseModel] = SchedulesReadInput
+    return_direct: bool = False
+
+    async def _run(
+        self, field: str, value: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        return await FirestoreBaseTool._query_firestore("Schedules", field, value)
+
+    async def _arun(
+        self, field: str, value: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(field, value, run_manager)
+class SchedulesWriteTool(BaseTool):
+    """Tool to create new schedule documents in Firestore."""
+
+    name: str = "SchedulesWriteTool"
+    description: str = (
+        "A tool to create new documents in the Schedules collection in Google Firestore. "
+        "Use this tool to add new schedules by providing complete schedule data."
+    )
+    args_schema: Type[BaseModel] = ScheduleCreationInput
+    return_direct: bool = False
+
+    async def _run(
+        self, schedule_id: str, id: str, employee_id: str, employer_id: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        schedule_data = {
+            "schedule_id": schedule_id,
+            "id": id,
+            "employee_id": employee_id,
+            "employer_id": employer_id
+        }
+        success = await FirestoreBaseTool._create_firestore("Schedules", schedule_data)
+        return {"success": success}
+
+    async def _arun(
+        self, schedule_id: str, id: str, employee_id: str, employer_id: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(schedule_id, id, employee_id, employer_id, run_manager)
+class PredictedSchedulesReadTool(BaseTool):
+    """Tool to read data from the PredictedSchedules collection in Firestore."""
+
+    name: str = "PredictedSchedulesReadTool"
+    description: str = (
+        "A tool to query the PredictedSchedules collection in Google Firestore. "
+        "Use this tool to retrieve predicted schedule documents based on specific fields."
+    )
+    args_schema: Type[BaseModel] = PredictedSchedulesReadInput
+    return_direct: bool = False
+
+    async def _run(
+        self, field: str, value: str, run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        return await FirestoreBaseTool._query_firestore("PredictedSchedules", field, value)
+
+    async def _arun(
+        self, field: str, value: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(field, value, run_manager)
+
+class ModelBuilderToolInput(BaseModel):
+    operation: str = Field(description="The operation to perform: 'create', 'update', 'delete' or 'read'.")
+    data_type: str = Field(description="The type of data to perform the operation on, e.g., 'Employee'.")
+    data: Dict[str, Any] = Field(description="Partial data for the model.", default={})
+
+
+class ModelBuilderTool(BaseTool):
+    """Tool to structure user input and create events for creating, updating, deleting, or reading models."""
+
+    name: str = "ModelBuilderTool"
+    description: str = (
+        "A tool to structure user input for creating, updating, deleting, or reading entries in the database. "
+        "It builds the model data ensuring all required fields are provided and valid."
+    )
+    args_schema: Type[BaseModel] = ModelBuilderToolInput
+    return_direct: bool = False
+
+    async def _run(
+        self, operation: str, data_type: str, data: Dict[str, Any], run_manager: Optional[CallbackManagerForToolRun] = None
+    ) -> Any:
+        operation = operation.lower()
+        data_type = data_type
+
+        if operation not in ["create", "update", "delete", "read"]:
+            raise ToolException("ModelBuilderTool only supports 'create', 'update', 'delete', and 'read' operations.")
+
+        if not data_type:
+            raise ToolException("'data_type' must be provided for all operations.")
+
+        # Dynamically get the model class based on data_type
+        try:
+            model_class = globals()[data_type]
+        except KeyError:
+            raise ToolException(f"Model '{data_type}' does not exist.")
+
+        event = {
+            "type": operation,
+            "data_type": data_type,
+        }
+
+        if operation in ["create", "update"]:
+            if not parsed_input.data:
+                raise ToolException("'data' must be provided for create and update operations.")
+            # Validate and construct the model
+            try:
+                model_instance = model_class(**parsed_input.data)
+                event["data"] = model_instance.dict()
+            except Exception as e:
+                raise ToolException(f"Data validation failed: {e}")
+        elif operation == "delete":
+            if not parsed_input.data or "id" not in parsed_input.data:
+                raise ToolException("'id' must be provided in 'data' for delete operation.")
+            event["id"] = parsed_input.data["id"]
+        elif operation == "read":
+            if parsed_input.data:
+                event["filter"] = parsed_input.data
+            else:
+                event["filter"] = {}
+
+        return event
+
+    async def _arun(
+        self, operation: str, data_type: str, data: Dict[str, Any], run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+    ) -> Any:
+        return await self._run(operation, data_type, data, run_manager)

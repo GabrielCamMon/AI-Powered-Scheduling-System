@@ -67,7 +67,6 @@ def init_db(reset=False):
     # Initialize with sample data
     # Add a sample employee
     employee = Employee(
-        employee_id="E1",
         id="1",
         name="Redhwan",
         contact="+46766952141",
