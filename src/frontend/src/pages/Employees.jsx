@@ -18,6 +18,7 @@ import ArrowUpwardIcon from "@mui/icons-material/ArrowUpward";
 import ArrowDownwardIcon from "@mui/icons-material/ArrowDownward";
 import PersonIcon from "@mui/icons-material/Person";
 import { styled } from "@mui/material/styles";
+import TopicComponent from "../components/TopicComponent";
 
 const employees = [
   {
@@ -70,18 +71,10 @@ const Employees = ({language, setLanguage}) => {
             alignItems: "center",
           }}
         >
-          <Box>
-            <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              {language.manage_your_employees}
-            </Typography>
-            <Typography
-              variant="subtitle1"
-              gutterBottom
-              sx={{ color: "#666", mt: "-8px" }}
-            >
-              {language.let_me_know_for_help}
-            </Typography>
-          </Box>
+          <TopicComponent
+            topic={language.manage_your_employees}
+            subtopic={language.let_me_know_for_help}
+          />
           <Box>
             <Button
               variant="contained"

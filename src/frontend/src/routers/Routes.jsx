@@ -7,12 +7,7 @@ import EmployeeProfile from "../pages/EmployeeProfile";
 
 import NotFound from "../pages/Notfound";
 
-import languages from "../assets/jsons/languages.json"
-import { useState } from "react";
-
-const AppRoutes = ({nr}) => {
-  const [lang, setLang] = useState("en");
-  const language = languages[lang];
+const AppRoutes = ({nr, language, setLang}) => {
 
   return (
     <Router>

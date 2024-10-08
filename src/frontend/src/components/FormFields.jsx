@@ -3,7 +3,7 @@ import {
   Grid2 as Grid,
 } from "@mui/material";
 
-function FormFields({language, setLanguage, employee, setEmployee, fields}) {
+function FormFields({employee, setEmployee, fields}) {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setEmployee({
@@ -14,7 +14,9 @@ function FormFields({language, setLanguage, employee, setEmployee, fields}) {
 
   return fields.map((field, i) => {
     return (
-      <Grid xs={12}
+      <Grid
+        item
+        xs={12}
         key={"grid-"+i}
       >
         <TextField
@@ -22,7 +24,10 @@ function FormFields({language, setLanguage, employee, setEmployee, fields}) {
           fullWidth
           label={field.label}
           name={field.name}
-          value={employee[field.name]}
+          value={
+            employee[field.name]
+            
+          }
           onChange={handleChange}
           required
           type={field.type}

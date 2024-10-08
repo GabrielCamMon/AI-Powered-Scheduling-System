@@ -1,8 +1,14 @@
+body, html {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
 #root {
   width: 100%;
   height: 100%;
   margin: 0;
-  background-color: blue;
   display: flex;
   flex-direction: row;
 }
@@ -10,12 +16,47 @@
 .chat {
   width: 25%;
   height: 100vh;
-  background-color: red;
   transition: 0.25s width;
+  box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.75);
+  -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.75);
+  -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.75);
 }
 
 .app {
   width: 75%;
   height: 100vh;
   transition: 0.25s width;
+}
+
+.nav {
+  width: 10%;
+  height: 100%;
+  background-color: black;
+  color: white;
+}
+
+.chat-module {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.open-ai {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.close-ai {
+  width: 3vw;
+  height: 3vw;
+  font-size: 1vw;
+  cursor: pointer;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }

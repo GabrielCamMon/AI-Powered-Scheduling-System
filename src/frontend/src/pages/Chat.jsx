@@ -14,7 +14,7 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { useState, useRef, useEffect } from "react";
 
 
-const Chat = ({nr, setNr}) => {
+const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const messagesEndRef = useRef(null);
@@ -46,145 +46,157 @@ const Chat = ({nr, setNr}) => {
 
 
   return (
-    <Container
-      maxWidth="md"
-      sx={{
-        height: "100vh",
-        display: "flex",
-        flexDirection: "column",
-      }}
+    <div
+      className="chat-module"
     >
-      <Box
+      <Container
+        maxWidth="md"
         sx={{
-          gap: 1,
-          p: 1,
-          top: 0,
-          zIndex: 1,
-          position: "sticky",
-          backgroundColor: "white",
-        }}
-      >
-        <Divider />
-      </Box>
-
-      <Box
-        sx={{
-          flex: 1,
+          height: "100vh",
           display: "flex",
           flexDirection: "column",
         }}
       >
         <Box
           sx={{
-            flex: 1,
-            display: "flex",
-            flexDirection: "column",
-            p: 2,
+            gap: 1,
+            p: 1,
+            top: 0,
+            zIndex: 1,
+            position: "sticky",
+            backgroundColor: "white",
           }}
         >
-          <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-            HEJ
-          </Typography>
-          <List>
-            {messages.map((msg, index) => (
-              <ListItem
-                key={index}
-                sx={{
-                  display: "flex",
-                  flexDirection: msg.type === "sent" ? "row-reverse" : "row",
-                  alignItems: "center",
-                  mb: 1,
-                }}
-              >
-                <Box
-                  sx={{
-                    backgroundColor:
-                      msg.type === "sent" ? "#d0d0d0" : "#006C68", // Cinza para enviado e verde para recebido
-                    borderRadius: "10px",
-                    color: msg.type === "sent" ? "black" : "white",
-                    padding: "8px 12px",
-                    maxWidth: "45%",
-                    position: "relative",
-                    wordWrap: "break-word",
-                  }}
-                >
-                  <ListItemText primary={msg.text} />
-                  <Box
-                    sx={{
-                      position: "absolute",
-                      bottom: "-8px",
-                      left: msg.type === "sent" ? "auto" : "10px",
-                      right: msg.type === "sent" ? "10px" : "auto",
-                      width: 0,
-                      height: 0,
-                      borderLeft: "8px solid transparent",
-                      borderRight: "8px solid transparent",
-                      borderTop:
-                        msg.type === "sent"
-                          ? "8px solid #d0d0d0"
-                          : "8px solid #006C68",
-                      borderBottom: "none",
-                    }}
-                  />
-                </Box>
-              </ListItem>
-            ))}
-            <div ref={messagesEndRef} />
-          </List>
+          <Divider />
         </Box>
 
         <Box
           sx={{
-            gap: 1,
-            p: 1,
-            bottom: 0,
-            zIndex: 1,
-            position: "sticky",
-            backgroundColor: "red",
+            flex: 1,
+            display: "flex",
+            flexDirection: "column",
           }}
         >
-          <Divider />
           <Box
             sx={{
-              marginTop: 4,
+              flex: 1,
               display: "flex",
-              alignItems: "center",
+              flexDirection: "column",
+              p: 2,
             }}
           >
-            <TextField
-              variant="outlined"
-              size="small"
-              fullWidth
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              onKeyDown={(e) => e.key === "Enter" && handleSend()}
-              placeholder={"hej ai"}
+            <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
+              {language.chat}
+            </Typography>
+            <List>
+              {messages.map((msg, index) => (
+                <ListItem
+                  key={index}
+                  sx={{
+                    display: "flex",
+                    flexDirection: msg.type === "sent" ? "row-reverse" : "row",
+                    alignItems: "center",
+                    mb: 1,
+                  }}
+                >
+                  <Box
+                    sx={{
+                      backgroundColor:
+                        msg.type === "sent" ? "#d0d0d0" : "#006C68", // Cinza para enviado e verde para recebido
+                      borderRadius: "10px",
+                      color: msg.type === "sent" ? "black" : "white",
+                      padding: "8px 12px",
+                      maxWidth: "45%",
+                      position: "relative",
+                      wordWrap: "break-word",
+                    }}
+                  >
+                    <ListItemText primary={msg.text} />
+                    <Box
+                      sx={{
+                        position: "absolute",
+                        bottom: "-8px",
+                        left: msg.type === "sent" ? "auto" : "10px",
+                        right: msg.type === "sent" ? "10px" : "auto",
+                        width: 0,
+                        height: 0,
+                        borderLeft: "8px solid transparent",
+                        borderRight: "8px solid transparent",
+                        borderTop:
+                          msg.type === "sent"
+                            ? "8px solid #d0d0d0"
+                            : "8px solid #006C68",
+                        borderBottom: "none",
+                      }}
+                    />
+                  </Box>
+                </ListItem>
+              ))}
+              <div ref={messagesEndRef} />
+            </List>
+          </Box>
+
+          <Box
+            sx={{
+              gap: 1,
+              p: 1,
+              bottom: 0,
+              zIndex: 1,
+              position: "sticky",
+              backgroundColor: "white",
+            }}
+          >
+            <Divider />
+            <Box
               sx={{
-                backgroundColor: "#f0f0f0",
-                fontSize: "16px",
-                borderRadius: "20px",
-                "& fieldset": {
-                  border: "none",
-                },
+                marginTop: 4,
+                display: "flex",
+                alignItems: "center",
               }}
-              slotProps={{
-                input: {
-                  endAdornment: (
-                    <InputAdornment position="end">
-                      <IconButton onClick={handleSend}>
-                        <ArrowForwardIcon
-                          sx={{ color: "black", fontSize: "16px" }}
-                        />
-                      </IconButton>
-                    </InputAdornment>
-                  ),
-                },
-              }}
-            />
+            >
+              <TextField
+                variant="outlined"
+                size="small"
+                fullWidth
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+                onKeyDown={(e) => e.key === "Enter" && handleSend()}
+                placeholder={language.message_ai}
+                sx={{
+                  backgroundColor: "#f0f0f0",
+                  fontSize: "16px",
+                  borderRadius: "20px",
+                  "& fieldset": {
+                    border: "none",
+                  },
+                }}
+                slotProps={{
+                  input: {
+                    endAdornment: (
+                      <InputAdornment position="end">
+                        <IconButton onClick={handleSend}>
+                          <ArrowForwardIcon
+                            sx={{ color: "black", fontSize: "16px" }}
+                          />
+                        </IconButton>
+                      </InputAdornment>
+                    ),
+                  },
+                }}
+              />
+            </Box>
           </Box>
         </Box>
-      </Box>
-    </Container>
+      </Container>
+      <div
+        className="close-ai centered"
+        onClick={() => {
+          setOpenAI(false)
+        }}
+      >
+        Esc
+      </div>
+    </div>
   );
 };
 

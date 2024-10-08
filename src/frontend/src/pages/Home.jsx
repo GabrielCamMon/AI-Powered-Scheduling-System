@@ -13,9 +13,11 @@ import {
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { useState, useRef, useEffect } from "react";
 
+/*
 import { GoogleLogin } from "@react-oauth/google";
 import * as JWT_Decode from "jwt-decode";
 import { useGoogleLogin } from "@react-oauth/google";
+*/
 
 
 const Chat = ({language, setLanguage}) => {
@@ -43,9 +45,11 @@ const Chat = ({language, setLanguage}) => {
     }
   }, [messages]);
 
+  /*
   const login = useGoogleLogin({
     onSuccess: (tokenResponse) => console.log(tokenResponse)
   });
+  */
 
   return (
     <Container
@@ -56,22 +60,24 @@ const Chat = ({language, setLanguage}) => {
         flexDirection: "column",
       }}
     >
+      {/* 
+        <GoogleLogin 
+          onSuccess={(credentialResponse) => {
+            let credentialResponseDecoded = JWT_Decode.jwtDecode(credentialResponse.credential);
+            console.log(credentialResponseDecoded);
+          }}
+          onError={() => {
+            console.log("Login failed mannen");
+          }}
+        />
+          
+        <div
+          onClick={() => login()}
+        >
+          {language.log_in}
+        </div>
+       */}
       
-      <GoogleLogin 
-        onSuccess={(credentialResponse) => {
-          let credentialResponseDecoded = JWT_Decode.jwtDecode(credentialResponse.credential);
-          console.log(credentialResponseDecoded);
-        }}
-        onError={() => {
-          console.log("Login failed mannen");
-        }}
-      />
-        
-      <div
-        onClick={() => login()}
-      >
-        {language.log_in}
-      </div>
       <Box
         sx={{
           gap: 1,
@@ -101,7 +107,7 @@ const Chat = ({language, setLanguage}) => {
           }}
         >
           <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-            {language.onboarding}
+            Skip this page for now
           </Typography>
           <List>
             {messages.map((msg, index) => (

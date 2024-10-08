@@ -105,7 +105,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
   };
 
   return (
-    <Container maxWidth="lg">
+    <Container maxWidth>
       <Box sx={{ my: 4 }}>
         <Box
           sx={{
@@ -217,7 +217,12 @@ const ScheduleScreen = ({language, setLanguage}) => {
           </Box>
         </Box>
 
-        <TableContainer component={Paper} sx={{ mt: 3 }}>
+        <TableContainer 
+          component={Paper}
+          sx={{
+            mt: 3
+          }}
+        >
           <Table>
             <TableHead>
               <TableRow>
@@ -239,7 +244,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
                       display: "flex",
                       alignItems: "center",
                       borderBottom: "none",
-                      paddingRight: 8,
+                      paddingRight: 0,
                     }}
                   >
                     <Avatar
@@ -268,7 +273,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
                           border: `2px solid ${shift.color}`,
                           borderRadius: "8px",
                           paddingY: 0.5,
-                          margin: 0,
+                          margin: 0
                         }}
                       />
                     </TableCell>
