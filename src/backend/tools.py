@@ -14,6 +14,7 @@ from firebase_admin import credentials, firestore
 from pathlib import Path
 import firebase_admin
 from db.api import FirestoreAPI
+from datetime import timezone
 cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
 try:
     firebase_admin.initialize_app(cred)
@@ -22,11 +23,24 @@ except ValueError:
     firebase_admin.get_app()
 db = firestore.client()
 
+from datetime import datetime
+
 class FirestoreBaseTool:
     """Base tool for interacting with Firestore."""
 
     @staticmethod
     async def _query_firestore(collection: str, field: str, value: Any) -> Dict[str, Any]:
+        try:
+            docs = db.collection(collection).where(field, "==", value).stream()
+            result = {}
+            for doc in docs:
+                result[doc.id] = doc.to_dict()
+            return result
+        except Exception as e:
+            raise ToolException(f"Failed to query Firestore: {e}")
+        
+    @staticmethod
+    def _query_firestore_sync(collection: str, field: str, value: Any) -> Dict[str, Any]:
         try:
             docs = db.collection(collection).where(field, "==", value).stream()
             result = {}
@@ -63,6 +77,57 @@ class FirestoreBaseTool:
             return True
         except Exception as e:
             raise ToolException(f"Failed to delete document from Firestore: {e}")
+
+
+from app_ortools import ShiftScheduler
+from typing import List, Dict, Any
+from pydantic import BaseModel, Field
+
+
+# since we can't have a Dict[str, Any] in the args_schema, we need to have a custom tool for generating the schedule
+# create a schema for that input instead
+
+class GenerateScheduleInput(BaseModel):
+    employer_id: str = Field(..., description="ID of the employer to generate the schedule for")
+    start_date: str = Field(..., description="Start date of the schedule, probably fetched from a schedule object")
+    end_date: str = Field(..., description="End date of the schedule, probably fetched from a schedule object")
+    shift_duration_hours: int = Field(..., description="Duration of each shift in hours")
+    total_employees: int = Field(..., description="Total number of employees to be scheduled")
+class GenerateScheduleTool(BaseTool):
+    name: str = "generate_schedule_tool"
+    description: str = "Generate a shift schedule for employees based on their availability"
+    args_schema: Type[BaseModel] = GenerateScheduleInput
+
+    def _run(self, employer_id: str, start_date: datetime, end_date: datetime, 
+             shift_duration_hours: int, total_employees: int) -> List[str]:
+        
+        
+        print(f"start_date: {start_date}, end_date: {end_date}")
+        # fetch all employees from db using the employer_id from the input
+        employees = FirestoreBaseTool._query_firestore_sync("Employees", "employer_id", employer_id)
+
+        # convert employees to a list of Employee objects
+        employees = [employee for employee in employees.values()]
+
+        # Ensure start_date and end_date are in the correct format
+        start_date_formatted = datetime.fromisoformat(start_date) if isinstance(start_date, str) else start_date
+        end_date_formatted = datetime.fromisoformat(end_date) if isinstance(end_date, str) else end_date
+
+
+        print(f"length of employees: {len(employees)}")
+        # print first employee
+        print(f"first employee: {employees[0]}")
+        # get the employees from the database
+        scheduler = ShiftScheduler(employees, start_date_formatted, end_date_formatted, shift_duration_hours, 
+                                   total_employees)
+        schedule = scheduler.create_shift_schedule()
+        return schedule
+
+    async def _arun(self, employer_id: str, start_date: datetime, end_date: datetime, 
+                    shift_duration_hours: int, total_employees: int) -> List[str]:
+        return self._run(employer_id, start_date, end_date, shift_duration_hours, 
+                         total_employees)
+
 
 class EmployeeCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the employee.")

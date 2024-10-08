@@ -31,9 +31,9 @@ def init_db(reset=False):
 
     # Initialize with sample data
     # Add 100 employees
-    for i in range(1, 101):
+    for i in range(1, 1001):
         employee = Employee(
-            employer_id=f"EM{(i-1)//25 + 1}",
+            employer_id=f"EM{(i-1)//250 + 1}",
             employee_id=str(i),
             name=f"Employee {i}",
             contact=f"+1234567890{i:03d}",

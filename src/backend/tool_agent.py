@@ -1,10 +1,10 @@
 from langchain.agents import AgentExecutor, create_tool_calling_agent
 from langchain_core.prompts import ChatPromptTemplate
-from tools import EmployeesReadTool, EmployersReadTool, SchedulesReadTool, AssignedSchedulesReadTool, EmployeesWriteTool, EmployersWriteTool, SchedulesWriteTool, EmployeesDeleteTool, EmployersDeleteTool, SchedulesDeleteTool, AssignedSchedulesDeleteTool
+from tools import EmployeesReadTool, EmployersReadTool, SchedulesReadTool, AssignedSchedulesReadTool, EmployeesWriteTool, EmployersWriteTool, SchedulesWriteTool, EmployeesDeleteTool, EmployersDeleteTool, SchedulesDeleteTool, AssignedSchedulesDeleteTool, GenerateScheduleTool
 from langchain_google_genai import ChatGoogleGenerativeAI
 from tools import ModelBuilderTool 
 # Initialize the language model
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-pro")
+llm = ChatGoogleGenerativeAI(model="gemini-1.5-pro", )
 
 
 # Leave this here for now as I need to debug it // TODO(Simon)
@@ -28,7 +28,7 @@ tools = [
     EmployersDeleteTool(),
     SchedulesDeleteTool(),
     AssignedSchedulesDeleteTool(),
-    # GenerateScheduleTool(),
+    GenerateScheduleTool(),
     # ModelBuilderTool(),
 ]
 

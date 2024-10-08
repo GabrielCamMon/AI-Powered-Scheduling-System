@@ -8,7 +8,6 @@ from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule,
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 import uuid
-from new_ortools import ShiftScheduler
 from db.api import FirestoreAPI, EmployeesFilter
 from fastapi.middleware.cors import CORSMiddleware
 
