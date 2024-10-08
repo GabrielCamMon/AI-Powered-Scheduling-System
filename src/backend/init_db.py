@@ -10,7 +10,7 @@ from firebase_admin import credentials, firestore
 from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
 from datetime import datetime, timezone
 import random
-
+import uuid
 cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
 firebase_admin.initialize_app(cred)
 db = firestore.client()
@@ -66,6 +66,48 @@ def init_db(reset=False):
         db.collection('Employers').document(employer.employer_id).set(employer.model_dump())
 
     print("Database initialized with 100 employees and 4 employers.")
+
+
+
+    # Add a sample schedule
+    sample_schedule = InputSchedule(
+        name="Sample Weekly Schedule",
+        schedule_id=str(uuid.uuid4()),
+        employer_id="EM1",
+        start_date=datetime.now(timezone.utc) + timedelta(days=1),
+        end_date=datetime.now(timezone.utc) + timedelta(days=8),
+        start_shift=datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0),
+        end_shift=datetime.now(timezone.utc).replace(hour=8, minute=0, second=0, microsecond=0),
+        shift_duration="8h",
+        shift_status="active",
+        total_employees=25,
+        repeat=True
+    )
+    db.collection('Schedules').document(sample_schedule.schedule_id).set(sample_schedule.model_dump())
+
+    print("Added a sample schedule.")
+
+
+    print("Database initialized with sample data.")
+
+
+    # Add a sample schedule for employer 2 that is between 4am and 12pm
+    sample_schedule = InputSchedule(
+        name="Sample Schedule from 4am to 12pm",
+        schedule_id=str(uuid.uuid4()),
+        employer_id="EM2",
+        start_date=datetime.now(timezone.utc) + timedelta(days=1),
+        end_date=datetime.now(timezone.utc) + timedelta(days=8),
+        start_shift=datetime.now(timezone.utc).replace(hour=4, minute=0, second=0, microsecond=0),
+        end_shift=datetime.now(timezone.utc).replace(hour=12, minute=0, second=0, microsecond=0),
+        shift_duration="8h",
+        shift_status="active",
+        total_employees=25,
+        repeat=True
+    )
+    db.collection('Schedules').document(sample_schedule.schedule_id).set(sample_schedule.model_dump())
+
+    print("Added a sample schedule from 4am to 12pm.")
 
 
     print("Database initialized with sample data.")
