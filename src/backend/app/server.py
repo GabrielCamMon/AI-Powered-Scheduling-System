@@ -10,6 +10,7 @@ from datetime import datetime, timezone, timedelta
 import uuid
 from db.api import FirestoreAPI, EmployeesFilter
 from fastapi.middleware.cors import CORSMiddleware
+from app_ortools import ShiftScheduler
 
 # Check that there's an API key for Gemini, else raise an error
 if not os.getenv("GEMINI_API_KEY"):
