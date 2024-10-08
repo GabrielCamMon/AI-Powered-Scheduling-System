@@ -9,4 +9,5 @@ langgraph
 langchain-community
 websockets==13.1
 aiosqlite==0.20.0
-firebase-admin==6.5.0 
+firebase-admin
+ortools
