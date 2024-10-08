@@ -13,7 +13,7 @@ from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule 
 from firebase_admin import credentials, firestore
 from pathlib import Path
 import firebase_admin
-
+from db.api import FirestoreAPI
 cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
 try:
     firebase_admin.initialize_app(cred)
@@ -56,6 +56,13 @@ class FirestoreBaseTool:
         except Exception as e:
             raise ToolException(f"Failed to read document from Firestore: {e}")
 
+    @staticmethod
+    async def _delete_firestore(collection: str, doc_id: str) -> bool:
+        try:
+            db.collection(collection).document(doc_id).delete()
+            return True
+        except Exception as e:
+            raise ToolException(f"Failed to delete document from Firestore: {e}")
 
 class EmployeeCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the employee.")
@@ -76,6 +83,12 @@ class EmployersReadInput(BaseModel):
     value: str = Field(description="Value to match in the specified field.")
 
 
+class EmployeesDeleteInput(BaseModel):
+    name: str = Field(description="Name of the employee to delete.")
+
+class EmployerDeleteInput(BaseModel):
+    name: str = Field(description="Name of the employer to delete.")
+
 class EmployerCreationInput(BaseModel):
     employer_id: str = Field(description="Unique identifier for the employer.")
     id: str = Field(description="Internal ID for the employer.")
@@ -91,8 +104,9 @@ class ScheduleCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the schedule.")
     employee_id: str = Field(description="ID of the employee associated with the schedule.")
     employer_id: str = Field(description="ID of the employer associated with the schedule.")
-
-
+    
+class ScheduleDeleteInput(BaseModel):
+    name: str = Field(description="Name of the schedule to delete.")
 class AssignedSchedulesReadInput(BaseModel):
     field: str = Field(description="Field to query in the AssignedSchedules collection.")
     value: str = Field(description="Value to match in the specified field.")
@@ -102,6 +116,9 @@ class AssignedScheduleCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the predicted schedule.")
     employee_id: str = Field(description="ID of the employee associated with the predicted schedule.")
     employer_id: str = Field(description="ID of the employer associated with the predicted schedule.")
+
+class AssignedScheduleDeleteInput(BaseModel):
+    name: str = Field(description="Name of the predicted schedule to delete.")
 
 class EmployeesReadTool(BaseTool):
     """Tool to read data from the Employees collection in Firestore."""
@@ -335,3 +352,68 @@ class ModelBuilderTool(BaseTool):
         self, operation: str, data_type: str, data: Dict[str, Any], run_manager: Optional[AsyncCallbackManagerForToolRun] = None
     ) -> Any:
         return await self._run(operation, data_type, data, run_manager)
+    
+
+class EmployeesDeleteTool(BaseTool):
+    name: str = "employees_delete_tool"
+    description: str = "Delete an employee from the database"
+    args_schema: Type[BaseModel] = EmployeesDeleteInput
+
+    def _run(self, name: str) -> str:
+        api = FirestoreAPI()
+        try:
+            api.delete_employee(name)
+            return f"Employee with name {name} has been deleted."
+        except Exception as e:
+            return f"Error deleting employee: {str(e)}"
+
+    async def _arun(self, name: str) -> str:
+        return self._run(name)
+
+class EmployersDeleteTool(BaseTool):
+    name: str = "employers_delete_tool"
+    description: str = "Delete an employer from the database"
+    args_schema: Type[BaseModel] = EmployerDeleteInput
+
+    def _run(self, name: str) -> str:
+        api = FirestoreAPI()
+        try:
+            api.delete_employer(name)
+            return f"Employer with name {name} has been deleted."
+        except Exception as e:
+            return f"Error deleting employer: {str(e)}"
+
+    async def _arun(self, name: str) -> str:
+        return self._run(name)
+
+class SchedulesDeleteTool(BaseTool):
+    name: str = "schedules_delete_tool"
+    description: str = "Delete a schedule from the database"
+    args_schema: Type[BaseModel] = ScheduleDeleteInput
+
+    def _run(self, name: str) -> str:
+        api = FirestoreAPI()
+        try:
+            api.delete_schedule(name)
+            return f"Schedule with name {name} has been deleted."
+        except Exception as e:
+            return f"Error deleting schedule: {str(e)}"
+
+    async def _arun(self, name: str) -> str:
+        return self._run(name)
+
+class AssignedSchedulesDeleteTool(BaseTool):
+    name: str = "assigned_schedules_delete_tool"
+    description: str = "Delete an assigned schedule from the database"
+    args_schema: Type[BaseModel] = AssignedScheduleDeleteInput
+
+    def _run(self, name: str) -> str:
+        api = FirestoreAPI()
+        try:
+            api.delete_assigned_schedule(name)
+            return f"Assigned schedule with name {name} has been deleted."
+        except Exception as e:
+            return f"Error deleting assigned schedule: {str(e)}"
+
+    async def _arun(self, name: str) -> str:
+        return self._run(name)
