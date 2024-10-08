@@ -1,0 +1,4 @@
+﻿src/backend/.env-example
+src/backend/docker-compose.yml
+src/backend/.chainlit/translations
+*.toml

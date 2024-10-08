@@ -18,7 +18,8 @@ class WeeklyAvailability(BaseModel):
     availabilities: List[Availability]
 
 class Employee(BaseModel):
-    id: str
+    employer_id: str
+    employe_id: str
     name: str
     contact: str
     weekly_availability: List[WeeklyAvailability]  # List of weekly availabilities

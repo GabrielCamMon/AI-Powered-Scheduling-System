@@ -9,6 +9,8 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 import uuid
 import random
+from new_ortools import ShiftScheduler  # Import the ShiftScheduler class
+
 
 # Check that there's an API key for Gemini, else raise an error
 if not os.getenv("GEMINI_API_KEY"):
@@ -28,6 +30,7 @@ except ValueError:
     # App already initialized, retrieve the existing app
     firebase_admin.get_app()
 db = firestore.client()
+
 
 # Employee Endpoints
 @app.get("/employees", response_model=List[Employee])
@@ -116,31 +119,11 @@ async def generate_schedule(schedule: Schedule):
     start_date = datetime.now(timezone.utc)
     end_date = start_date + timedelta(days=14)
     
-    # Create dummy employee schedules
-    employee_schedules = []
-    for i in range(3):  # Assuming 3 employees for this example
-        weekly_shifts = []
-        for week in range(2):  # 2 weeks
-            availabilities = []
-            for day in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]:
-                shift_availability = [random.choice([True, False]) for _ in range(3)]  # 3 shifts per day
-                availabilities.append(Availability(day=day, shift_availability=shift_availability))
-            
-            weekly_shifts.append(WeeklyAvailability(
-                time_range=TimeRange(
-                    start_time=start_date + timedelta(weeks=week),
-                    end_time=start_date + timedelta(weeks=week+1),
-                    start_date=start_date + timedelta(weeks=week),
-                    end_date=start_date + timedelta(weeks=week+1)
-                ),
-                availabilities=availabilities
-            ))
-        
-        employee_schedules.append(EmployeeSchedule(
-            employee_id=f"E{i+1}",
-            weekly_shifts=weekly_shifts
-        ))
-    
+    # using ortools to generate schedule
+    scheduler = ShiftScheduler(get_employees()) # pass the employee data here from db
+    schedule = scheduler.create_shift_schedule()
+    return {"schedule": schedule}
+
     predicted_schedule = PredictedSchedule(
         employer_id=schedule.employer_id,
         schedule_id=schedule.schedule_id,
