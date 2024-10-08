@@ -103,6 +103,25 @@ async def generate_schedule(schedule: InputSchedule) -> AssignedSchedule:
     
     return predicted_schedule
 
+
+# Delete Endpoints
+@app.delete("/employees/{employee_id}")
+async def delete_employee(employee_id: str):
+    return db_api.delete_employee(employee_id)
+
+@app.delete("/employers/{employer_id}")
+async def delete_employer(employer_id: str):
+    return db_api.delete_employer(employer_id)
+
+@app.delete("/schedules/{schedule_id}")
+async def delete_schedule(schedule_id: str):
+    return db_api.delete_schedule(schedule_id)
+
+@app.delete("/assigned-schedules/{schedule_id}")
+async def delete_assigned_schedule(schedule_id: str):
+    return db_api.delete_assigned_schedule(schedule_id)
+
+
 # Main function to run the app
 if __name__ == "__main__":
     import uvicorn

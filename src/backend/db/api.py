@@ -109,3 +109,36 @@ class FirestoreAPI:
         predicted_schedules_ref = self.db.collection('AssignedSchedules')
         docs = predicted_schedules_ref.stream()
         return [AssignedSchedule(**doc.to_dict()) for doc in docs]
+    
+    # Delete methods
+    def delete_employee(self, employee_id: str) -> bool:
+        doc_ref = self.db.collection('Employees').document(employee_id)
+        doc = doc_ref.get()
+        if doc.exists:
+            doc_ref.delete()
+            return True
+        return False
+
+    def delete_employer(self, employer_id: str) -> bool:
+        doc_ref = self.db.collection('Employers').document(employer_id)
+        doc = doc_ref.get()
+        if doc.exists:
+            doc_ref.delete()
+            return True
+        return False
+
+    def delete_schedule(self, schedule_id: str) -> bool:
+        doc_ref = self.db.collection('Schedules').document(schedule_id)
+        doc = doc_ref.get()
+        if doc.exists:
+            doc_ref.delete()
+            return True
+        return False
+
+    def delete_assigned_schedule(self, schedule_id: str) -> bool:
+        doc_ref = self.db.collection('AssignedSchedules').document(schedule_id)
+        doc = doc_ref.get()
+        if doc.exists:
+            doc_ref.delete()
+            return True
+        return False
