@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Box,
   Container,
@@ -21,6 +21,9 @@ import {
 import { Person as PersonIcon } from "@mui/icons-material";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
+import { readAllEmployees } from "../utills/utils";
+
+
 
 const employees = [
   {
@@ -76,8 +79,15 @@ const employees = [
     image: "https://via.placeholder.com/40",
   },
 ];
-
-const ScheduleScreen = ({language, setLanguage}) => {
+const fetchEmployees = async () => {
+  const response = await readAllEmployees();
+  if (response.success) {
+    setEmployees(response.data);
+  } else {
+    console.error("Failed to fetch employees:", response.data);
+  }
+};
+const ScheduleScreen = ({ language, setLanguage }) => {
   const [schedule, setSchedule] = useState(employees);
   const [filter, setFilter] = useState("");
   const [monthYear, setMonthYear] = useState("Jun 2024");
@@ -123,6 +133,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
             </Typography>
           </Box>
           <Box>
+            <Button onClick={() => readAllEmployees()}>Fetch Employees</Button>
             <Button
               variant="contained"
               color="primary"
@@ -217,7 +228,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
           </Box>
         </Box>
 
-        <TableContainer 
+        <TableContainer
           component={Paper}
           sx={{
             mt: 3

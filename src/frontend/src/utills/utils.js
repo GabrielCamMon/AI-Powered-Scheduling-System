@@ -1,4 +1,4 @@
-const sendRequest = async (met, server="8000", route, dat, params=[]) => {
+const sendRequest = async (met, server = "8000", route, dat, params = []) => {
   const query = params.map(param => {
     const key = Object.keys(param)[0];
     const value = param[key];
@@ -12,9 +12,9 @@ const sendRequest = async (met, server="8000", route, dat, params=[]) => {
         headers: {
           'Content-Type': 'application/json',
         }
-      }); 
+      });
       const data = await response.json();
-      return  {success: response.ok, data: data};
+      return { success: response.ok, data: data };
     } catch (error) {
       console.error(error);
     }
@@ -28,9 +28,9 @@ const sendRequest = async (met, server="8000", route, dat, params=[]) => {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify(dat ? dat : "")
-      }); 
+      });
       const data = await response.json();
-      return  {success: response.ok, data: data};
+      return { success: response.ok, data: data };
     } catch (error) {
       console.error(error);
     }
@@ -45,9 +45,9 @@ const sendRequest = async (met, server="8000", route, dat, params=[]) => {
         body: JSON.stringify(dat ? dat : "")
       });
       const data = await response.json();
-      return  {success: response.ok, data: data};
+      return { success: response.ok, data: data };
     } catch (error) {
-       console.error(error);
+      console.error(error);
     }
   }
   else if (met === "PATCH") {
@@ -58,9 +58,9 @@ const sendRequest = async (met, server="8000", route, dat, params=[]) => {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify(dat ? dat : "")
-      }); 
+      });
       const data = await response.json();
-      return  {success: response.ok, data: data};
+      return { success: response.ok, data: data };
     } catch (error) {
       console.error(error);
     }
@@ -86,42 +86,59 @@ const sendRequest = async (met, server="8000", route, dat, params=[]) => {
   }
 }
 
-const addEmployee = () => {
-
+const addEmployee = async (employee) => {
+  return await sendRequest("POST", "8000", "/employees", employee);
 }
 
-const filterEmployeesList = () => {
-
+const filterEmployeesList = async (filters) => {
+  return await sendRequest("GET", "8000", "/employees", null, filters);
 }
 
-const sortEmployeeList = () => {
-
+const sortEmployeeList = async (sortParams) => {
+  return await sendRequest("GET", "8000", "/employees", null, sortParams);
 }
 
-const filterSchedule = () => {
-
+const filterSchedule = async (filters) => {
+  return await sendRequest("GET", "8000", "/schedules", null, filters);
 }
 
-const generalPagination = () => {
-
+const generalPagination = async (endpoint, page, pageSize) => {
+  return await sendRequest("GET", "8000", endpoint, null, [{ page }, { pageSize }]);
 }
 
-const exportScheduleAsPDF = () => {
-
+const exportScheduleAsPDF = async (scheduleId) => {
+  // This function might need to be implemented on the backend
+  // For now, we'll just fetch the schedule data
+  return await sendRequest("GET", "8000", `/schedules/${scheduleId}`);
 }
 
-const readAllEmployees = () => {
-
+const readAllEmployees = async () => {
+  return await sendRequest("GET", "8000", "/employees");
 }
 
-const updateUser = () => {
-
+const updateUser = async (userId, userData) => {
+  return await sendRequest("PUT", "8000", `/employees/${userId}`, userData);
 }
 
-const readScheduleEmployee = () => {
-  
+const readScheduleEmployee = async (employeeId) => {
+  // Assuming there's an endpoint for employee schedules
+  return await sendRequest("GET", "8000", `/employees/${employeeId}/schedule`);
+}
+
+const generateSchedule = async (scheduleData) => {
+  return await sendRequest("POST", "8000", "/generate-schedule", scheduleData);
 }
 
 export {
-  sendRequest
+  sendRequest,
+  addEmployee,
+  filterEmployeesList,
+  sortEmployeeList,
+  filterSchedule,
+  generalPagination,
+  exportScheduleAsPDF,
+  readAllEmployees,
+  updateUser,
+  readScheduleEmployee,
+  generateSchedule
 }

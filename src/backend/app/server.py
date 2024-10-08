@@ -10,12 +10,21 @@ from datetime import datetime, timezone, timedelta
 import uuid
 from new_ortools import ShiftScheduler
 from db.api import FirestoreAPI, EmployeesFilter
+from fastapi.middleware.cors import CORSMiddleware
 
 # Check that there's an API key for Gemini, else raise an error
 if not os.getenv("GEMINI_API_KEY"):
     raise ValueError("GEMINI_API_KEY is not set, get one at https://ai.google.dev/")
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5174"],  # Add your frontend URL here
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # mount_chainlit(app=app, target="chainlit_app.py", path="/chainlit")
 mount_chainlit(app=app, target="chainlit_tools_app.py", path="/chainlit-tool")
