@@ -13,8 +13,7 @@ import {
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { useState, useRef, useEffect } from "react";
 
-
-const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
+const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const messagesEndRef = useRef(null);
@@ -32,11 +31,11 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
       }, 500); // Adjust the delay as needed
     }
   };
-  
+
   const handleOurButton = () => {
-    console.log(input)
-    setNr(nr+1)
-  }
+    console.log(input);
+    setNr(nr + 1);
+  };
 
   useEffect(() => {
     if (messagesEndRef.current) {
@@ -44,11 +43,8 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
     }
   }, [messages]);
 
-
   return (
-    <div
-      className="chat-module"
-    >
+    <div className="chat-module">
       <Container
         maxWidth="md"
         sx={{
@@ -86,7 +82,7 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
             }}
           >
             <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              {language.chat}
+              {language.chat} Chat
             </Typography>
             <List>
               {messages.map((msg, index) => (
@@ -188,14 +184,6 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
           </Box>
         </Box>
       </Container>
-      <div
-        className="close-ai centered"
-        onClick={() => {
-          setOpenAI(false)
-        }}
-      >
-        Esc
-      </div>
     </div>
   );
 };

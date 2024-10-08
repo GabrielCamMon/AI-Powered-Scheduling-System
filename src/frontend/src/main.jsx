@@ -1,4 +1,3 @@
-import "./index.css"
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
@@ -31,10 +30,10 @@ createRoot(document.getElementById("root")).render(
         clientId={import.meta.env.VITE_REACT_APP_GOOGLE_CLIENT_ID}
       >
     */}
-      <ThemeProvider theme={theme}>
-        <App />
-      </ThemeProvider>
-      {/*
+    <ThemeProvider theme={theme}>
+      <App />
+    </ThemeProvider>
+    {/*
         </GoogleOAuthProvider>
       */}
   </StrictMode>

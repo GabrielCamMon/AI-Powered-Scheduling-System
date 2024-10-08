@@ -19,28 +19,30 @@ import * as JWT_Decode from "jwt-decode";
 import { useGoogleLogin } from "@react-oauth/google";
 */
 
-
-const Chat = ({language, setLanguage}) => {
+const Home = ({ language, setLanguage }) => {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const messagesEndRef = useRef(null);
 
   const handleSend = () => {
     if (input.trim()) {
-      // Simulate a response after sending a message
       const newMessages = [...messages, { text: input, type: "sent" }];
       setMessages(newMessages);
       setInput("");
 
-      // Simulate a response from the bot
+      // Simula resposta do bot
       setTimeout(() => {
-        setMessages([...newMessages, { text: "Resposta", type: "received" }]);
-      }, 500); // Adjust the delay as needed
+        setMessages((prevMessages) => [
+          ...prevMessages,
+          { text: "Resposta", type: "received" },
+        ]);
+      }, 500);
     }
   };
 
   useEffect(() => {
-    if (messagesEndRef.current) {
+    if (messages.length > 1 && messagesEndRef.current) {
+      // Apenas rola para o final após as interações com novas mensagens
       messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
     }
   }, [messages]);
@@ -77,11 +79,10 @@ const Chat = ({language, setLanguage}) => {
           {language.log_in}
         </div>
        */}
-      
+
       <Box
         sx={{
           gap: 1,
-          p: 1,
           top: 0,
           zIndex: 1,
           position: "sticky",
@@ -90,7 +91,6 @@ const Chat = ({language, setLanguage}) => {
       >
         <Divider />
       </Box>
-
       <Box
         sx={{
           flex: 1,
@@ -123,7 +123,7 @@ const Chat = ({language, setLanguage}) => {
                 <Box
                   sx={{
                     backgroundColor:
-                      msg.type === "sent" ? "#d0d0d0" : "#006C68", // Cinza para enviado e verde para recebido
+                      msg.type === "sent" ? "#d0d0d0" : "#006C68",
                     borderRadius: "10px",
                     color: msg.type === "sent" ? "black" : "white",
                     padding: "8px 12px",
@@ -136,7 +136,6 @@ const Chat = ({language, setLanguage}) => {
                   <Box
                     sx={{
                       position: "absolute",
-                      bottom: "-8px",
                       left: msg.type === "sent" ? "auto" : "10px",
                       right: msg.type === "sent" ? "10px" : "auto",
                       width: 0,
@@ -212,4 +211,4 @@ const Chat = ({language, setLanguage}) => {
   );
 };
 
-export default Chat;
+export default Home;
