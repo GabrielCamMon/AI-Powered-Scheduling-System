@@ -9,7 +9,7 @@ from langchain.callbacks.manager import (
     CallbackManagerForToolRun,
 )
 from typing import Type
-from models.dbModels import Employee, Employer, Schedule, PredictedSchedule  # Importing data models
+from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule  # Importing data models
 from firebase_admin import credentials, firestore
 from pathlib import Path
 import firebase_admin
@@ -93,11 +93,11 @@ class ScheduleCreationInput(BaseModel):
     employer_id: str = Field(description="ID of the employer associated with the schedule.")
 
 
-class PredictedSchedulesReadInput(BaseModel):
-    field: str = Field(description="Field to query in the PredictedSchedules collection.")
+class AssignedSchedulesReadInput(BaseModel):
+    field: str = Field(description="Field to query in the AssignedSchedules collection.")
     value: str = Field(description="Value to match in the specified field.")
 
-class PredictedScheduleCreationInput(BaseModel):
+class AssignedScheduleCreationInput(BaseModel):
     predicted_schedule_id: str = Field(description="Unique identifier for the predicted schedule.")
     id: str = Field(description="Internal ID for the predicted schedule.")
     employee_id: str = Field(description="ID of the employee associated with the predicted schedule.")
@@ -249,21 +249,21 @@ class SchedulesWriteTool(BaseTool):
         self, schedule_id: str, id: str, employee_id: str, employer_id: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
     ) -> Any:
         return await self._run(schedule_id, id, employee_id, employer_id, run_manager)
-class PredictedSchedulesReadTool(BaseTool):
-    """Tool to read data from the PredictedSchedules collection in Firestore."""
+class AssignedSchedulesReadTool(BaseTool):
+    """Tool to read data from the AssignedSchedules collection in Firestore."""
 
-    name: str = "PredictedSchedulesReadTool"
+    name: str = "AssignedSchedulesReadTool"
     description: str = (
-        "A tool to query the PredictedSchedules collection in Google Firestore. "
+        "A tool to query the AssignedSchedules collection in Google Firestore. "
         "Use this tool to retrieve predicted schedule documents based on specific fields."
     )
-    args_schema: Type[BaseModel] = PredictedSchedulesReadInput
+    args_schema: Type[BaseModel] = AssignedSchedulesReadInput
     return_direct: bool = False
 
     async def _run(
         self, field: str, value: str, run_manager: Optional[CallbackManagerForToolRun] = None
     ) -> Any:
-        return await FirestoreBaseTool._query_firestore("PredictedSchedules", field, value)
+        return await FirestoreBaseTool._query_firestore("AssignedSchedules", field, value)
 
     async def _arun(
         self, field: str, value: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None

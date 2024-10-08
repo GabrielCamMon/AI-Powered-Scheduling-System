@@ -19,7 +19,7 @@ class WeeklyAvailability(BaseModel):
 
 class Employee(BaseModel):
     employer_id: str
-    employe_id: str
+    employee_id: str
     name: str
     contact: str
     weekly_availability: List[WeeklyAvailability]  # List of weekly availabilities
@@ -31,14 +31,14 @@ class Employer(BaseModel):
     name: str
     contact: str
 
-class Schedule(BaseModel):
+class InputSchedule(BaseModel):
     name: str
     schedule_id: str
     employer_id: str
-    start_date: str
-    end_date: str
-    start_shift: str
-    end_shift: str
+    start_date: datetime
+    end_date: datetime
+    start_shift: datetime
+    end_shift: datetime
     shift_duration: str
     shift_status: str
     total_employees: int
@@ -55,7 +55,7 @@ class EmployeeSchedule(BaseModel):
     weekly_shifts: List[WeeklyAvailability] # a 1 means that the employee is scheduled for that shift
 
 
-class PredictedSchedule(BaseModel):
+class AssignedSchedule(BaseModel):
     employer_id: str
     name: str
     schedule_id: str

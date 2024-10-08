@@ -1,6 +1,6 @@
 from langchain.agents import AgentExecutor, create_tool_calling_agent
 from langchain_core.prompts import ChatPromptTemplate
-from tools import EmployeesReadTool, EmployersReadTool, SchedulesReadTool, PredictedSchedulesReadTool, EmployeesWriteTool, EmployersWriteTool, SchedulesWriteTool
+from tools import EmployeesReadTool, EmployersReadTool, SchedulesReadTool, AssignedSchedulesReadTool, EmployeesWriteTool, EmployersWriteTool, SchedulesWriteTool
 from langchain_google_genai import ChatGoogleGenerativeAI
 from tools import ModelBuilderTool 
 # Initialize the language model
@@ -20,7 +20,7 @@ tools = [
     EmployeesReadTool(),
     EmployersReadTool(),
     SchedulesReadTool(),
-    PredictedSchedulesReadTool(),
+    AssignedSchedulesReadTool(),
     EmployeesWriteTool(),
     EmployersWriteTool(),
     SchedulesWriteTool(),

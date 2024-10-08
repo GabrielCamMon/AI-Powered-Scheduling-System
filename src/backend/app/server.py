@@ -4,12 +4,12 @@ import os
 import firebase_admin
 from firebase_admin import credentials, firestore
 from chainlit.utils import mount_chainlit
-from models.dbModels import Employee, Employer, Schedule, PredictedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
+from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 import uuid
 from new_ortools import ShiftScheduler
-from db.api import FirestoreAPI
+from db.api import FirestoreAPI, EmployeesFilter
 
 # Check that there's an API key for Gemini, else raise an error
 if not os.getenv("GEMINI_API_KEY"):
@@ -42,12 +42,12 @@ async def add_employer(employer: Employer):
     return db_api.add_employer(employer)
 
 # Schedule Endpoints
-@app.get("/schedules", response_model=List[Schedule])
+@app.get("/schedules", response_model=List[InputSchedule])
 async def get_schedules():
     return db_api.get_schedules()
 
-@app.post("/schedules", response_model=Schedule)
-async def add_schedule(schedule: Schedule):
+@app.post("/schedules")
+async def add_schedule(schedule: InputSchedule) -> InputSchedule:
     return db_api.add_schedule(schedule)
 
 # Employee PUT Endpoint
@@ -61,26 +61,29 @@ async def update_employer(employer_id: str, employer: Employer):
     return db_api.update_employer(employer_id, employer)
 
 # Schedule PUT Endpoint
-@app.put("/schedules/{schedule_id}", response_model=Schedule)
-async def update_schedule(schedule_id: str, schedule: Schedule):
+@app.put("/schedules/{schedule_id}", response_model=InputSchedule)
+async def update_schedule(schedule_id: str, schedule: InputSchedule):
     return db_api.update_schedule(schedule_id, schedule)
 
 # Schedule Generation Endpoint
-@app.post("/generate-schedule", response_model=PredictedSchedule)
-async def generate_schedule(schedule: Schedule):
-    # Generate a new UUID for the schedule_id if not provided
-    if not schedule.schedule_id:
-        schedule.schedule_id = str(uuid.uuid4())
+@app.post("/generate-schedule", response_model=AssignedSchedule)
+async def generate_schedule(schedule: InputSchedule) -> AssignedSchedule:
+
+    # validate the schedule (so it exists in the database)
+    found_schedule = db_api.get_schedule(schedule.schedule_id)  
     
-    # Save the input schedule to the database
-    db_api.add_schedule(schedule)
-    
+    # check if the schedule is valid (so it exists in the database)
+    if not found_schedule:
+        raise HTTPException(status_code=400, detail="Valid Schedule ID is required")
+
     # Generate schedule using ortools
-    scheduler = ShiftScheduler(db_api.get_employees())
+    scheduler = ShiftScheduler(db_api.get_employees(EmployeesFilter(employer_id=found_schedule.employer_id)))
+
+    # get the weekly availability of all employees
     generated_schedule = scheduler.create_shift_schedule()
     
-    # Create a PredictedSchedule object
-    predicted_schedule = PredictedSchedule(
+    # Create a AssignedSchedule object
+    predicted_schedule = AssignedSchedule(
         employer_id=schedule.employer_id,
         schedule_id=schedule.schedule_id,
         employee_schedules=generated_schedule

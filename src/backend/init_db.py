@@ -7,13 +7,14 @@ from pathlib import Path
 
 import firebase_admin
 from firebase_admin import credentials, firestore
-from models.dbModels import Employee, Employer, Schedule, PredictedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
+from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
 from datetime import datetime, timezone
-
+import random
 
 cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
 firebase_admin.initialize_app(cred)
 db = firestore.client()
+
 
 def init_db(reset=False):
     # Get Firestore client
@@ -22,80 +23,22 @@ def init_db(reset=False):
     # Reset the database
     if reset:
         # Delete all collections
-        collections = ['Employees', 'Employers', 'Schedules', 'PredictedSchedules']
+        collections = ['Employees', 'Employers', 'Schedules', 'AssignedSchedules']
         for collection in collections:
             docs = db.collection(collection).get()
             for doc in docs:
                 doc.reference.delete()
 
     # Initialize with sample data
-    # Add a sample employee
-    employee = Employee(
-        employer_id="EM1",
-        employe_id="1",
-        name="Redhwan",
-        contact="+46766952141",
-        weekly_availability=[
-            WeeklyAvailability(
-                time_range=TimeRange(
-                    start_time=datetime.now(timezone.utc),
-                    end_time=datetime.now(timezone.utc) + timedelta(days=7),
-                    start_date=datetime.now(timezone.utc),
-                    end_date=datetime.now(timezone.utc) + timedelta(days=7)
-                ),
-                availabilities=[
-                    Availability(day="Monday", shift_availability=[True, False, True]),
-                    Availability(day="Tuesday", shift_availability=[False, False, False]),
-                    Availability(day="Wednesday", shift_availability=[False, False, True]),
-                    Availability(day="Thursday", shift_availability=[False, False, True]),
-                    Availability(day="Friday", shift_availability=[False, True, True]),
-                    Availability(day="Saturday", shift_availability=[False, True, True]),
-                    Availability(day="Sunday", shift_availability=[True, False, False]),
-                ]
-            )
-        ],
-        phone="+46766952141",
-        role="manager"
-    )
-
-    # Add the employee to Firestore
-    db.collection('Employees').document(employee.employe_id).set(employee.model_dump())
-
-    # Add a sample employer
-    employer = Employer(
-        employer_id="EM1",
-        name="Sample Employer",
-        contact="employer@example.com"
-    )
-
-    # Add the employer to Firestore
-    db.collection('Employers').document(employer.employer_id).set(employer.model_dump())
-
-    # Add a sample schedule
-    schedule = Schedule(
-        schedule_id="S1",
-        employer_id=employer.employer_id,
-        start_date=str(datetime.now(timezone.utc)),
-        end_date=str(datetime.now(timezone.utc) + timedelta(days=7)),
-        start_shift="09:00",
-        end_shift="17:00",
-        shift_duration="8h",
-        shift_status="pending",
-        total_employees=1,
-        repeat=False
-    )
-
-    # Add the schedule to Firestore
-    db.collection('Schedules').document(schedule.schedule_id).set(schedule.model_dump())
-
-    # add an example of predicted schedule
-    predicted_schedule = PredictedSchedule(
-        employer_id=employer.employer_id,
-        schedule_id=schedule.schedule_id,
-        employee_schedules=[
-            EmployeeSchedule(
-                employee_id=employee.employe_id,
-                weekly_shifts=[WeeklyAvailability(
+    # Add 100 employees
+    for i in range(1, 101):
+        employee = Employee(
+            employer_id=f"EM{(i-1)//25 + 1}",
+            employee_id=str(i),
+            name=f"Employee {i}",
+            contact=f"+1234567890{i:03d}",
+            weekly_availability=[
+                WeeklyAvailability(
                     time_range=TimeRange(
                         start_time=datetime.now(timezone.utc),
                         end_time=datetime.now(timezone.utc) + timedelta(days=7),
@@ -103,23 +46,33 @@ def init_db(reset=False):
                         end_date=datetime.now(timezone.utc) + timedelta(days=7)
                     ),
                     availabilities=[
-                        Availability(day="Monday", shift_availability=[True, False, True]),
-                        Availability(day="Tuesday", shift_availability=[False, False, False]),
-                        Availability(day="Wednesday", shift_availability=[False, False, True]),
-                        Availability(day="Thursday", shift_availability=[False, False, True]),
-                        Availability(day="Friday", shift_availability=[False, True, True]),
-                        Availability(day="Saturday", shift_availability=[False, True, True]),
-                        Availability(day="Sunday", shift_availability=[True, False, False]),
+                        Availability(day=day, shift_availability=[bool(random.getrandbits(1)) for _ in range(3)])
+                        for day in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
                     ]
-                )]
-            )
-        ]
-    )
+                )
+            ],
+            phone=f"+1234567890{i:03d}",
+            role="employee" if i % 10 != 0 else "manager"
+        )
+        db.collection('Employees').document(employee.employee_id).set(employee.model_dump())
 
-    # Add the predicted schedule to Firestore
-    db.collection('PredictedSchedules').document(predicted_schedule.schedule_id).set(predicted_schedule.model_dump())
+    # Add 4 employers
+    for i in range(1, 5):
+        employer = Employer(
+            employer_id=f"EM{i}",
+            name=f"Employer {i}",
+            contact=f"employer{i}@example.com"
+        )
+        db.collection('Employers').document(employer.employer_id).set(employer.model_dump())
+
+    print("Database initialized with 100 employees and 4 employers.")
+
 
     print("Database initialized with sample data.")
+
+
+
+
 
 
 if __name__ == "__main__":

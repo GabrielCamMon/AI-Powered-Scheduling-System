@@ -1,8 +1,42 @@
 from typing import List, Optional
 from firebase_admin import credentials, firestore
-from models.dbModels import Employee, Employer, Schedule, PredictedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
+from models.dbModels import Employee, Employer, InputSchedule, AssignedSchedule, EmployeeSchedule, WeeklyAvailability, TimeRange, Availability
 from pathlib import Path
 import firebase_admin
+
+
+from typing import Optional, List
+from models.dbModels import Employee
+
+class EmployeesFilter:
+    def __init__(
+        self,
+        employer_id: Optional[str] = None,
+        name: Optional[str] = None,
+        role: Optional[str] = None,
+        phone: Optional[str] = None
+    ):
+        self.employer_id = employer_id
+        self.name = name
+        self.role = role
+        self.phone = phone
+
+    def apply(self, employees: List[Employee]) -> List[Employee]:
+        filtered_employees = employees
+
+        if self.employer_id:
+            filtered_employees = [e for e in filtered_employees if e.employer_id == self.employer_id]
+        
+        if self.name:
+            filtered_employees = [e for e in filtered_employees if self.name.lower() in e.name.lower()]
+        
+        if self.role:
+            filtered_employees = [e for e in filtered_employees if e.role == self.role]
+        
+        if self.phone:
+            filtered_employees = [e for e in filtered_employees if e.phone == self.phone]
+
+        return filtered_employees
 
 class FirestoreAPI:
     def __init__(self):
@@ -13,10 +47,13 @@ class FirestoreAPI:
             # App already initialized, retrieve the existing app
             firebase_admin.get_app()
         self.db = firestore.client()
-
     # Employee methods
-    def get_employees(self) -> List[Employee]:
+    def get_employees(self, filter_dict: Optional[EmployeesFilter] = None) -> List[Employee]:
         employees_ref = self.db.collection('Employees')
+        
+        if filter_dict:
+            employees_ref = filter_dict.apply(employees_ref)
+        
         docs = employees_ref.stream()
         return [Employee(**doc.to_dict()) for doc in docs]
 
@@ -47,28 +84,28 @@ class FirestoreAPI:
         return employer
 
     # Schedule methods
-    def get_schedules(self) -> List[Schedule]:
+    def get_schedules(self) -> List[InputSchedule]:
         schedules_ref = self.db.collection('Schedules')
         docs = schedules_ref.stream()
-        return [Schedule(**doc.to_dict()) for doc in docs]
+        return [InputSchedule(**doc.to_dict()) for doc in docs]
 
-    def add_schedule(self, schedule: Schedule) -> Schedule:
+    def add_schedule(self, schedule: InputSchedule) -> InputSchedule:
         doc_ref = self.db.collection('Schedules').document(schedule.schedule_id)
         doc_ref.set(schedule.model_dump())
         return schedule
 
-    def update_schedule(self, schedule_id: str, schedule: Schedule) -> Schedule:
+    def update_schedule(self, schedule_id: str, schedule: InputSchedule) -> InputSchedule:
         doc_ref = self.db.collection('Schedules').document(schedule_id)
         doc_ref.update(schedule.model_dump())
         return schedule
 
-    # PredictedSchedule methods
-    def add_predicted_schedule(self, predicted_schedule: PredictedSchedule) -> PredictedSchedule:
-        doc_ref = self.db.collection('PredictedSchedules').document(predicted_schedule.schedule_id)
+    # AssignedSchedule methods
+    def add_predicted_schedule(self, predicted_schedule: AssignedSchedule) -> AssignedSchedule:
+        doc_ref = self.db.collection('AssignedSchedules').document(predicted_schedule.schedule_id)
         doc_ref.set(predicted_schedule.model_dump())
         return predicted_schedule
 
-    def get_predicted_schedules(self) -> List[PredictedSchedule]:
-        predicted_schedules_ref = self.db.collection('PredictedSchedules')
+    def get_predicted_schedules(self) -> List[AssignedSchedule]:
+        predicted_schedules_ref = self.db.collection('AssignedSchedules')
         docs = predicted_schedules_ref.stream()
-        return [PredictedSchedule(**doc.to_dict()) for doc in docs]
+        return [AssignedSchedule(**doc.to_dict()) for doc in docs]
