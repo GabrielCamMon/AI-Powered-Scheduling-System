@@ -200,27 +200,27 @@ const ProfileEmployee = ({language, setLanguage}) => {
                   color="primary"
                   sx={{ textTransform: "none", px: 3 }}
                 >
-                  Edit
+                  {language.edit}
                 </Button>
               </Grid>
 
               <Grid item xs={11} sm={5}>
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  Phone:{" "}
+                  {language.phone}:{" "}
                   <Box component="span" fontWeight={300}>
                     {user.phone}
                   </Box>
                 </Typography>
 
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  Email:
+                  {language.email}:
                   <Box component="span" fontWeight={300}>
                     {" "}
                     {user.email}
                   </Box>
                 </Typography>
                 <Typography variant="body1" fontWeight={500}>
-                  Address:
+                  {language.address}:
                   <Box component="span" fontWeight={300}>
                     {" "}
                     {user.address}
@@ -230,14 +230,14 @@ const ProfileEmployee = ({language, setLanguage}) => {
 
               <Grid item xs={11} sm={5}>
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  Date of birth:
+                  {language.date_of_birth}:
                   <Box component="span" fontWeight={300}>
                     {" "}
                     {user.dob}
                   </Box>
                 </Typography>
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  In case of emergency contact:
+                  {language.emergency_contact}:
                 </Typography>
                 <Typography variant="body1" fontWeight={300}>
                   {user.emergencyContact.name}, {user.emergencyContact.relation}
@@ -271,7 +271,7 @@ const ProfileEmployee = ({language, setLanguage}) => {
               renderValue={(selected) => (selected ? selected : "Filter")}
             >
               <MenuItem value="">
-                <em>All</em>
+                <em>{language.edit}</em>
               </MenuItem>
               <MenuItem value="Shift 1">Shift 1</MenuItem>
               <MenuItem value="Shift 2">Shift 2</MenuItem>
@@ -295,7 +295,7 @@ const ProfileEmployee = ({language, setLanguage}) => {
           <Table>
             <TableHead>
               <TableRow>
-                <TableCell>Week {week.weekNumber}</TableCell>
+                <TableCell>{language.week + " " + week.weekNumber}</TableCell>
                 {week.shifts.map((shift, i) => (
                   <TableCell key={i}>{shift.day}</TableCell>
                 ))}

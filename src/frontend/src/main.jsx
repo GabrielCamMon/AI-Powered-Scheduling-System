@@ -6,7 +6,7 @@ import { ThemeProvider } from "@mui/material";
 
 import { createTheme } from "@mui/material/styles";
 
-import { GoogleOAuthProvider } from "@react-oauth/google"
+//import { GoogleOAuthProvider } from "@react-oauth/google"
 
 const theme = createTheme({
   typography: {
@@ -26,12 +26,16 @@ export default theme;
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <GoogleOAuthProvider
-      clientId={import.meta.env.VITE_REACT_APP_GOOGLE_CLIENT_ID}
-    >
+    {/* 
+      <GoogleOAuthProvider
+        clientId={import.meta.env.VITE_REACT_APP_GOOGLE_CLIENT_ID}
+      >
+    */}
       <ThemeProvider theme={theme}>
         <App />
       </ThemeProvider>
-    </GoogleOAuthProvider>
+      {/*
+        </GoogleOAuthProvider>
+      */}
   </StrictMode>
 );

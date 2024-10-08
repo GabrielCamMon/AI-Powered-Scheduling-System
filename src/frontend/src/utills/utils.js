@@ -86,6 +86,42 @@ const sendRequest = async (met, server="8000", route, dat, params=[]) => {
   }
 }
 
+const addEmployee = () => {
+
+}
+
+const filterEmployeesList = () => {
+
+}
+
+const sortEmployeeList = () => {
+
+}
+
+const filterSchedule = () => {
+
+}
+
+const generalPagination = () => {
+
+}
+
+const exportScheduleAsPDF = () => {
+
+}
+
+const readAllEmployees = () => {
+
+}
+
+const updateUser = () => {
+
+}
+
+const readScheduleEmployee = () => {
+  
+}
+
 export {
   sendRequest
 }

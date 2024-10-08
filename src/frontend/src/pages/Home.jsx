@@ -164,7 +164,7 @@ const Chat = ({language, setLanguage}) => {
             bottom: 0,
             zIndex: 1,
             position: "sticky",
-            backgroundColor: "red",
+            backgroundColor: "white",
           }}
         >
           <Divider />

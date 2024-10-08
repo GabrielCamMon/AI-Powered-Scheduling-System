@@ -255,7 +255,7 @@ const Employees = ({language, setLanguage}) => {
                     mr: 2,
                   }}
                 >
-                  Profile
+                  {language.profile}
                 </Button>
               </Box>
             </ListItem>

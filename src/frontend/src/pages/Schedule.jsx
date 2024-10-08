@@ -116,10 +116,10 @@ const ScheduleScreen = ({language, setLanguage}) => {
         >
           <Box>
             <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              Manage Your Schedules
+              {language.manage_your_schedule}
             </Typography>
             <Typography variant="subtitle1" gutterBottom>
-              How would you like to schedule?
+              {language.how_would_you_schedule}
             </Typography>
           </Box>
           <Box>
@@ -129,7 +129,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
               onClick={handleAddEmployee}
               sx={{ textTransform: "none", mr: 1 }}
             >
-              Add Employee
+              {language.add_employee}
             </Button>
             <Button
               variant="outlined"
@@ -137,7 +137,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
               onClick={handleExport}
               sx={{ textTransform: "none" }}
             >
-              Export Schedule
+              {language.export_schedule}
             </Button>
           </Box>
         </Box>
@@ -165,7 +165,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
                 renderValue={(selected) => (selected ? selected : "Filter")}
               >
                 <MenuItem value="">
-                  <em>All</em>
+                  <em>{language.all}</em>
                 </MenuItem>
                 <MenuItem value="Shift 1">Shift 1</MenuItem>
                 <MenuItem value="Shift 2">Shift 2</MenuItem>
@@ -205,7 +205,7 @@ const ScheduleScreen = ({language, setLanguage}) => {
                   minWidth: "60px",
                 }}
               >
-                Week {week}
+                {language.week + " " + week}
               </Button>
             ))}
             <IconButton onClick={handlePreviousWeek}>
