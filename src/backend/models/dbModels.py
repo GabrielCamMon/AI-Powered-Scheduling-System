@@ -32,6 +32,7 @@ class Employer(BaseModel):
     contact: str
 
 class Schedule(BaseModel):
+    name: str
     schedule_id: str
     employer_id: str
     start_date: str
@@ -56,6 +57,7 @@ class EmployeeSchedule(BaseModel):
 
 class PredictedSchedule(BaseModel):
     employer_id: str
+    name: str
     schedule_id: str
     employee_schedules: List[EmployeeSchedule]
 
