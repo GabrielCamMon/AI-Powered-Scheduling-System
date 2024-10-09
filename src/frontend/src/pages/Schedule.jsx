@@ -1,20 +1,17 @@
 import { useEffect, useState } from "react";
-import {
-  Box,
-  Container,
-  Button,
-  IconButton,
-} from "@mui/material";
+import { Box, Container, Button, IconButton } from "@mui/material";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
-import { getSchedulesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
+import {
+  getSchedulesByEmployerId,
+  readAllEmployees,
+  sendRequest,
+} from "../utills/utils";
 import TopicComponent from "../components/TopicComponent";
 import RedirectButton from "../routers/RedirectButton";
 import FilterBtn from "../components/FilterBtn";
 import ScheduleComponent from "../components/ScheduleComponent";
 import Dropdown from "../components/Dropdown";
-
-
 
 const employees = [
   {
@@ -101,18 +98,18 @@ const ScheduleScreen = ({ language, setLanguage }) => {
   };
 
   useEffect(() => {
-    getSchedulesByEmployerId("EM1").then((res) =>{
-      console.log("EM1")
-      console.log(res)
-      console.log("EM1")
-      console.log(res)
-      const ems = res.data.map(schedule => schedule.schedule_id)
-      console.log(ems)
-      setFilter(ems)
-    })
-  }, [])
+    getSchedulesByEmployerId("EM1").then((res) => {
+      console.log("EM1");
+      console.log(res);
+      console.log("EM1");
+      console.log(res);
+      const ems = res.data.map((schedule) => schedule.schedule_id);
+      console.log(ems);
+      setFilter(ems);
+    });
+  }, []);
 
-  console.log("hej",filter)
+  console.log("hej", filter);
 
   return (
     <Container maxWidth>
@@ -135,19 +132,11 @@ const ScheduleScreen = ({ language, setLanguage }) => {
               alignItems: "center",
             }}
           >
-            <Button onClick={() => readAllEmployees()}>Fetch Employees</Button>
             <RedirectButton
               to="/employees/addemployees"
               text={language.add_employee}
             />
-            <Button
-              variant="outlined"
-              color="primary"
-              onClick={handleExport}
-              sx={{ textTransform: "none" }}
-            >
-              {language.create_schedule}
-            </Button>
+
             <Button
               variant="outlined"
               color="primary"
