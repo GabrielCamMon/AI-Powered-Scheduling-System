@@ -1,0 +1,2001 @@
+Name,Phone,Address,Email,Date_of_Birth,Preferred_Availability
+Hans Bäckström,08-39 76 75,"Björkstigen 893
+14142 Malmö",eivor94@googlemail.com,1986-08-24,"[[1, 0, 1], [0, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 0, 0]]"
+Linnéa Karlsson,08-084 82 78,"Villavägen 2
+41689 Jönköping",mats52@ohlsson.net,2000-01-27,"[[1, 1, 1], [0, 0, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Lennart Nordström,+46 (0)8 144 233 54,"Ringvägen 883
+34212 Uddevalla",gustafssoncarl@jonsson.se,1975-04-24,"[[0, 0, 0], [0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 0]]"
+Samuel Axelsson,+46 (0)207 033 49,"Furutorget 045
+37680 Malmö",lindblomernst@danielsson.com,1994-11-30,"[[0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 0]]"
+Gunborg Johannesson,059-52 68 54,"Björkstigen 285
+16724 Trollhättan",fredrik44@yahoo.de,1994-06-11,"[[0, 1, 0], [1, 1, 0], [1, 0, 0], [1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 1]]"
+Göte Åkesson,08-337 071 34,"Stortorget 3
+47725 Umeå",nilssonsara@live.se,1980-10-16,"[[0, 0, 1], [0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Gunnar Axelsson,08-42 41 49,"Kyrkogatan 307
+88923 Västerås",maria11@eriksson.com,1991-04-16,"[[1, 1, 1], [1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0], [0, 0, 1]]"
+Elin Nordin,+46 (0)93 80 86 44,"Industrigatan 4
+94203 Kalmar",ojohansson@googlemail.com,1969-05-02,"[[0, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 1, 0], [0, 1, 1], [1, 0, 1]]"
+Andreas Eriksson,+46 (0)280 270 19,"Villagränd 469
+38485 Örebro",albinberg@mattsson.org,1999-07-07,"[[1, 1, 0], [1, 1, 0], [0, 1, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Hanna Svensson,08-572 926 37,"Björkstigen 23
+75866 Eskilstuna",perssonnils@telia.com,1982-06-05,"[[1, 1, 0], [1, 1, 0], [0, 0, 0], [0, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0]]"
+Lena Rosén,0525-605 50,"Järnvägsvägen 877
+60373 Lidköping",barbrokarlsson@swipnet.se,1964-10-18,"[[1, 0, 0], [1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0], [1, 0, 0], [0, 1, 0]]"
+Gunnar Petersson,023-714 22 61,"Ängsgränd 01
+92075 Stockholm",olofssonviktor@jonsson.org,2000-04-30,"[[0, 1, 1], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1]]"
+Ida Andersson,+46 (0)38 25 01 71,"Ängsvägen 531
+98461 Landskrona",perjonsson@swipnet.se,1981-02-26,"[[1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 0, 0], [0, 0, 0]]"
+Erik Johansson,+46 (0)8 466 980 72,"Parkvägen 959
+29816 Borlänge",nystromverner@johansson.se,1983-11-19,"[[0, 1, 0], [1, 0, 0], [0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Ida Svensson,08-937 252 47,"Industrivägen 38
+37461 Alingsås",olssonkerstin@spray.se,1967-08-06,"[[0, 0, 1], [1, 1, 0], [0, 0, 1], [1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 0]]"
+Georg Pettersson,08-00 49 09,"Kyrktorget 2
+34414 Lund",inordin@strom.com,1968-02-20,"[[1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0], [1, 0, 0], [1, 1, 1], [1, 1, 1]]"
+Per Pettersson,093-46 18 86,"Industrigatan 18
+27303 Kristianstad",asakarlsson@googlemail.com,1996-02-13,"[[0, 0, 0], [0, 1, 0], [1, 0, 0], [1, 0, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1]]"
+Margaretha Aronsson,097-10 35 60,"Björkstigen 6
+60220 Ängelholm",ingrid33@telia.com,1976-04-28,"[[1, 0, 1], [1, 0, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1]]"
+Pär Samuelsson,042-612 99 20,"Fabrikstorget 31
+24009 Motala",karin65@gmail.com,1991-12-16,"[[1, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 1], [0, 0, 0], [1, 0, 1]]"
+Leif Nilsson,+46 (0)019 140 56,"Backgatan 3
+26350 Helsingborg",christina40@andersson.com,1979-12-30,"[[0, 0, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0]]"
+Karolina Norberg,08-473 403 61,"Skolgränd 962
+95562 Stockholm",hakan39@googlemail.com,1998-05-31,"[[1, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1], [1, 1, 1], [1, 0, 0]]"
+Sven Johansson,087-68 77 48,"Bäcktorget 0
+98024 Södertälje",nicklas78@karlsson.se,1991-09-05,"[[1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Pontus Svensson,0691-81 84 65,"Ringgatan 009
+50513 Borås",johanssonalexandra@yahoo.de,1958-10-21,"[[0, 0, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 0, 1]]"
+Sven Johansson,08-537 67 52,"Grangatan 3
+25219 Örebro",stigkarlsson@johnsson.net,1968-06-29,"[[0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Viktoria Rosén,0269-67 78 35,"Nyvägen 6
+45170 Uddevalla",jakobssonkarolina@gmail.com,1972-08-21,"[[0, 0, 0], [0, 1, 0], [0, 0, 0], [1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1]]"
+Mikael Nilsson,0268-81 06 61,"Åkertorget 45
+15256 Norrköping",sten05@hermansson.com,1968-12-08,"[[0, 1, 0], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 1, 0], [0, 1, 1], [1, 1, 0]]"
+Johnny Andersson,+46 (0)601 742 54,"Furuvägen 635
+28748 Mölndal",bergstromcecilia@arvidsson.com,2004-11-02,"[[0, 0, 0], [1, 0, 1], [1, 0, 1], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Katarina Lindblad,038-588 91 68,"Stationstorget 321
+77428 Ängelholm",madeleineeriksson@johansson.com,1991-03-17,"[[1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0]]"
+Filip Sandberg,08-79 00 15,"Industrivägen 9
+67102 Sandviken",rnilsson@moberg.org,1977-08-05,"[[0, 0, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [0, 1, 1], [1, 1, 0]]"
+Mattias Holmqvist,036-99 80 75,"Skolvägen 2
+90150 Motala",marianne22@stromberg.com,1968-10-03,"[[1, 1, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 0], [1, 0, 0], [0, 1, 1]]"
+Torsten Eriksson,+46 (0)8 401 658 38,"Skolgatan 481
+75280 Norrköping",nlarsson@yahoo.de,2003-03-06,"[[1, 1, 0], [0, 0, 0], [1, 1, 0], [0, 1, 0], [0, 0, 0], [1, 0, 1], [0, 0, 0]]"
+Marie Andersson,006-166 58 57,"Stortorget 042
+43955 Eskilstuna",gerdkarlsson@gmail.com,1981-08-30,"[[1, 0, 1], [0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 1, 0], [0, 0, 0]]"
+Folke Dahlberg,+46 (0)41 87 59 63,"Idrottsgränd 74
+65376 Landskrona",larsmattsson@lindberg.se,2006-01-09,"[[0, 0, 1], [1, 0, 1], [0, 0, 0], [1, 1, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Karin Andersson,0411-13 05 89,"Parkvägen 3
+59382 Borlänge",ejohansson@johannesson.org,1969-05-25,"[[1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0], [1, 0, 1], [0, 0, 0]]"
+Mikael Andersson,0340-992 59,"Björktorget 71
+73375 Karlskoga",magnusottosson@yahoo.de,1977-11-10,"[[1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Ingrid Ström,08-298 54 35,"Ringstigen 1
+20769 Uppsala",bberglund@swipnet.se,2003-02-22,"[[0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1], [1, 0, 1], [0, 0, 1], [1, 0, 1]]"
+Ragnar Svensson,08-236 19 30,"Kyrkovägen 0
+86173 Ängelholm",lindakarlsson@karlsson.se,1973-10-07,"[[1, 1, 1], [0, 0, 1], [1, 1, 1], [1, 1, 1], [0, 1, 0], [0, 0, 0], [0, 0, 0]]"
+Astrid Nilsson,08-52 56 59,"Industrivägen 77
+97060 Nyköping",filipandersson@lindberg.se,1978-03-28,"[[1, 1, 1], [1, 1, 1], [0, 0, 1], [0, 1, 1], [1, 1, 0], [0, 1, 0], [0, 1, 1]]"
+Vilhelm Andersson,+46 (0)142 193 20,"Strandgatan 793
+24015 Kalmar",erikssonmarie@johansson.se,1978-11-22,"[[0, 1, 1], [0, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Stig Gustafsson,08-260 949 56,"Villagatan 3
+42485 Örebro",anderssonpeter@lofgren.com,1992-05-05,"[[0, 0, 0], [0, 1, 1], [1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 0]]"
+Karin Persson,08-984 03 07,"Storgatan 804
+65108 Karlskrona",erikgustafsson@andersson.se,2002-08-19,"[[1, 0, 1], [0, 1, 0], [1, 1, 0], [1, 1, 0], [0, 1, 0], [0, 0, 0], [1, 0, 0]]"
+Edvard Olsson,0054-546 37,"Granvägen 16
+52725 Skellefteå",karlssonrickard@johansson.com,2003-12-09,"[[1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 0, 1], [1, 1, 0], [0, 1, 1]]"
+Lisa Pettersson,+46 (0)8 155 140 25,"Åkerstigen 1
+29578 Borås",joelhansson@googlemail.com,1964-05-07,"[[1, 0, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 1, 1], [1, 0, 1], [1, 0, 1]]"
+Maria Svensson,+46 (0)13 14 92 39,"Gentorget 299
+63440 Skövde",karin80@googlemail.com,1970-05-12,"[[1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 1]]"
+Hans Jonasson,0331-01 20 89,"Trädgårdsgatan 18
+88839 Trollhättan",michael90@bergstrom.se,2000-03-01,"[[0, 1, 1], [0, 1, 1], [1, 0, 0], [1, 0, 0], [1, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Christina Svensson,08-564 67 59,"Ringstigen 5
+41466 Södertälje",eric06@googlemail.com,1959-04-18,"[[1, 1, 1], [0, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 0], [1, 0, 1], [0, 1, 1]]"
+Karin Persson,0750-81 96 68,"Ekvägen 5
+93109 Karlskrona",christinaandersson@pettersson.com,2005-03-16,"[[0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 0]]"
+Peter Blomberg,08-850 545 15,"Industritorget 260
+42359 Uddevalla",karlssoningrid@berg.com,1988-04-30,"[[1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Lars Andersson,+46 (0)21 23 28 96,"Villastigen 85
+38473 Nyköping",hnygren@johansson.org,1986-10-31,"[[0, 0, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 1], [1, 1, 1]]"
+Olof Eriksson,0809-237 31,"Backgatan 55
+29627 Karlstad",david04@googlemail.com,1959-10-06,"[[0, 1, 1], [0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Bertil Johnsson,+46 (0)509 247 17,"Idrottstorget 172
+58400 Linköping",viktorlarsson@olausson.com,2002-06-25,"[[1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1]]"
+Linda Johansson,08-373 65 92,"Järnvägsgränd 9
+88889 Skellefteå",knut22@googlemail.com,1975-07-07,"[[0, 1, 1], [0, 1, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1], [1, 1, 0], [0, 0, 1]]"
+Sigurd Karlsson,025-73 18 90,"Åkervägen 85
+19706 Trollhättan",rasmus00@telia.com,1984-02-14,"[[1, 0, 1], [1, 0, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [1, 0, 1]]"
+Gunnar Eriksson,+46 (0)8 407 742 36,"Trädgårdsvägen 582
+35202 Eskilstuna",angelicahenriksson@swipnet.se,1976-08-16,"[[0, 1, 0], [0, 1, 0], [1, 0, 1], [1, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0]]"
+Eva Andersson,08-37 49 11,"Ängsvägen 13
+35120 Skövde",gustafssonbritt-marie@gmail.com,1983-08-12,"[[1, 1, 0], [1, 0, 0], [0, 0, 1], [0, 0, 0], [0, 0, 0], [0, 0, 0], [1, 1, 1]]"
+Erik Larsson,0640-78 67 52,"Åkergatan 3
+72875 Växjö",dahlstrombertil@spray.se,2004-01-21,"[[0, 1, 1], [0, 1, 0], [0, 1, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1], [1, 0, 1]]"
+Harriet Olofsson,+46 (0)60 03 19 04,"Furustigen 487
+22829 Göteborg",irenehakansson@yahoo.de,1976-04-28,"[[0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 0], [1, 1, 0], [0, 1, 0], [1, 1, 1]]"
+Marianne Åberg,043-407 16 25,"Kyrkogränd 11
+92083 Alingsås",blomkurt@olsson.se,1959-07-03,"[[0, 1, 1], [1, 1, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 1, 1]]"
+Christer Nilsson,+46 (0)89 49 39 44,"Aspvägen 69
+90914 Alingsås",matsjonsson@telia.com,1965-10-28,"[[1, 1, 1], [0, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Ingrid Sandström,+46 (0)484 167 59,"Skolgränd 714
+53958 Borlänge",esundstrom@karlsson.se,1993-09-02,"[[0, 1, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1], [0, 1, 0], [1, 0, 1], [1, 0, 1]]"
+Allan Söderberg,+46 (0)09 90 78 67,"Stationsgatan 88
+41090 Göteborg",borgingrid@live.se,1965-07-14,"[[0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 0, 0], [1, 1, 1], [0, 0, 0], [0, 0, 0]]"
+Rolf Lundgren,086-722 26 81,"Industrigränd 472
+55534 Karlskrona",elarsson@telia.com,1990-05-15,"[[0, 1, 1], [0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [0, 1, 1], [1, 1, 0]]"
+Sara Larsson,08-529 88 42,"Trädgårdstorget 0
+85590 Falun",elisabethandersson@svensson.org,1985-10-28,"[[1, 1, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 0], [1, 0, 0]]"
+Barbro Olsson,0344-52 41 87,"Parkvägen 79
+75069 Västerås",anderssonnils@mattsson.org,1993-02-18,"[[1, 1, 0], [0, 1, 0], [0, 0, 0], [0, 1, 0], [0, 1, 1], [1, 0, 1], [1, 1, 0]]"
+Eva Andersson,+46 (0)410 648 37,"Furugatan 33
+94558 Linköping",axelssongunilla@yahoo.de,1979-09-20,"[[0, 0, 0], [1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 1, 1], [1, 1, 0], [1, 1, 1]]"
+Karin Nilsson,0533-53 25 31,"Skogsvägen 238
+44509 Ängelholm",tommylarsson@johansson.se,2000-09-28,"[[0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Gunnel Falk,+46 (0)69 33 62 69,"Skogsgatan 294
+22944 Kalmar",lars82@ericsson.com,1978-11-06,"[[1, 1, 0], [0, 0, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1], [0, 0, 0]]"
+Erik Andersson,+46 (0)52 10 34 70,"Ängstorget 3
+52949 Karlstad",ragnhild87@larsson.se,1991-06-24,"[[0, 0, 0], [1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 0, 0]]"
+Marianne Andersson,+46 (0)231 164 95,"Parkgatan 1
+99492 Borås",oeriksson@googlemail.com,2003-09-19,"[[0, 0, 1], [1, 1, 0], [1, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 0]]"
+Karin Lindström,08-58 40 00,"Kyrkgatan 04
+67322 Göteborg",vmartinsson@yahoo.de,1992-12-14,"[[1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 1, 1]]"
+Iréne Karlsson,08-739 725 97,"Kyrkgatan 869
+97874 Stockholm",maria15@andersson.com,1960-10-10,"[[1, 0, 1], [0, 0, 1], [0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 1, 0], [0, 0, 1]]"
+Elisabet Jansson,+46 (0)758 730 99,"Ringgatan 911
+32216 Trollhättan",lisa25@gustafsson.com,1981-04-26,"[[0, 1, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 0], [0, 0, 1], [0, 0, 0]]"
+Linnea Larsson,08-356 89 56,"Bäckstigen 585
+18601 Stockholm",njohansson@eriksson.org,2003-01-23,"[[0, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 1]]"
+Elisabeth Holmberg,08-43 12 34,"Nyvägen 271
+59985 Falun",anderssonlars@gmail.com,1984-05-14,"[[1, 1, 0], [1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1], [0, 1, 0]]"
+Hans Olsson,026-673 78 28,"Backgränd 8
+30714 Södertälje",usjostrom@spray.se,1973-08-10,"[[1, 0, 1], [1, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0]]"
+Carina Hallberg,024-05 52 19,"Fabriksvägen 736
+24707 Helsingborg",anderssonjessica@yahoo.de,1970-11-24,"[[1, 0, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [1, 1, 0], [0, 0, 1], [0, 0, 1]]"
+Ingegerd Karlsson,08-067 275 75,"Skolgatan 05
+11088 Västerås",elisabeteriksson@swipnet.se,1994-02-09,"[[0, 0, 0], [0, 1, 1], [0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 1]]"
+Lennart Johansson,0148-845 91,"Grangränd 929
+88015 Lund",erikpersson@live.se,1979-05-10,"[[1, 1, 0], [0, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 0], [0, 0, 0]]"
+Per Jansson,08-138 016 03,"Villavägen 095
+76920 Sandviken",kennethandersson@andersson.se,2004-12-20,"[[0, 1, 1], [1, 0, 1], [0, 0, 1], [1, 0, 0], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Maria Aronsson,0611-988 68,"Stationsvägen 15
+30032 Ängelholm",nilssonmarita@telia.com,1991-06-18,"[[1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0], [1, 0, 1]]"
+Axel Gunnarsson,063-52 95 84,"Parkvägen 140
+75659 Sundsvall",jeriksson@swipnet.se,1979-04-19,"[[1, 0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 1, 0]]"
+Karl Pålsson,08-76 54 77,"Strandgränd 19
+50145 Skellefteå",djohansson@spray.se,1969-10-17,"[[0, 1, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 0, 0]]"
+Berit Eriksson,009-60 10 91,"Backstigen 328
+14459 Varberg",svea84@gmail.com,2002-09-04,"[[1, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 0, 0], [0, 0, 1]]"
+Maria Larsson,0409-62 46 09,"Ängsgränd 7
+18142 Växjö",felicia49@pettersson.se,1983-01-11,"[[0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 0, 0]]"
+Karl Andersson,0770-39 97 53,"Kyrkgatan 5
+31455 Gävle",wnilsson@andersson.com,1997-10-01,"[[1, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 1, 1]]"
+Michael Fredriksson,+46 (0)115 377 69,"Trädgårdsstigen 047
+62413 Linköping",yknutsson@yahoo.de,1996-06-16,"[[1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Sven Pettersson,+46 (0)8 185 271 44,"Asptorget 651
+55701 Göteborg",zjansson@live.se,1975-03-20,"[[1, 0, 0], [1, 1, 1], [1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0]]"
+Per Jansson,0303-596 83,"Genvägen 5
+60441 Lidingö",linneamoller@larsson.se,1989-09-18,"[[0, 1, 0], [1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1]]"
+Mary Andersson,08-084 980 56,"Skolvägen 203
+79288 Växjö",ekarlsson@gmail.com,1959-06-17,"[[1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Björn Johansson,+46 (0)8 363 940 65,"Åkergatan 1
+60574 Motala",jenniekarlsson@jonsson.com,1971-10-26,"[[1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Mona Boman,+46 (0)99 75 06 11,"Furugränd 79
+79671 Lund",ceciliasvensson@ostlund.se,1988-10-08,"[[1, 0, 0], [0, 1, 1], [1, 1, 1], [0, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 1]]"
+Sandra Karlsson,08-602 207 55,"Skolgatan 12
+80521 Motala",davidssonmarie@pedersen.com,1969-04-06,"[[0, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0], [0, 0, 0], [1, 0, 1], [1, 0, 1]]"
+Kristina Olsson,+46 (0)8 881 157 90,"Ringstigen 63
+37291 Borlänge",dpersson@spray.se,1974-09-21,"[[1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0]]"
+Sara Henriksson,08-145 80 58,"Stationsgränd 138
+37333 Landskrona",karlsoderlund@telia.com,1984-11-09,"[[1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1]]"
+Maria Olsson,+46 (0)04 82 21 72,"Björkgatan 4
+12353 Ängelholm",evert17@eriksson.com,1986-01-03,"[[1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 0, 0], [0, 1, 1]]"
+Sven Svensson,08-067 508 78,"Bäckgatan 86
+26522 Lund",sven70@googlemail.com,1974-10-29,"[[1, 0, 0], [0, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 1, 1], [1, 1, 1]]"
+Roland Isaksson,0691-995 80,"Gengatan 783
+95308 Sandviken",ingeborgjonsson@swipnet.se,1974-05-05,"[[1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 1, 1], [0, 1, 1], [0, 0, 0], [1, 1, 0]]"
+Marie Ottosson,0986-89 99 08,"Furutorget 272
+86676 Uppsala",larssonjonas@bjorkman.com,1995-04-02,"[[0, 1, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Anna Karlsson,+46 (0)75 74 74 47,"Fabriksgatan 7
+52548 Helsingborg",qlundqvist@telia.com,1984-04-07,"[[1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0]]"
+Tom Nordin,0875-51 14 38,"Aspgatan 0
+58523 Lidingö",maria61@gmail.com,1987-09-03,"[[0, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1]]"
+Gunnar Karlsson,+46 (0)8 177 900 31,"Skogstorget 02
+85542 Falun",yvonnepettersson@live.se,1962-07-11,"[[0, 0, 1], [1, 1, 0], [1, 1, 0], [1, 1, 0], [1, 0, 1], [0, 1, 0], [1, 0, 1]]"
+Jörgen Pettersson,054-89 68 20,"Aspgränd 948
+54725 Nyköping",karlssongun@telia.com,1967-09-21,"[[0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 1], [1, 0, 0], [0, 0, 0], [0, 0, 1]]"
+Ulrika Gunnarsson,08-085 437 48,"Ringvägen 646
+80123 Sandviken",marcusnilsson@telia.com,1959-05-17,"[[1, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 1, 1]]"
+Anna Lindén,08-40 77 09,"Kyrkovägen 5
+47739 Lidingö",bengtssonbirgitta@spray.se,1974-03-29,"[[1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 0, 0], [0, 1, 0]]"
+Erik Nilsson,08-88 00 06,"Furutorget 79
+96766 Örnsköldsvik",lundgrenevelina@eklund.com,1959-10-09,"[[0, 0, 0], [0, 1, 1], [1, 0, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Caroline Johansson,048-650 16 79,"Järnvägsstigen 05
+86813 Borås",nilssoneva@googlemail.com,1974-11-25,"[[1, 0, 0], [0, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 1]]"
+Barbro Pettersson,0981-565 03,"Industrigatan 649
+35369 Trollhättan",anna83@spray.se,1959-03-06,"[[0, 0, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1]]"
+Carolina Henriksson,+46 (0)8 468 622 45,"Björkgatan 220
+61078 Sundsvall",karinmattsson@gmail.com,1965-05-13,"[[1, 0, 0], [1, 1, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+Ingegerd Svensson,010-69 02 32,"Åkervägen 5
+38580 Södertälje",andreassonemelie@goransson.se,2002-03-06,"[[1, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0], [1, 1, 1], [0, 0, 1], [1, 1, 0]]"
+Henrik Johansson,08-42 53 79,"Industrigatan 096
+86642 Växjö",wolausson@live.se,2003-05-23,"[[1, 1, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Mathias Åberg,+46 (0)8 114 014 09,"Industritorget 7
+22977 Örnsköldsvik",johanssongoran@svensson.com,1990-11-14,"[[0, 1, 1], [0, 0, 1], [1, 1, 1], [1, 0, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0]]"
+Karl Gustafsson,0418-795 12,"Strandtorget 565
+90284 Karlskoga",gudrun91@swipnet.se,2002-05-25,"[[1, 0, 0], [0, 1, 1], [0, 0, 1], [1, 0, 0], [0, 1, 0], [0, 0, 0], [0, 0, 0]]"
+Olof Karlsson,0602-108 33,"Kyrkogränd 765
+80346 Alingsås",plindstrom@googlemail.com,1983-11-07,"[[1, 0, 0], [0, 0, 0], [0, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 0], [0, 0, 1]]"
+Christer Berntsson,+46 (0)42 74 47 61,"Ängstorget 7
+94110 Mölndal",nilssoncecilia@pettersson.net,1987-11-14,"[[0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1], [1, 0, 0], [0, 1, 0], [1, 1, 1]]"
+Maria Lundgren,08-574 424 30,"Kyrkvägen 773
+58929 Lidingö",jkarlsson@telia.com,1974-06-05,"[[1, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 0, 0]]"
+Bernt Jakobsson,+46 (0)051 215 39,"Parkgatan 232
+70275 Mölndal",christine71@spray.se,1985-05-16,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [1, 1, 1], [0, 0, 1], [0, 0, 0], [1, 1, 1]]"
+Carl Falk,08-720 487 94,"Kvarnvägen 39
+91757 Skellefteå",gunnarssonmarie@adolfsson.net,1973-02-25,"[[0, 1, 0], [0, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1]]"
+Mats Svensson,+46 (0)8 355 187 71,"Furugatan 500
+17505 Sundsvall",nilsolsson@larsson.com,1993-12-01,"[[1, 0, 1], [0, 1, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1]]"
+Emil Persson,+46 (0)16 07 27 05,"Skogsgatan 147
+71787 Umeå",uaronsson@jonsson.net,2002-08-24,"[[1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 0], [1, 0, 0], [1, 0, 1]]"
+Anders Nilsson,016-940 83 93,"Idrottsgatan 4
+65020 Karlskoga",holmeinar@johansson.com,1962-12-22,"[[0, 1, 1], [0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 0, 1], [1, 0, 0]]"
+David Nilsson,08-88 43 33,"Bäckvägen 7
+19910 Ängelholm",xandersson@aronsson.se,2006-09-23,"[[1, 0, 0], [0, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0], [0, 1, 0], [1, 1, 1]]"
+Erik Persson,+46 (0)8 205 216 30,"Ängsgränd 1
+36839 Motala",jjohansson@live.se,2001-02-03,"[[0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1], [0, 1, 1], [0, 0, 1], [1, 0, 1]]"
+Anna Rosén,077-24 02 30,"Trädgårdsstigen 5
+21221 Nyköping",ulundstrom@henriksson.se,1995-04-13,"[[1, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 1], [1, 0, 1], [1, 1, 0], [1, 1, 0]]"
+Jan Persson,+46 (0)354 647 43,"Stationsstigen 772
+89039 Stockholm",torstenkarlsson@gmail.com,1999-09-30,"[[1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0]]"
+Conny Andersson,079-12 32 29,"Kyrkogränd 9
+31884 Lund",tabrahamsson@rosen.net,1974-10-26,"[[0, 1, 0], [0, 0, 0], [0, 1, 1], [0, 1, 0], [0, 0, 0], [0, 0, 0], [1, 0, 0]]"
+Barbro Nyberg,+46 (0)19 29 30 31,"Skogsgatan 02
+28861 Trollhättan",astridkarlsson@johansson.se,2001-11-26,"[[1, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0]]"
+Gösta Jönsson,0330-02 71 75,"Skolgatan 1
+88038 Varberg",olssoningegard@yahoo.de,2001-01-21,"[[1, 0, 1], [1, 0, 1], [0, 0, 1], [1, 1, 1], [1, 1, 1], [1, 1, 0], [1, 1, 0]]"
+Bengt Persson,056-58 98 23,"Bäckgatan 0
+81610 Norrköping",dahlbergmaria@jonsson.com,1974-06-30,"[[0, 0, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 1]]"
+Tord Samuelsson,08-788 370 07,"Kvarnvägen 2
+83519 Skövde",bergstrommargareta@hedlund.org,1997-01-13,"[[0, 0, 1], [1, 1, 0], [0, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 1], [0, 1, 0]]"
+Birgit Franzén,08-765 63 85,"Skogsstigen 272
+52888 Trollhättan",lindelsa@lindberg.net,1993-03-03,"[[0, 0, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 1, 0], [1, 0, 1], [1, 0, 1]]"
+Bo Bengtsson,08-219 81 33,"Villastigen 666
+81759 Växjö",johanssonemelie@bergman.org,1975-09-19,"[[1, 1, 0], [1, 1, 1], [0, 1, 0], [1, 0, 0], [0, 1, 0], [0, 0, 0], [1, 1, 1]]"
+Rolf Nilsson,083-57 16 25,"Strandgatan 70
+47122 Lund",martin19@knutsson.se,1996-09-01,"[[1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Rune Olofsson,+46 (0)278 899 26,"Aspvägen 53
+63376 Jönköping",xandersson@swipnet.se,1985-03-22,"[[0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0]]"
+Olof Johansson,+46 (0)8 126 934 07,"Aspstigen 66
+73460 Varberg",evertborg@karlsson.org,2004-04-14,"[[1, 1, 1], [0, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 0]]"
+Henrik Hedberg,08-18 05 99,"Björkgatan 7
+44301 Helsingborg",olovolsson@spray.se,2003-02-15,"[[0, 1, 1], [0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0]]"
+Edit Svensson,0908-772 76,"Nygatan 3
+13171 Nyköping",xcarlsson@eriksson.com,1960-11-17,"[[1, 0, 0], [0, 0, 1], [1, 0, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 1]]"
+Carl Borg,08-280 575 93,"Ängsstigen 121
+12335 Sandviken",elisabet71@lindgren.se,1961-11-04,"[[1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 1], [1, 1, 0]]"
+Ingegerd Lindström,+46 (0)71 64 15 58,"Backgränd 9
+98608 Nyköping",lisbeth47@swipnet.se,1973-12-05,"[[1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0]]"
+Anders Pettersson,08-906 36 99,"Idrottsvägen 136
+46419 Piteå",janandersson@lindgren.se,2005-12-27,"[[0, 1, 1], [0, 0, 1], [1, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 1]]"
+Elisabeth Andersson,08-147 971 42,"Furugatan 808
+40738 Helsingborg",larssonsimon@yahoo.de,1972-01-30,"[[1, 1, 0], [1, 1, 0], [1, 0, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 1, 1]]"
+Elisabet Andersson,08-86 98 69,"Järnvägsgatan 032
+69666 Karlskrona",goran33@knutsson.com,1961-01-04,"[[0, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0]]"
+Leif Lundberg,+46 (0)725 220 46,"Stationsgatan 4
+92359 Motala",kerstin39@telia.com,1974-01-30,"[[0, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1]]"
+Caroline Lindström,083-551 66 55,"Strandvägen 49
+90450 Jönköping",erikssonerik@spray.se,2002-11-12,"[[1, 1, 0], [0, 1, 0], [0, 1, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0]]"
+Birgitta Nilsson,+46 (0)167 060 40,"Ringvägen 310
+87145 Lidingö",akessonmaria@johansson.com,1973-11-30,"[[0, 0, 0], [1, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0, 0], [0, 1, 0], [0, 1, 1]]"
+Jan Karlsson,0499-97 01 27,"Kyrkostigen 9
+97668 Nyköping",gustafssonelsa@spray.se,1959-04-10,"[[1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1], [0, 1, 1], [0, 1, 1]]"
+Rolf Andersson,08-041 328 27,"Backgatan 203
+41184 Karlskrona",arnold69@telia.com,1987-05-16,"[[1, 0, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Arne Hansen,08-837 345 11,"Fabriksgatan 58
+51317 Sandviken",mikaeleriksson@telia.com,1987-12-16,"[[0, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1]]"
+Eva Holmström,+46 (0)8 916 496 60,"Idrottsstigen 7
+48990 Umeå",hellbergarnold@yahoo.de,1960-09-19,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 0], [0, 0, 0]]"
+Ingela Karlsson,071-640 75 03,"Villagatan 7
+10239 Lund",gunilla73@yahoo.de,1977-12-01,"[[0, 1, 0], [1, 1, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 0, 0]]"
+Viola Holmqvist,+46 (0)402 232 43,"Stationsvägen 30
+85253 Trelleborg",sigvardpettersson@gmail.com,1962-07-27,"[[0, 0, 1], [1, 0, 1], [1, 1, 0], [0, 0, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0]]"
+Britt Svensson,+46 (0)650 786 97,"Skolgränd 448
+56101 Örebro",jlarsson@aronsson.se,1994-01-25,"[[1, 0, 0], [0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 1, 1]]"
+Peter Svensson,+46 (0)538 593 55,"Järnvägsvägen 419
+95524 Karlskrona",olssonleif@live.se,1996-09-29,"[[0, 0, 0], [0, 0, 1], [1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Patrik Johansson,050-122 97 58,"Stationsvägen 8
+21572 Örnsköldsvik",juliapettersson@telia.com,1995-03-17,"[[0, 0, 1], [0, 1, 0], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1]]"
+Margit Lundqvist,08-159 27 68,"Kvarnstigen 1
+11438 Östersund",ulf19@lindqvist.com,1995-01-24,"[[1, 0, 1], [1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0], [1, 0, 0]]"
+Åsa Olsson,08-69 12 74,"Skogsvägen 702
+54552 Piteå",bergqvistkenneth@andersson.com,1978-06-29,"[[0, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 1, 0]]"
+Maria Nilsson,08-379 55 33,"Kyrkogatan 8
+60477 Lidingö",sandbergmargareta@sandstrom.org,1973-01-12,"[[1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 1]]"
+Ingeborg Eklund,08-575 464 43,"Fabriksgränd 9
+47453 Motala",johanssoninger@yahoo.de,1982-05-29,"[[0, 0, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1]]"
+Anna Carlsson,0466-11 44 48,"Industrigränd 0
+96762 Eskilstuna",ingegard48@gmail.com,1998-07-16,"[[0, 1, 1], [0, 1, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Wilhelm Johannesson,050-891 90 28,"Parkstigen 32
+15223 Örebro",karlsvensson@gmail.com,2006-01-25,"[[1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [0, 1, 1]]"
+Leif Johansson,+46 (0)325 786 57,"Skolgatan 34
+80680 Karlskoga",gustafssonkurt@telia.com,1996-06-23,"[[1, 0, 1], [0, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 1, 0]]"
+Gunnar Svensson,+46 (0)54 11 57 08,"Parktorget 10
+39181 Landskrona",lolsson@telia.com,1966-10-19,"[[0, 1, 0], [0, 0, 0], [0, 1, 1], [0, 1, 1], [1, 0, 0], [1, 0, 0], [0, 1, 0]]"
+Helena Karlsson,08-791 045 81,"Furustigen 69
+77621 Falun",yekman@jonsson.se,1967-10-08,"[[0, 1, 0], [0, 0, 0], [0, 0, 0], [0, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 0]]"
+Andreas Svensson,08-205 93 39,"Björktorget 24
+85588 Gävle",torenorman@live.se,1989-04-24,"[[0, 1, 1], [0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Egon Nordin,+46 (0)757 131 91,"Grantorget 248
+62163 Falun",bgustafsson@berglund.net,1986-10-25,"[[1, 0, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Katarina Edlund,066-021 80 80,"Åkervägen 82
+60066 Halmstad",jorgen49@bergman.com,1996-04-12,"[[1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 1, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1]]"
+Susanne Hägglund,0760-79 39 83,"Backgatan 09
+67888 Piteå",esvensson@martinsson.com,1991-09-29,"[[0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 1, 0], [1, 1, 0], [0, 0, 0], [1, 1, 0]]"
+Elisabeth Göransson,009-92 32 94,"Stationsgatan 0
+73570 Landskrona",karlssonmartin@googlemail.com,2003-06-16,"[[1, 0, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 0]]"
+Anna Johansson,070-655 01 44,"Granvägen 8
+38066 Lidköping",astridhakansson@olsson.se,1970-05-02,"[[0, 1, 1], [1, 0, 1], [0, 0, 0], [1, 1, 0], [0, 1, 0], [1, 1, 0], [1, 1, 1]]"
+Maria Persson,08-113 287 49,"Gentorget 460
+86119 Varberg",stefan91@sandberg.se,1993-03-13,"[[0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 0], [1, 0, 1], [0, 0, 1], [1, 1, 1]]"
+Kristina Moberg,0325-60 07 03,"Backgatan 100
+25705 Malmö",karin85@googlemail.com,2004-08-11,"[[0, 0, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 1, 1], [1, 0, 0]]"
+Anna Jansson,+46 (0)8 555 577 43,"Järnvägsvägen 4
+64077 Uddevalla",eva34@karlsson.net,1974-07-12,"[[1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 0], [0, 1, 1]]"
+Anders Olsson,08-987 54 30,"Järnvägsgatan 430
+48134 Borlänge",julia29@googlemail.com,1986-09-03,"[[1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 0, 0], [1, 0, 1]]"
+Linnéa Olofsson,08-925 433 25,"Parkgränd 971
+53884 Uppsala",tpersson@gmail.com,1973-08-21,"[[1, 0, 1], [0, 0, 1], [1, 0, 0], [0, 1, 1], [0, 1, 1], [1, 0, 0], [0, 0, 0]]"
+Gun Nordin,+46 (0)8 776 813 12,"Gengränd 27
+35016 Varberg",janjohansson@live.se,1974-12-22,"[[0, 0, 0], [1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 1, 1], [0, 1, 0], [1, 1, 0]]"
+Ellinor Karlsson,+46 (0)325 456 94,"Parkvägen 2
+95539 Jönköping",sven47@spray.se,1984-04-07,"[[0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 1, 1], [0, 0, 1], [1, 0, 1], [1, 1, 0]]"
+Margareta Andersson,+46 (0)11 91 97 89,"Skolgatan 77
+84807 Sundsvall",johannes43@yahoo.de,2003-04-26,"[[1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1], [0, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Agneta Hansson,08-235 33 79,"Aspgatan 155
+57378 Lidköping",zhansson@svensson.se,1995-09-14,"[[0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 1]]"
+Gun Månsson,08-295 663 47,"Industrigränd 8
+32220 Piteå",christianjohansson@telia.com,1975-04-04,"[[0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 0, 0], [0, 1, 1]]"
+Birgitta Arvidsson,08-969 949 06,"Trädgårdstorget 02
+21152 Borås",tony26@spray.se,1995-07-07,"[[0, 1, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1], [1, 0, 1]]"
+Alf Nilsson,+46 (0)07 78 36 05,"Furuvägen 586
+82928 Sundsvall",ullakarlsson@johansson.se,1982-08-19,"[[0, 0, 1], [1, 1, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1], [1, 1, 0]]"
+Jonas Wahlström,040-93 27 48,"Åkergränd 37
+13489 Lidingö",spersson@jakobsson.org,1981-08-19,"[[1, 1, 0], [1, 1, 0], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0], [1, 1, 1]]"
+Jan Bergström,08-64 29 58,"Aspgränd 53
+83838 Trollhättan",helena63@bergman.net,1968-11-27,"[[0, 1, 0], [0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1]]"
+Hanna Jönsson,08-377 67 08,"Björkvägen 15
+30275 Lidingö",ingereklund@persson.com,1990-03-10,"[[1, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 1], [0, 0, 0], [0, 1, 1]]"
+Carl Lundqvist,069-74 60 25,"Grangränd 39
+67410 Malmö",kjellsvensson@yahoo.de,2006-07-17,"[[1, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 1], [1, 1, 1], [1, 1, 0], [1, 1, 0]]"
+Lisa Hedlund,08-94 70 50,"Stationsstigen 6
+63624 Umeå",dahlgrenper@johansson.com,1965-05-28,"[[1, 0, 0], [1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 0], [0, 0, 1], [1, 0, 0]]"
+Bertil Olsson,071-76 42 83,"Trädgårdsvägen 514
+79322 Göteborg",anderssonmikael@yahoo.de,1999-05-27,"[[0, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0], [1, 0, 1]]"
+Louise Nilsson,+46 (0)770 049 21,"Skogsgränd 189
+27739 Stockholm",bnilsson@telia.com,1980-04-20,"[[0, 0, 0], [1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [1, 1, 1]]"
+Olov Söderberg,08-57 45 71,"Skolgränd 395
+55303 Västerås",helenanorberg@nilsson.net,1974-08-12,"[[1, 0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 0], [1, 1, 1], [0, 1, 1], [1, 1, 1]]"
+Barbro Larsson,0319-891 59,"Stationsgatan 612
+51955 Karlstad",candersson@googlemail.com,1999-01-01,"[[0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 0, 0]]"
+Sonja Olsson,+46 (0)8 665 132 47,"Kyrkotorget 41
+97913 Skellefteå",yjonsson@fredriksson.se,2004-04-11,"[[0, 0, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [0, 0, 0], [1, 1, 1], [0, 0, 1]]"
+Ingeborg Karlsson,08-695 931 93,"Nyvägen 566
+25481 Umeå",ingerandersson@nilsson.se,1964-05-18,"[[1, 1, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 1, 1], [1, 1, 1]]"
+Eva Lindström,0007-74 04 63,"Järnvägstorget 3
+35995 Helsingborg",vjansson@karlsson.com,1998-07-31,"[[1, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 0, 0]]"
+Erik Hägglund,0141-543 14,"Backgatan 461
+39596 Trelleborg",fredrik07@gmail.com,2002-08-14,"[[1, 1, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 1]]"
+Maria Olsson,074-55 07 91,"Nygatan 920
+80167 Helsingborg",gunnar31@jonsson.se,1966-06-29,"[[1, 0, 0], [1, 1, 0], [1, 0, 1], [0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 0, 0]]"
+Daniel Andersson,08-39 59 04,"Ängsgatan 28
+41001 Skövde",fsvensson@gmail.com,1987-12-31,"[[0, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 0], [0, 0, 0], [1, 1, 0], [0, 1, 1]]"
+Lars Johansson,08-351 379 59,"Skolgränd 64
+26417 Örebro",elisabeth03@mansson.com,1991-07-04,"[[0, 1, 0], [0, 1, 1], [1, 0, 1], [1, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1]]"
+Linnéa Nilsson,08-251 47 11,"Parkstigen 099
+35750 Umeå",ingegard41@karlsson.com,1987-12-08,"[[1, 0, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 1], [1, 0, 0]]"
+Britta Andreasson,+46 (0)71 53 04 01,"Aspgatan 3
+30921 Malmö",anneliekarlsson@karlsson.se,1971-06-10,"[[1, 0, 1], [0, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0, 1], [1, 1, 1], [1, 0, 1]]"
+Emilia Gustafsson,08-53 44 51,"Idrottsgatan 29
+48560 Lidköping",dennisbjork@aronsson.se,1962-11-18,"[[1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 0, 0]]"
+Gunnar Månsson,08-088 55 53,"Skogsgränd 3
+23278 Motala",teriksson@berg.org,1989-09-27,"[[1, 0, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [0, 1, 1]]"
+Ingeborg Lindgren,0577-090 75,"Trädgårdsvägen 528
+72041 Östersund",wjonsson@andersson.org,1979-06-22,"[[0, 0, 0], [1, 0, 0], [0, 0, 0], [0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 0, 1]]"
+Ingegerd Nilsson,+46 (0)447 524 37,"Backgränd 142
+42200 Linköping",erikjonasson@gmail.com,1997-11-29,"[[1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1]]"
+Albert Håkansson,002-14 14 60,"Kvarngränd 34
+94221 Falun",anita80@yahoo.de,1989-01-02,"[[0, 0, 1], [1, 1, 0], [0, 0, 0], [0, 0, 1], [1, 1, 1], [1, 0, 1], [1, 1, 1]]"
+Arne Jonsson,08-350 72 76,"Björkvägen 2
+37659 Karlskrona",ebba34@yahoo.de,1986-09-16,"[[1, 0, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1]]"
+Carl Boström,08-957 225 70,"Parktorget 30
+38772 Skövde",anders23@live.se,1972-11-21,"[[1, 0, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0]]"
+Alf Eriksson,+46 (0)8 681 590 28,"Skolvägen 4
+62685 Lidingö",niclasjohansson@swipnet.se,1967-10-22,"[[0, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1]]"
+Bertil Lundberg,0475-10 01 61,"Backtorget 65
+34048 Västerås",ueriksson@swipnet.se,1977-12-27,"[[0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 0]]"
+Sara Olsson,+46 (0)332 629 67,"Aspgatan 6
+51792 Karlstad",jankarlsson@johansson.se,1984-11-14,"[[0, 1, 1], [0, 1, 1], [1, 1, 1], [0, 0, 1], [0, 0, 0], [1, 1, 1], [0, 1, 1]]"
+Emilia Karlsson,041-99 14 47,"Ekgatan 17
+70637 Lidingö",nilssonper@gustafsson.com,1968-08-28,"[[1, 0, 1], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 0], [1, 0, 1], [0, 1, 1]]"
+Kenneth Karlsson,+46 (0)42 01 59 28,"Idrottsgränd 8
+24486 Helsingborg",eklundlars@googlemail.com,1998-05-25,"[[1, 1, 0], [1, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 1]]"
+Karl Lindberg,+46 (0)17 02 13 72,"Parktorget 853
+35153 Karlskrona",asa71@yahoo.de,1981-10-03,"[[0, 1, 0], [1, 0, 1], [1, 0, 1], [0, 1, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1]]"
+Patrik Eriksson,0715-130 50,"Kyrktorget 220
+50674 Varberg",taberg@live.se,1961-11-08,"[[1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Alf Nilsson,+46 (0)953 077 09,"Idrottsgatan 4
+10964 Växjö",simon29@swipnet.se,1959-05-27,"[[1, 0, 1], [0, 1, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 1, 1]]"
+Eva Jonsson,0823-97 04 04,"Skolgatan 57
+54143 Lund",asanorberg@jonsson.se,1992-07-24,"[[1, 1, 0], [1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 0]]"
+Conny Sundin,052-506 97 73,"Ekgränd 0
+86536 Stockholm",anne12@jakobsson.se,1985-08-29,"[[1, 0, 0], [0, 0, 1], [1, 0, 1], [1, 1, 0], [0, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Rut Jönsson,+46 (0)149 002 54,"Idrottsvägen 377
+44809 Lund",olssonmaria@mattsson.com,1966-05-19,"[[1, 1, 0], [0, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 1], [0, 1, 0], [0, 1, 0]]"
+Anders Larsson,0050-81 30 29,"Kyrkogatan 455
+50051 Varberg",margareta82@lindgren.com,1963-12-04,"[[0, 0, 0], [0, 0, 0], [1, 0, 1], [1, 0, 1], [0, 1, 0], [0, 1, 0], [0, 1, 0]]"
+Karin Lundqvist,+46 (0)8 315 662 97,"Kyrkogränd 4
+70379 Karlstad",ularsson@spray.se,2004-09-04,"[[0, 1, 1], [1, 0, 0], [1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Gun Mårtensson,0181-086 86,"Skolgatan 99
+33472 Sundsvall",tommyisaksson@strandberg.se,1997-04-05,"[[0, 1, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0]]"
+Ingegärd Jansson,0282-56 49 25,"Ängsstigen 2
+60488 Linköping",ijansson@blom.org,1998-04-16,"[[1, 1, 0], [1, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0]]"
+Sara Nilsson,+46 (0)81 29 35 51,"Skolgränd 1
+91799 Göteborg",olssonjohan@johansson.org,2006-02-27,"[[0, 0, 0], [1, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 1], [0, 1, 0], [1, 1, 1]]"
+Gustaf Gustafsson,+46 (0)93 86 62 94,"Åkerstigen 325
+14870 Skellefteå",nilssonstig@ohlsson.se,1992-05-06,"[[1, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Gunhild Svensson,+46 (0)8 647 762 59,"Industrigatan 539
+61156 Ängelholm",elisabeth13@yahoo.de,1961-07-12,"[[0, 1, 0], [1, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1]]"
+Stefan Linder,08-895 131 09,"Åkerstigen 96
+50861 Västerås",lars14@johansson.se,1970-03-06,"[[1, 0, 1], [0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 1], [0, 0, 0], [1, 1, 1]]"
+Emilia Jonasson,+46 (0)27 12 86 40,"Kyrktorget 849
+50954 Karlstad",hans05@andersson.com,2005-12-08,"[[0, 0, 1], [0, 1, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1]]"
+Christer Hallberg,08-536 450 33,"Granvägen 365
+15939 Skellefteå",hberg@persson.se,1968-07-11,"[[0, 0, 0], [1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0, 0, 0]]"
+Karl Johansson,08-865 816 44,"Stationsgatan 3
+38686 Växjö",qlilja@johansson.se,2002-03-27,"[[1, 1, 1], [1, 1, 0], [0, 0, 1], [1, 1, 1], [1, 0, 0], [1, 1, 0], [1, 1, 0]]"
+Fredrik Andersson,08-92 10 53,"Industristigen 063
+15057 Landskrona",kjell13@abrahamsson.com,1996-10-15,"[[0, 0, 1], [1, 1, 0], [1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0], [0, 0, 0]]"
+Margit Friberg,0883-901 41,"Strandvägen 4
+93225 Lund",perssonida@persson.net,1998-05-04,"[[0, 1, 0], [1, 0, 1], [0, 0, 1], [1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 1, 1]]"
+Hjalmar Karlsson,0423-70 48 17,"Bäckstigen 585
+57532 Umeå",mariakarlsson@yahoo.de,2006-07-19,"[[1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 0], [0, 1, 0], [0, 1, 1], [0, 0, 1]]"
+Urban Mårtensson,08-94 36 75,"Björkgatan 161
+23977 Göteborg",olssonanna@ekstrom.se,2005-11-05,"[[0, 1, 1], [0, 1, 1], [0, 0, 0], [1, 0, 0], [0, 0, 0], [0, 1, 0], [0, 1, 1]]"
+Allan Pettersson,+46 (0)8 044 599 45,"Storgatan 24
+33278 Malmö",mandersson@jonasson.se,1985-09-16,"[[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 0], [0, 1, 0], [0, 0, 0], [0, 0, 1]]"
+Sune Svensson,+46 (0)10 80 14 47,"Stationsvägen 06
+54584 Borlänge",forslundelisabeth@swipnet.se,1959-09-18,"[[1, 1, 0], [1, 1, 1], [0, 1, 1], [1, 0, 0], [0, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Gunilla Nilsson,+46 (0)048 161 33,"Gentorget 28
+86075 Nyköping",janssonkjell@live.se,1995-03-06,"[[1, 1, 0], [0, 1, 0], [1, 0, 0], [1, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1]]"
+Ann-Christin Blomberg,036-72 14 45,"Grantorget 21
+75803 Örnsköldsvik",elisabet59@lindberg.net,1969-07-02,"[[0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 0, 1], [0, 0, 0]]"
+Viktoria Karlsson,08-38 32 22,"Åkervägen 692
+95090 Helsingborg",hans12@gmail.com,1999-03-24,"[[0, 1, 0], [1, 1, 0], [0, 1, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 1, 0]]"
+Oskar Olsson,08-411 284 21,"Kvarngränd 32
+63068 Sundsvall",linnea91@telia.com,1986-03-16,"[[0, 1, 0], [1, 1, 1], [1, 1, 0], [1, 0, 1], [0, 0, 0], [1, 0, 1], [0, 1, 0]]"
+Anna Karlsson,052-427 31 33,"Grangatan 36
+74813 Skellefteå",klassonlars@lindholm.se,1982-01-30,"[[1, 1, 0], [1, 1, 1], [1, 1, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 0, 1]]"
+Lilian Söderström,032-153 08 76,"Kyrkgränd 32
+15120 Piteå",lena68@eriksson.net,2004-01-11,"[[1, 0, 1], [1, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0], [1, 1, 1]]"
+Barbro Andersson,08-416 449 08,"Ekgränd 523
+78820 Halmstad",nkarlsson@live.se,1965-02-07,"[[1, 1, 1], [1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Linnea Andersson,+46 (0)8 054 471 78,"Bäckgränd 19
+29049 Gävle",vilhelminakarlsson@googlemail.com,1965-01-13,"[[1, 0, 1], [0, 0, 0], [1, 0, 1], [0, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 1]]"
+Hillevi Andersson,+46 (0)8 769 927 36,"Stationsgatan 41
+99179 Lidköping",karlberntsson@telia.com,1973-05-19,"[[1, 0, 0], [0, 0, 1], [1, 0, 1], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 0, 0]]"
+Ingrid Pettersson,+46 (0)8 031 819 91,"Stationsgatan 10
+91512 Landskrona",carinnyman@swipnet.se,1969-12-21,"[[1, 1, 0], [1, 0, 0], [0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 0], [1, 0, 1]]"
+Kristina Karlsson,+46 (0)46 60 70 61,"Villagatan 59
+17232 Jönköping",tandersson@persson.se,1984-08-20,"[[1, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Monica Mattsson,08-05 41 63,"Storgatan 0
+53676 Östersund",johanssonanita@spray.se,2000-03-17,"[[0, 1, 1], [1, 1, 1], [0, 1, 1], [1, 0, 0], [1, 1, 1], [0, 1, 0], [1, 1, 0]]"
+Josefine Sandberg,+46 (0)8 399 794 95,"Strandvägen 4
+26212 Sandviken",goranandersson@olofsson.org,1981-12-02,"[[0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 1], [0, 0, 0], [1, 0, 1], [0, 0, 0]]"
+Berit Karlsson,066-014 83 24,"Björkvägen 64
+87348 Kalmar",strombergkarl@gmail.com,2004-06-22,"[[0, 1, 1], [1, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 1, 0]]"
+Margareta Nyberg,0807-365 36,"Nytorget 279
+87968 Borlänge",ularsson@samuelsson.org,1960-04-04,"[[0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 0], [1, 0, 0], [1, 1, 1]]"
+Fredrik Jansson,082-877 79 64,"Ängsvägen 23
+12642 Piteå",bo59@live.se,1976-01-24,"[[1, 0, 1], [0, 1, 0], [0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 0, 0], [1, 1, 1]]"
+Marie Mattsson,08-482 603 81,"Ekvägen 3
+46993 Skellefteå",johanssonkerstin@svensson.se,1983-08-12,"[[1, 0, 1], [0, 0, 1], [0, 0, 1], [1, 0, 0], [1, 0, 1], [0, 0, 1], [0, 0, 0]]"
+Marita Karlsson,031-716 24 48,"Idrottstorget 081
+30407 Göteborg",margaretasundberg@stahl.com,2003-01-05,"[[1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 0], [0, 0, 1], [1, 0, 0], [0, 1, 0]]"
+Anna Eriksson,0266-23 89 01,"Industrivägen 8
+18404 Falun",psvensson@telia.com,1963-05-08,"[[1, 0, 1], [1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0], [1, 0, 1], [1, 0, 0]]"
+Gustaf Hedström,+46 (0)56 29 90 92,"Idrottsstigen 4
+12853 Göteborg",xlundberg@yahoo.de,1973-10-21,"[[1, 0, 0], [1, 1, 1], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 1]]"
+Bengt Lundin,+46 (0)8 328 498 29,"Industrivägen 5
+53901 Falun",zbergqvist@live.se,1966-01-04,"[[1, 0, 1], [0, 1, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 1, 1], [1, 0, 0]]"
+Anna Persson,+46 (0)62 97 88 72,"Backtorget 945
+84795 Piteå",marie30@swipnet.se,1984-02-10,"[[1, 1, 0], [0, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1]]"
+Roland Olsson,0819-25 38 00,"Kyrkogränd 495
+52191 Trelleborg",mariaandersson@svensson.com,1998-12-04,"[[1, 1, 0], [1, 1, 1], [1, 0, 0], [1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 1, 0]]"
+Inger Carlsson,+46 (0)316 776 11,"Skoltorget 468
+22111 Nyköping",bandersson@olofsson.se,1999-11-11,"[[1, 0, 1], [0, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0], [0, 1, 1], [0, 0, 1]]"
+Karolina Martinsson,+46 (0)49 41 18 16,"Furuvägen 522
+94020 Borås",ljansson@karlsson.se,1979-04-01,"[[0, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0]]"
+Göte Johansson,029-44 22 74,"Skogsvägen 4
+53933 Luleå",karlssonaxel@yahoo.de,1984-07-24,"[[0, 0, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1]]"
+Elise Hansson,+46 (0)8 457 496 52,"Åkergränd 7
+13289 Alingsås",magnusnilsson@yahoo.de,1968-09-28,"[[0, 1, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 1]]"
+Ulrika Jansson,+46 (0)87 53 73 01,"Kvarnvägen 262
+29351 Helsingborg",anna22@johansson.com,1971-10-19,"[[1, 0, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 1], [0, 1, 0], [1, 1, 0]]"
+Peter Sundberg,083-707 63 92,"Ringgränd 199
+46511 Varberg",goran79@googlemail.com,1961-09-05,"[[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 0, 0]]"
+Inga Ekberg,002-901 32 49,"Strandgatan 7
+46767 Landskrona",goran58@spray.se,1975-08-26,"[[0, 0, 1], [0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Karl Jonsson,068-750 78 71,"Ringgatan 39
+71076 Helsingborg",hans82@swipnet.se,1999-04-18,"[[0, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 0, 0]]"
+Vilhelmina Malmberg,08-256 104 24,"Kyrkovägen 723
+67164 Helsingborg",eandersson@yahoo.de,1973-05-01,"[[0, 1, 0], [1, 1, 0], [1, 1, 0], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Mats Håkansson,08-024 197 01,"Ekgatan 258
+84418 Örnsköldsvik",lennartolsson@oskarsson.net,1993-01-27,"[[0, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 0]]"
+Maria Andersson,+46 (0)70 15 30 66,"Skolgränd 38
+58280 Växjö",lennart59@swipnet.se,1998-07-02,"[[0, 0, 0], [0, 1, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 1], [1, 1, 1]]"
+Birgit Berg,+46 (0)8 472 312 81,"Kyrkogatan 9
+81808 Borås",uekstrom@yahoo.de,1972-02-27,"[[1, 0, 0], [0, 0, 1], [1, 1, 1], [1, 0, 1], [1, 0, 0], [0, 0, 1], [1, 1, 0]]"
+Sofia Sjödin,+46 (0)8 168 091 08,"Ringstigen 5
+53109 Trelleborg",karlssoneva@olsson.com,1964-11-09,"[[1, 1, 1], [1, 1, 0], [1, 0, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [1, 1, 1]]"
+Elin Arvidsson,08-10 03 36,"Strandvägen 03
+33763 Uddevalla",wjohansson@spray.se,1964-10-15,"[[0, 1, 1], [0, 0, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [0, 1, 0], [1, 0, 1]]"
+Helena Eriksson,+46 (0)07 83 30 04,"Furuvägen 99
+96871 Uppsala",ake53@nilsson.com,1983-03-19,"[[0, 0, 0], [1, 1, 1], [1, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1], [1, 0, 0]]"
+Gunilla Fredriksson,061-35 93 25,"Ringvägen 64
+40998 Östersund",olovsoderstrom@telia.com,1991-12-03,"[[0, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [1, 1, 0]]"
+Christer Johansson,+46 (0)72 95 32 29,"Kyrkostigen 4
+99946 Växjö",lundbergbirgitta@swipnet.se,1973-08-15,"[[0, 1, 0], [0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 0], [0, 1, 0]]"
+Hanna Lindström,021-00 51 83,"Järnvägsgränd 678
+38859 Norrköping",larssonarne@andersson.com,1976-09-09,"[[0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1], [1, 1, 0], [0, 1, 0], [1, 1, 0]]"
+Inger Karlsson,08-549 257 96,"Trädgårdsvägen 75
+71400 Umeå",elisabet75@live.se,1971-05-10,"[[1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Börje Söderberg,042-03 15 86,"Fabriksstigen 79
+95011 Stockholm",hkarlsson@karlsson.se,1972-03-25,"[[0, 1, 1], [1, 0, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [1, 1, 0], [0, 1, 1]]"
+Birgitta Ottosson,+46 (0)519 403 36,"Furugatan 039
+78405 Stockholm",margareta39@swipnet.se,1975-09-20,"[[0, 0, 0], [1, 0, 1], [1, 1, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [0, 1, 0]]"
+Solveig Lundberg,096-520 64 05,"Gentorget 2
+23976 Gävle",hanna16@svard.net,1983-05-17,"[[0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 0, 0], [0, 0, 0], [0, 0, 1]]"
+Katarina Olsson,0539-362 37,"Parkvägen 14
+99578 Lidköping",wandersson@live.se,1991-11-02,"[[0, 1, 1], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Anna Andersson,058-35 49 37,"Kyrkogatan 26
+95266 Kalmar",olofssonbengt@skoglund.com,1981-04-11,"[[0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 0]]"
+Linnéa Gustafsson,08-582 249 74,"Nytorget 374
+47977 Motala",mariaholm@svensson.com,1983-08-01,"[[1, 1, 0], [0, 1, 1], [1, 1, 1], [1, 1, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Allan Karlsson,08-96 03 03,"Furustigen 84
+87267 Trelleborg",olofhedberg@gmail.com,1995-02-02,"[[1, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 0], [1, 1, 1]]"
+Kristoffer Magnusson,08-265 520 87,"Ringvägen 782
+59639 Nyköping",jessica38@googlemail.com,1960-01-19,"[[0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0], [1, 0, 1], [0, 0, 0], [1, 1, 1]]"
+Margareta Sundberg,025-258 76 77,"Grangatan 621
+52872 Göteborg",nielsenlinnea@googlemail.com,1989-05-08,"[[0, 1, 0], [1, 1, 0], [0, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0], [1, 1, 1]]"
+Tomas Andersson,+46 (0)90 83 45 07,"Skolvägen 241
+25110 Lidköping",perssoncarina@jensen.com,2005-06-08,"[[0, 0, 1], [0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 1, 1], [0, 0, 0], [1, 1, 1]]"
+Daniel Johansson,0460-93 19 78,"Skogstorget 9
+85171 Falun",harvidsson@swipnet.se,2000-01-05,"[[1, 0, 1], [0, 1, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 1], [1, 1, 1]]"
+Mikael Jensen,08-776 573 02,"Kvarntorget 24
+85399 Jönköping",lars61@live.se,2000-09-09,"[[0, 1, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 1, 0], [1, 0, 0], [0, 0, 1]]"
+Lars Malmberg,004-94 74 44,"Nygatan 99
+79943 Örnsköldsvik",harryeriksson@gmail.com,1990-08-11,"[[1, 0, 1], [0, 0, 0], [1, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1]]"
+Lennart Holmgren,08-896 957 26,"Kvarngatan 2
+62644 Stockholm",wandersson@lofgren.se,2005-05-11,"[[0, 1, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 1], [1, 0, 0]]"
+Lennart Lindblad,+46 (0)8 022 541 87,"Ängstorget 436
+92291 Örnsköldsvik",kennethnilsson@live.se,1975-07-21,"[[1, 0, 1], [1, 0, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1]]"
+Anna Nilsson,08-843 232 38,"Industrigatan 927
+17513 Uddevalla",linda34@bjork.se,2002-06-16,"[[0, 1, 1], [1, 1, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1], [1, 1, 1], [1, 1, 0]]"
+Viktor Holmberg,0935-301 47,"Skogsstigen 00
+92701 Lidingö",pjohansson@johansson.com,1972-04-21,"[[0, 0, 1], [0, 0, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 1]]"
+Elisabeth Johansson,033-91 25 27,"Genvägen 1
+85604 Helsingborg",vlindahl@petersson.net,2002-07-11,"[[0, 1, 0], [0, 0, 0], [1, 1, 1], [0, 1, 1], [1, 0, 1], [1, 0, 1], [1, 0, 0]]"
+Ann-Christin Ljungberg,08-938 338 79,"Kvarnvägen 39
+37348 Ängelholm",gustaflindberg@jansson.com,1962-10-13,"[[0, 1, 1], [0, 0, 1], [0, 1, 1], [1, 0, 1], [1, 0, 1], [1, 0, 1], [0, 0, 0]]"
+Ingvar Lindberg,08-441 595 08,"Genstigen 258
+36832 Luleå",hallbergkerstin@gmail.com,1971-10-12,"[[0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Eva Eriksson,034-23 98 58,"Backgatan 8
+59222 Trollhättan",mpaulsson@yahoo.de,1984-06-28,"[[0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 0, 1], [1, 0, 1]]"
+Maria Pettersson,+46 (0)8 105 760 10,"Nytorget 9
+76393 Stockholm",annelihermansson@larsson.se,1979-08-08,"[[0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Börje Forsberg,+46 (0)34 57 94 01,"Järnvägsvägen 97
+35220 Örebro",barbroandersson@berglund.se,1978-08-15,"[[0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 0, 0], [0, 1, 0], [0, 1, 0]]"
+Gunnar Lindgren,0280-434 12,"Skolstigen 265
+38717 Karlstad",okarlsson@telia.com,1970-01-23,"[[1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Rune Strandberg,+46 (0)876 965 51,"Aspgatan 98
+40512 Luleå",lailajohansson@andersson.se,2005-12-02,"[[1, 1, 1], [0, 0, 1], [1, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 0], [1, 0, 1]]"
+Greta Bäckström,046-79 49 15,"Grangatan 6
+43063 Mölndal",eeriksson@johansson.net,1975-10-27,"[[0, 1, 0], [1, 1, 1], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0], [0, 0, 0]]"
+Arne Söderberg,093-00 54 97,"Kvarngatan 33
+57069 Trelleborg",gustavssonemma@mansson.com,2002-05-05,"[[0, 1, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 1], [0, 0, 0]]"
+Irene Bergman,+46 (0)87 65 85 17,"Ringgatan 820
+73702 Nyköping",emelienilsson@live.se,1970-09-04,"[[1, 1, 0], [1, 0, 0], [1, 0, 0], [1, 1, 1], [1, 1, 0], [1, 1, 1], [1, 1, 0]]"
+Sonja Eriksson,+46 (0)326 092 82,"Kyrkstigen 73
+80719 Göteborg",andreasnyman@swipnet.se,1989-03-19,"[[0, 1, 1], [0, 1, 1], [0, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 0], [0, 0, 1]]"
+Elin Fredriksson,+46 (0)51 54 27 61,"Aspgatan 62
+38349 Karlskoga",klundgren@jonsson.net,1958-11-06,"[[1, 1, 0], [0, 0, 1], [1, 1, 0], [0, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Marie Larsson,0378-114 46,"Kvarnstigen 6
+53431 Trollhättan",almlars@lundin.com,1991-08-26,"[[0, 1, 0], [1, 1, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1], [0, 1, 1]]"
+Henrik Öberg,021-377 23 93,"Parkstigen 144
+29257 Nyköping",hans46@danielsson.com,2006-06-06,"[[0, 0, 0], [1, 0, 1], [0, 1, 1], [0, 1, 1], [1, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Mikael Björklund,0137-94 64 21,"Strandtorget 745
+85645 Borås",christer39@googlemail.com,1969-11-27,"[[1, 1, 1], [1, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Ivan Abrahamsson,0371-13 37 63,"Trädgårdsgatan 4
+81309 Mölndal",josefssonmaria@gmail.com,2002-09-17,"[[0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 0, 0], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Margareta Larsson,+46 (0)662 626 18,"Industritorget 50
+25357 Sundsvall",britt-mariegustafsson@live.se,1989-07-17,"[[0, 1, 0], [1, 1, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 0], [0, 0, 1]]"
+Michael Johansson,08-07 08 42,"Industritorget 1
+76858 Lidingö",christerlindstrom@telia.com,1960-06-18,"[[0, 0, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 1]]"
+Maria Lindblad,0871-083 09,"Nyvägen 16
+92723 Mölndal",candersson@live.se,1984-03-21,"[[1, 0, 0], [1, 1, 1], [0, 1, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 0]]"
+Kenneth Nilsson,08-956 03 99,"Granvägen 808
+45845 Skövde",lundgrenjohan@spray.se,1982-07-05,"[[0, 0, 0], [1, 0, 1], [1, 1, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 1]]"
+Birgitta Eklund,+46 (0)822 657 07,"Skolgatan 910
+31935 Lund",kent72@ivarsson.org,1979-09-17,"[[0, 0, 0], [1, 1, 1], [1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1]]"
+Margareta Andersson,076-03 56 65,"Trädgårdstorget 71
+13035 Gävle",matskarlsson@swipnet.se,1963-06-07,"[[1, 0, 1], [0, 0, 0], [0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0]]"
+Gertrud Lindgren,038-42 62 59,"Fabriksgränd 4
+87103 Lidköping",oskarssonmargit@strand.se,1963-01-10,"[[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 1, 1], [1, 0, 0], [0, 1, 0], [1, 1, 1]]"
+Helena Olsson,008-486 09 10,"Villavägen 2
+80387 Helsingborg",magnus23@yahoo.de,2002-08-16,"[[0, 1, 0], [0, 1, 1], [0, 1, 0], [0, 0, 0], [0, 1, 0], [1, 0, 1], [1, 1, 0]]"
+Erik Dahlgren,+46 (0)538 478 72,"Aspvägen 94
+75362 Örebro",candersson@spray.se,1996-03-01,"[[1, 1, 1], [1, 0, 1], [1, 0, 1], [0, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1]]"
+Sara Nilsson,0523-18 29 14,"Trädgårdsvägen 7
+75890 Kristianstad",sofiepettersson@telia.com,1983-08-19,"[[1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 1, 0]]"
+Eva Bengtsson,+46 (0)516 172 17,"Industrigatan 503
+86391 Uppsala",xbjork@googlemail.com,1981-09-14,"[[1, 0, 1], [0, 0, 1], [0, 0, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Fredrik Nilsson,0699-396 24,"Industrigatan 2
+38905 Alingsås",britt-marie55@spray.se,1983-06-08,"[[1, 0, 0], [1, 0, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0], [0, 0, 0], [1, 0, 1]]"
+Thomas Eriksson,+46 (0)017 049 15,"Bäckgatan 432
+10945 Örebro",helgemagnusson@sjodin.se,1998-09-24,"[[1, 0, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 0]]"
+Lilian Eriksson,08-145 031 99,"Gengränd 4
+72402 Motala",znilsson@live.se,2003-06-11,"[[0, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0], [1, 0, 1]]"
+Maj Karlsson,+46 (0)96 80 51 23,"Stationsgatan 035
+40180 Stockholm",karlssonmagnus@johansson.org,1976-09-22,"[[0, 0, 1], [0, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 1], [1, 0, 0], [1, 1, 0]]"
+Björn Olsson,08-37 16 48,"Villavägen 5
+68648 Karlstad",zjohansson@lund.org,2002-10-13,"[[1, 1, 0], [0, 1, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Gustav Gustafsson,08-462 742 58,"Skogsgatan 031
+45865 Stockholm",nandersson@andersson.org,1998-04-27,"[[0, 1, 0], [1, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 1], [1, 0, 0], [0, 0, 0]]"
+Märta Larsson,+46 (0)81 21 20 18,"Skolvägen 88
+95968 Sandviken",karl14@telia.com,1998-09-12,"[[0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 0]]"
+Linda Blomberg,043-59 05 95,"Strandtorget 68
+48675 Helsingborg",lindgrengerhard@telia.com,1964-05-23,"[[1, 0, 1], [1, 0, 1], [0, 0, 0], [0, 0, 0], [1, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Daniel Lindström,012-31 57 21,"Parkgatan 0
+50905 Piteå",fredrikssonmaria@olausson.se,1975-07-11,"[[0, 1, 0], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 1]]"
+Linnéa Bengtsson,08-06 35 38,"Bäckgatan 601
+79753 Ängelholm",forsberglinda@googlemail.com,1960-01-20,"[[1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0]]"
+Johannes Ström,08-743 529 40,"Björktorget 44
+26686 Trollhättan",rgustafsson@karlsson.net,2002-10-04,"[[0, 0, 0], [1, 1, 1], [1, 0, 1], [1, 1, 0], [0, 0, 0], [1, 0, 0], [1, 0, 0]]"
+Margareta Svensson,0365-04 83 76,"Stationstorget 79
+97851 Östersund",vjohansson@johansson.com,1976-12-27,"[[1, 1, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Rune Jonsson,08-61 87 18,"Kvarngatan 9
+73919 Sundsvall",sjostromthomas@goransson.se,1969-08-16,"[[0, 0, 1], [0, 0, 0], [0, 1, 0], [0, 0, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0]]"
+Leif Jansson,08-23 96 90,"Storstigen 54
+81891 Sandviken",bjohansson@yahoo.de,1992-04-01,"[[1, 1, 0], [0, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 1]]"
+Maria Ivarsson,+46 (0)771 654 90,"Furutorget 649
+34342 Alingsås",arnoldlofgren@telia.com,1961-12-15,"[[1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1]]"
+Anna-Karin Åberg,+46 (0)533 396 37,"Industritorget 58
+79425 Karlskrona",mikael40@svensson.com,1967-08-28,"[[0, 1, 0], [1, 0, 0], [0, 0, 0], [0, 0, 0], [0, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Maud Nilsson,+46 (0)8 987 681 62,"Industristigen 6
+58636 Lidköping",sundstromcharlotte@spray.se,1987-11-08,"[[0, 1, 0], [1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0]]"
+Jonas Rosén,054-089 23 86,"Kvarntorget 608
+65083 Helsingborg",lindulf@hogberg.se,1979-07-19,"[[1, 0, 0], [1, 1, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0], [0, 1, 0], [1, 0, 1]]"
+Lennart Andersson,08-471 00 05,"Fabriksstigen 706
+74836 Karlskrona",margareta92@andersson.com,1972-10-30,"[[1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 0, 1], [1, 0, 0], [0, 1, 1], [0, 1, 1]]"
+Anna Olausson,+46 (0)58 67 68 35,"Aspstigen 29
+77371 Sundsvall",hekstrom@telia.com,1965-01-03,"[[1, 0, 1], [0, 1, 1], [0, 0, 1], [1, 1, 1], [0, 1, 1], [0, 0, 0], [1, 0, 0]]"
+Leif Ljung,+46 (0)8 168 405 35,"Kyrkovägen 78
+22380 Nyköping",nilssonmarkus@swipnet.se,1993-10-09,"[[1, 0, 1], [0, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Margareta Nygren,+46 (0)812 229 74,"Gengatan 2
+70923 Uddevalla",alvar52@gmail.com,1959-10-26,"[[1, 1, 1], [0, 1, 0], [1, 0, 0], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 1, 0]]"
+Lovisa Hedlund,08-94 52 56,"Parkgatan 0
+61246 Kalmar",rmelin@spray.se,1960-03-09,"[[0, 1, 1], [1, 0, 0], [0, 1, 1], [1, 0, 1], [1, 0, 0], [1, 1, 0], [0, 0, 0]]"
+Gunilla Jonasson,08-21 54 19,"Kyrkvägen 2
+67862 Västerås",xsvensson@carlsson.com,1985-10-05,"[[1, 1, 0], [1, 0, 1], [0, 1, 1], [0, 1, 1], [1, 0, 1], [0, 0, 1], [1, 1, 0]]"
+Maria Berntsson,+46 (0)368 316 80,"Backgränd 5
+39318 Piteå",axelssonevy@telia.com,1978-12-05,"[[0, 1, 1], [0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 1, 1]]"
+Hanna Andersson,+46 (0)33 09 04 92,"Kyrktorget 822
+39454 Östersund",wblomberg@nilsson.se,1966-04-16,"[[0, 1, 1], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0]]"
+Birgitta Andersson,0278-38 23 62,"Strandtorget 62
+24500 Lidköping",mariakarlsson@telia.com,1978-04-01,"[[1, 0, 0], [1, 0, 1], [0, 0, 1], [0, 1, 1], [1, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Katarina Johansson,08-63 17 24,"Ekgatan 448
+17910 Sundsvall",dmattsson@eriksson.org,1997-09-26,"[[1, 0, 0], [1, 0, 0], [0, 1, 1], [0, 0, 1], [0, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Ulrika Andersson,08-086 60 02,"Kyrkgatan 6
+18890 Linköping",anitaeriksson@karlsson.com,1986-10-09,"[[0, 0, 0], [0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 1], [0, 1, 1], [0, 1, 0]]"
+Johannes Magnusson,+46 (0)8 038 982 18,"Parkgatan 85
+77917 Östersund",sonjaroos@gmail.com,1959-06-25,"[[1, 0, 1], [1, 0, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Robin Sjöström,08-939 35 53,"Aspvägen 5
+67015 Trollhättan",runekarlsson@hansson.se,1958-12-02,"[[0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0]]"
+Jan Lindberg,+46 (0)8 763 908 66,"Parkvägen 549
+35379 Karlstad",lovisahoglund@spray.se,1976-03-31,"[[0, 1, 0], [1, 0, 1], [0, 0, 0], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 0]]"
+Elin Eriksson,08-864 99 07,"Björkvägen 9
+98894 Umeå",gunnelpersson@jonsson.com,1992-11-02,"[[0, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0], [1, 1, 0], [0, 1, 0], [0, 1, 1]]"
+Johanna Lindblad,038-112 99 29,"Stationsstigen 465
+71868 Skövde",jhansson@moller.net,1962-02-07,"[[0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 1]]"
+Ulf Karlsson,+46 (0)8 943 478 81,"Kyrkvägen 40
+45429 Malmö",tomas48@yahoo.de,1961-03-26,"[[1, 1, 0], [0, 0, 1], [1, 0, 0], [0, 1, 0], [0, 0, 0], [0, 0, 1], [1, 1, 1]]"
+Inga Johansson,074-52 70 75,"Villagatan 629
+99178 Lund",linneasjoberg@ostlund.net,1989-02-07,"[[1, 1, 0], [1, 0, 1], [1, 0, 1], [1, 0, 1], [1, 1, 1], [0, 1, 0], [1, 0, 0]]"
+Olof Nilsson,08-07 95 16,"Kyrkgränd 2
+74435 Ängelholm",slundgren@swipnet.se,1991-04-10,"[[0, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 0, 0], [1, 1, 0]]"
+Jan Andersson,0419-07 21 33,"Backgränd 1
+48349 Kristianstad",linnea52@spray.se,2005-08-25,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 0]]"
+Kristin Karlsson,0491-262 93,"Skogsvägen 17
+61877 Linköping",nandersson@andersson.org,1984-11-27,"[[1, 0, 0], [0, 1, 0], [0, 1, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0]]"
+Roland Olausson,08-61 86 34,"Idrottstorget 180
+94846 Jönköping",jandersson@adolfsson.se,1961-07-08,"[[0, 0, 1], [0, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 1], [1, 1, 0], [0, 1, 1]]"
+Anna Nilsson,+46 (0)31 24 21 24,"Villagatan 7
+75279 Växjö",johanssonkarin@hellberg.org,2003-05-30,"[[0, 1, 0], [0, 1, 0], [0, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 1, 0]]"
+Lars Carlsson,08-48 57 47,"Ringgatan 4
+96259 Eskilstuna",ake25@danielsson.se,1985-06-06,"[[1, 0, 1], [0, 1, 1], [0, 1, 1], [0, 0, 1], [0, 1, 0], [0, 0, 1], [1, 0, 0]]"
+Anders Karlsson,0426-415 90,"Industrigatan 81
+87823 Falun",julia82@yahoo.de,1993-11-06,"[[1, 1, 1], [1, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 1], [1, 1, 0], [0, 0, 1]]"
+Kenneth Sundqvist,021-399 17 27,"Aspstigen 801
+66628 Örnsköldsvik",jan44@bengtsson.org,1996-08-07,"[[0, 1, 1], [0, 0, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Gustaf Strand,08-495 54 74,"Skolgatan 7
+59265 Uppsala",anna12@googlemail.com,1968-05-26,"[[0, 1, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 1]]"
+William Mårtensson,08-85 52 92,"Stationsvägen 0
+72550 Örebro",vandersson@yahoo.de,1961-06-17,"[[1, 0, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [1, 0, 0], [0, 1, 0], [1, 1, 0]]"
+Pär Pettersson,+46 (0)34 17 06 49,"Bäcktorget 44
+52710 Örnsköldsvik",oveandersson@telia.com,1999-10-12,"[[0, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 1], [0, 0, 0], [1, 0, 0]]"
+Thomas Eriksson,08-55 86 04,"Industristigen 588
+35661 Ängelholm",nilspersson@googlemail.com,2002-08-03,"[[1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 1, 0]]"
+Anna Arvidsson,0170-74 75 63,"Ängsstigen 486
+23242 Kristianstad",samuel02@live.se,1975-10-27,"[[0, 0, 1], [0, 1, 1], [0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 1, 1]]"
+Anders Lind,099-748 24 77,"Grangränd 35
+15814 Skövde",nilssonmikael@lindberg.com,1993-05-15,"[[0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1], [1, 0, 0]]"
+Anita Berglund,08-87 29 17,"Ekstigen 15
+84027 Varberg",bertil57@stromberg.se,1992-04-15,"[[0, 0, 0], [0, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 0], [1, 1, 0]]"
+Mikael Larsson,0461-169 08,"Nytorget 758
+31840 Nyköping",carinapalm@svensson.se,1970-05-04,"[[0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 0, 0], [1, 0, 1], [0, 1, 1]]"
+Olof Pettersson,+46 (0)49 72 39 54,"Trädgårdsstigen 06
+77741 Umeå",niklaslinden@olsson.com,1958-10-30,"[[1, 1, 0], [0, 0, 0], [1, 1, 1], [0, 1, 0], [1, 1, 0], [1, 0, 0], [0, 0, 0]]"
+Therese Lundström,+46 (0)8 146 601 49,"Nyvägen 76
+59802 Södertälje",ljonsson@swipnet.se,2002-11-13,"[[0, 0, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Barbro Gunnarsson,+46 (0)8 134 863 89,"Björkgatan 9
+15938 Skellefteå",bsandberg@swipnet.se,1980-02-11,"[[1, 0, 1], [1, 0, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 1]]"
+Patrik Andersson,0719-969 39,"Ringvägen 055
+51513 Malmö",nilssonkerstin@gmail.com,1980-06-09,"[[0, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 0]]"
+Olof Larsson,+46 (0)8 952 262 10,"Aspstigen 554
+69607 Falun",ingmarjohansson@engstrom.net,1982-04-19,"[[1, 0, 0], [1, 1, 1], [1, 0, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0]]"
+Lennart Svensson,047-838 46 21,"Stationsstigen 0
+58480 Umeå",ylva16@hjalmarsson.se,1983-02-20,"[[1, 0, 0], [1, 1, 0], [1, 0, 0], [0, 1, 1], [1, 0, 0], [0, 1, 1], [1, 0, 0]]"
+Michael Svensson,08-44 93 86,"Fabrikstorget 074
+31705 Varberg",anderssonelisabet@lofgren.se,1993-05-19,"[[0, 1, 1], [0, 0, 1], [0, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 1]]"
+Hans Ivarsson,+46 (0)34 55 74 28,"Ekgatan 71
+19344 Lidingö",tgustafsson@swipnet.se,1985-11-04,"[[0, 1, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1], [0, 1, 1], [0, 0, 0]]"
+Krister Andersson,+46 (0)8 842 620 51,"Backvägen 89
+62708 Södertälje",olssonkjell@googlemail.com,1993-06-22,"[[0, 0, 1], [1, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 1], [1, 1, 1], [1, 0, 0]]"
+Jonas Björk,+46 (0)048 340 98,"Skogsgatan 74
+86048 Trelleborg",katarinanilsson@aberg.com,1970-09-20,"[[1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 0], [0, 0, 0], [1, 1, 1], [0, 0, 1]]"
+Johan Andersson,+46 (0)8 999 510 76,"Ekvägen 65
+35537 Karlskrona",mikael70@hagstrom.org,1990-03-17,"[[1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 1, 1], [0, 0, 0]]"
+Monica Karlsson,041-098 91 67,"Nyvägen 569
+19562 Örebro",elisabet77@wikstrom.se,1994-06-14,"[[1, 1, 0], [1, 0, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1], [0, 0, 1], [0, 0, 0]]"
+Ida Persson,0070-41 42 46,"Fabriksvägen 62
+88737 Luleå",iandersson@andersson.com,1979-12-31,"[[0, 0, 1], [1, 1, 1], [1, 1, 1], [0, 0, 1], [0, 0, 0], [0, 0, 1], [1, 0, 0]]"
+Viktoria Svensson,+46 (0)8 663 737 79,"Idrottsgatan 71
+43948 Skellefteå",marielundmark@nilsson.com,1967-08-31,"[[1, 1, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1]]"
+Anna Persson,0601-45 32 04,"Kyrkostigen 057
+37014 Linköping",svenssonastrid@swipnet.se,2003-06-14,"[[0, 0, 1], [1, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 1, 1]]"
+Märta Karlsson,054-93 50 79,"Skolvägen 895
+53797 Göteborg",brittpersson@gmail.com,1973-02-23,"[[0, 1, 0], [0, 0, 0], [1, 0, 0], [0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1]]"
+Britt-Marie Lindahl,08-390 648 72,"Ängsstigen 020
+40359 Trollhättan",ingridnilsson@swipnet.se,1976-07-22,"[[0, 1, 1], [0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 1, 1], [0, 0, 0], [1, 0, 0]]"
+Ingrid Nilsson,08-767 86 46,"Stationstorget 3
+92856 Stockholm",hjalmar80@persson.com,1959-04-15,"[[0, 1, 0], [1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 0], [1, 1, 1]]"
+Christina Holmqvist,0865-95 92 90,"Skogsstigen 07
+10844 Gävle",fkarlsson@spray.se,2001-01-05,"[[1, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0]]"
+Björn Eriksson,007-119 10 44,"Storgränd 7
+89496 Jönköping",richard07@olsson.se,1968-08-02,"[[0, 0, 0], [1, 1, 1], [1, 1, 0], [1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 1, 1]]"
+Bo Johansson,005-554 68 46,"Ekgatan 82
+76236 Växjö",wsoderstrom@gmail.com,2004-12-22,"[[0, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 0]]"
+Linnéa Pettersson,073-20 03 49,"Ringtorget 24
+43342 Piteå",larssonbernt@swipnet.se,1987-09-13,"[[0, 0, 1], [1, 1, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 1]]"
+Karl Johansson,08-941 70 50,"Industrivägen 949
+35684 Västerås",johanssoningrid@spray.se,1993-08-26,"[[1, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Alf Lindqvist,0605-89 27 82,"Storvägen 530
+81719 Varberg",erikssonbertil@swipnet.se,1972-09-04,"[[1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 0], [1, 1, 0], [0, 1, 0]]"
+David Eriksson,08-882 025 08,"Stationsvägen 705
+64647 Västerås",mattssonaina@andersson.com,2006-07-06,"[[0, 0, 0], [0, 1, 1], [1, 1, 1], [1, 1, 0], [1, 1, 1], [1, 0, 0], [0, 0, 0]]"
+Olof Larsson,08-818 890 21,"Backgatan 03
+33578 Karlskoga",mkarlsson@live.se,1962-08-05,"[[1, 1, 1], [0, 1, 1], [1, 0, 1], [1, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 0]]"
+Pia Moberg,08-608 797 06,"Grantorget 423
+77593 Skellefteå",mariandersson@googlemail.com,2003-01-25,"[[0, 1, 1], [1, 0, 1], [0, 1, 0], [1, 1, 1], [1, 1, 0], [1, 1, 1], [1, 0, 0]]"
+Börje Ström,054-29 70 22,"Ängstorget 94
+12732 Gävle",fredrikssonchristina@ottosson.se,1976-07-29,"[[0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0]]"
+Britta Josefsson,+46 (0)732 486 28,"Gengatan 35
+57932 Uddevalla",mjohansson@karlsson.com,2001-08-14,"[[0, 0, 1], [1, 0, 1], [0, 1, 0], [1, 1, 0], [0, 1, 1], [0, 1, 0], [0, 0, 1]]"
+Tommy Johansson,0101-592 13,"Ängsgatan 45
+29203 Mölndal",eric41@gmail.com,1961-11-15,"[[1, 0, 1], [1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Dan Söderberg,08-824 41 00,"Aspgränd 73
+29309 Borås",janssonelsa@hellberg.org,1964-01-31,"[[1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 1, 0], [1, 1, 0], [0, 1, 0], [1, 1, 1]]"
+Annie Lind,0584-439 06,"Nyvägen 634
+22637 Luleå",nilssonmats@ljungberg.com,2001-09-11,"[[0, 0, 0], [0, 0, 1], [1, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Dennis Larsson,08-117 093 32,"Villavägen 8
+92722 Falun",ilindstrom@googlemail.com,2003-11-14,"[[0, 0, 0], [1, 0, 1], [0, 1, 1], [1, 0, 0], [1, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Teresia Jonsson,0892-93 76 98,"Parkgränd 11
+95511 Växjö",christer66@lindkvist.com,1959-08-03,"[[1, 1, 0], [0, 1, 1], [0, 0, 0], [1, 1, 0], [0, 0, 0], [0, 1, 0], [1, 1, 0]]"
+Vilhelm Danielsson,08-61 43 18,"Ekgatan 17
+70438 Lund",forsberginge@petersson.net,1990-08-19,"[[0, 0, 1], [0, 1, 1], [1, 0, 0], [0, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0]]"
+Birgitta Johansson,0526-08 53 98,"Aspvägen 8
+10616 Eskilstuna",bjorklundrune@petersson.com,1977-04-07,"[[0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 0], [0, 0, 0], [1, 0, 1]]"
+Andreas Andersson,+46 (0)32 98 67 65,"Aspvägen 917
+58799 Örnsköldsvik",zostlund@googlemail.com,1985-12-02,"[[1, 0, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 0]]"
+Maria Olsson,082-13 31 24,"Industrivägen 876
+51344 Karlskoga",iolausson@andersson.se,1996-03-22,"[[0, 1, 1], [0, 0, 1], [0, 1, 1], [1, 0, 1], [1, 1, 1], [0, 1, 0], [0, 0, 0]]"
+Margit Svensson,0907-821 34,"Skogsvägen 791
+29441 Varberg",astromagneta@eriksson.se,1961-03-05,"[[1, 0, 0], [0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1], [1, 1, 0], [1, 1, 1]]"
+Joel Persson,08-11 09 68,"Idrottsgränd 729
+52204 Umeå",tlarsson@agren.com,1978-08-02,"[[0, 1, 0], [0, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 1], [0, 0, 1], [1, 1, 0]]"
+Johan Petersson,+46 (0)413 509 57,"Villagatan 459
+21196 Motala",otto15@eriksson.com,1991-05-20,"[[1, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [0, 0, 0]]"
+Erik Larsson,+46 (0)166 078 19,"Kyrkgatan 319
+17762 Gävle",ojansson@pettersson.net,1962-01-08,"[[1, 1, 0], [0, 0, 1], [0, 0, 0], [1, 1, 1], [0, 1, 0], [0, 1, 1], [1, 1, 1]]"
+Gunnar Petersson,0616-21 66 12,"Idrottsgränd 867
+53711 Växjö",helge62@live.se,1974-05-20,"[[0, 0, 1], [0, 1, 0], [0, 1, 0], [1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 0]]"
+Stefan Lundqvist,010-658 00 84,"Ekstigen 4
+34252 Luleå",erikssonhelena@henriksson.com,1988-09-05,"[[0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0]]"
+Anders Svensson,08-25 93 91,"Ängsstigen 44
+42058 Västerås",nilshakansson@andersson.net,1965-06-04,"[[1, 0, 1], [1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0], [0, 1, 0]]"
+Svea Lund,+46 (0)8 065 649 85,"Ekgatan 51
+70901 Södertälje",andreaslarsson@svensson.net,1983-01-08,"[[0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 0, 1]]"
+Henry Johansson,0712-22 81 81,"Kvarnvägen 8
+83850 Jönköping",paxelsson@googlemail.com,1973-08-01,"[[1, 0, 1], [0, 1, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1], [1, 0, 0]]"
+Kajsa Holmberg,0266-54 14 44,"Kvarnvägen 46
+86711 Kristianstad",johanssonsimon@googlemail.com,1964-12-28,"[[1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 0, 0]]"
+Doris Jakobsson,091-78 23 73,"Åkervägen 5
+48214 Sandviken",olovsjodin@spray.se,1990-07-21,"[[1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0]]"
+Emil Johansson,08-352 38 95,"Furuvägen 69
+92283 Norrköping",petterssonbengt@yahoo.de,1972-02-12,"[[1, 1, 1], [1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 0, 0], [1, 0, 1], [0, 1, 1]]"
+Christina Lundberg,+46 (0)02 54 63 78,"Storvägen 835
+92942 Örnsköldsvik",khellberg@johansson.se,1970-04-09,"[[0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 1], [1, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Oscar Johansson,0387-53 68 38,"Bäckstigen 9
+37869 Örebro",ulla01@gmail.com,1970-08-29,"[[1, 0, 0], [1, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1]]"
+Per Andersson,026-807 79 58,"Parktorget 86
+12195 Trollhättan",mattiasjohansson@swipnet.se,1986-10-18,"[[1, 1, 0], [1, 0, 1], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Alexandra Fransson,+46 (0)8 971 893 79,"Nygränd 23
+49725 Västerås",niklaslarsson@eriksson.org,1970-12-30,"[[0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Margareta Mårtensson,011-62 90 88,"Industrigränd 2
+42330 Örebro",johanssonfredrik@googlemail.com,2002-06-04,"[[0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 0, 1], [1, 0, 0]]"
+Berit Johansson,039-40 50 42,"Åkervägen 668
+44527 Ängelholm",kkarlsson@spray.se,1999-01-11,"[[0, 1, 0], [1, 1, 0], [1, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Ellen Henriksson,0868-140 29,"Furustigen 3
+62719 Helsingborg",sveaolsson@pettersson.se,1977-02-16,"[[1, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 0, 0]]"
+Rolf Olsson,08-328 702 32,"Ringgatan 8
+18490 Halmstad",linnea93@eliasson.com,1981-08-21,"[[1, 0, 0], [1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1]]"
+Anita Jonasson,046-308 26 23,"Skogsgatan 3
+25626 Ängelholm",elisabet81@googlemail.com,1963-11-02,"[[1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [1, 1, 0], [1, 1, 1], [1, 0, 0]]"
+Kerstin Henriksson,08-40 56 64,"Fabrikstorget 1
+91873 Lidköping",ihakansson@spray.se,1996-02-27,"[[0, 0, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Per Larsson,08-125 48 14,"Furustigen 316
+34984 Umeå",tord26@yahoo.de,1970-05-01,"[[1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Ove Lundgren,+46 (0)8 817 788 19,"Ringstigen 54
+36477 Kristianstad",ohlssonann@spray.se,1996-04-06,"[[0, 0, 0], [0, 0, 1], [0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Olof Björklund,034-16 41 60,"Skogstorget 8
+92503 Västerås",lindalindstrom@live.se,2005-04-09,"[[1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 1], [0, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Emil Andersson,+46 (0)344 630 10,"Bäckgatan 89
+72116 Norrköping",lennartnilsson@berg.net,1975-12-28,"[[1, 0, 1], [0, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1]]"
+Carl Månsson,068-51 42 43,"Björkstigen 390
+14922 Halmstad",kjell58@nilsson.se,1997-11-27,"[[0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 0, 0], [1, 0, 0], [0, 0, 0], [0, 0, 0]]"
+Rickard Gustafsson,091-177 05 04,"Skogstorget 85
+45097 Falun",marita77@live.se,2000-10-22,"[[1, 1, 0], [0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 1], [1, 0, 1]]"
+Rune Olsson,+46 (0)836 801 15,"Asptorget 39
+78140 Lidingö",anderssonkarl@magnusson.com,1992-05-03,"[[0, 0, 0], [1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0], [1, 1, 0], [0, 0, 0]]"
+Kjell Larsson,051-911 36 90,"Idrottsstigen 2
+15177 Uppsala",eva18@blom.se,1966-03-22,"[[0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 1], [1, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Kristin Johansson,087-877 98 60,"Skogsgatan 380
+80348 Karlskoga",zeriksson@live.se,1997-04-27,"[[0, 1, 1], [0, 0, 1], [1, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [1, 0, 1]]"
+Simon Lundgren,08-459 81 04,"Stationsgatan 6
+29993 Örnsköldsvik",helena39@persson.se,2005-05-12,"[[1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 0, 1]]"
+Lisa Larsson,089-67 26 30,"Nygatan 7
+18166 Karlskrona",viola97@andersson.com,1973-02-23,"[[1, 1, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1], [1, 0, 1], [1, 0, 1], [1, 1, 1]]"
+Märta Eriksson,08-133 542 70,"Parkvägen 90
+88328 Trelleborg",samuelssonelise@gmail.com,1996-06-27,"[[0, 1, 0], [1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 0], [0, 1, 1]]"
+Marcus Wallin,08-34 80 90,"Genvägen 07
+60481 Göteborg",perssonemma@karlsson.com,1986-03-24,"[[0, 1, 1], [0, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [1, 0, 1]]"
+Stefan Andersson,+46 (0)22 53 71 89,"Kvarntorget 9
+44973 Uddevalla",ijansson@swipnet.se,1997-05-11,"[[1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 1]]"
+Mikael Johannesson,0152-332 84,"Strandvägen 26
+66145 Kristianstad",bjorklundbengt@spray.se,1994-07-26,"[[0, 1, 0], [0, 1, 1], [1, 0, 1], [1, 0, 1], [1, 0, 1], [1, 0, 0], [0, 1, 1]]"
+Jesper Johansson,08-05 61 53,"Parkgatan 52
+33339 Sundsvall",gnygren@johansson.com,1959-06-13,"[[0, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 0], [0, 1, 0]]"
+Johan Gustafsson,062-276 84 62,"Björkgränd 66
+72769 Malmö",plarsson@googlemail.com,1982-05-06,"[[1, 1, 1], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 1], [1, 0, 1]]"
+Gustaf Johansson,0283-122 19,"Parkgatan 76
+86013 Halmstad",petermansson@yahoo.de,2005-05-01,"[[1, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 0, 1], [0, 0, 0], [1, 1, 1]]"
+Brita Eriksson,+46 (0)8 190 325 31,"Storgatan 04
+40014 Piteå",olof39@telia.com,1984-12-31,"[[1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Anna Andersson,0506-83 80 45,"Parktorget 356
+68127 Nyköping",stigolofsson@eriksson.se,1984-08-23,"[[0, 0, 1], [0, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1]]"
+Robert Andersson,08-456 497 07,"Idrottsgatan 39
+68507 Halmstad",ingeborghellstrom@telia.com,1980-05-25,"[[0, 0, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 0], [0, 0, 0], [0, 0, 0]]"
+Fredrik Johansson,08-48 88 32,"Björkvägen 2
+82068 Uddevalla",holmgrenellinor@live.se,1965-02-24,"[[1, 0, 0], [0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Kerstin Eriksson,+46 (0)311 327 81,"Ringgatan 1
+85448 Jönköping",conny30@swipnet.se,1994-08-11,"[[1, 0, 0], [0, 1, 0], [1, 0, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 1, 1]]"
+Richard Jensen,0009-91 73 09,"Villagatan 3
+40277 Göteborg",hakanssonanna@gmail.com,1961-04-03,"[[1, 0, 0], [1, 0, 0], [1, 0, 1], [1, 1, 1], [1, 0, 0], [1, 0, 0], [0, 1, 0]]"
+Siv Larsson,+46 (0)19 92 11 80,"Skolgatan 71
+95954 Sundsvall",zolausson@axelsson.com,1971-12-06,"[[1, 1, 1], [1, 0, 1], [0, 0, 0], [0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 1, 0]]"
+Kerstin Sundberg,080-98 37 33,"Parkgatan 81
+45599 Halmstad",ingegerdbergstrom@jonsson.com,1974-02-21,"[[0, 0, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Per Andersson,08-959 576 37,"Skogstorget 4
+52004 Sandviken",sandstromnils@sundqvist.com,1969-08-15,"[[0, 1, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0], [1, 0, 0], [1, 1, 0]]"
+Josef Karlsson,+46 (0)435 423 63,"Järnvägsgatan 57
+25471 Mölndal",tomasnilsson@spray.se,1966-02-28,"[[1, 1, 1], [1, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0]]"
+Andreas Lindgren,+46 (0)8 133 203 34,"Kyrkogatan 87
+86036 Lund",ingemar93@live.se,1984-10-27,"[[0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1]]"
+Sebastian Fransson,0349-945 98,"Skolstigen 427
+39280 Gävle",margaretagustafsson@nilsson.com,1961-09-23,"[[0, 0, 1], [1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 1]]"
+Nicklas Axelsson,+46 (0)19 70 57 98,"Skogsvägen 29
+62907 Södertälje",nilssonpar@friberg.com,1997-08-21,"[[0, 0, 0], [1, 0, 1], [1, 1, 1], [1, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 1]]"
+Anders Olsson,+46 (0)8 685 186 96,"Skolvägen 9
+72332 Kalmar",gertandersson@lundstrom.com,1973-07-16,"[[0, 1, 1], [1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 0], [1, 0, 0]]"
+Gustaf Larsson,0354-52 19 93,"Storvägen 38
+13746 Lidingö",larssonhelge@persson.se,1994-07-23,"[[1, 1, 0], [1, 0, 1], [1, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Linnéa Wahlström,08-082 057 91,"Ängstorget 719
+43079 Luleå",jeriksson@spray.se,1968-07-11,"[[1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Lovisa Andersson,+46 (0)8 176 420 66,"Ekgatan 14
+18535 Trelleborg",jpersson@googlemail.com,2003-01-02,"[[1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 0]]"
+Andreas Lindgren,08-237 721 02,"Björkgatan 31
+34120 Alingsås",olov48@yahoo.de,1973-12-31,"[[1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0], [1, 1, 0]]"
+Maria Svensson,+46 (0)96 44 65 30,"Trädgårdsvägen 80
+99792 Halmstad",marianneeliasson@spray.se,1978-04-21,"[[0, 0, 1], [1, 1, 1], [0, 0, 1], [0, 1, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Birgitta Jonasson,+46 (0)77 45 85 45,"Aspgränd 3
+12758 Karlskrona",anders39@spray.se,1976-12-17,"[[0, 1, 1], [1, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 1, 0], [1, 1, 1]]"
+Ragnar Lundqvist,037-374 43 93,"Gengatan 075
+90587 Malmö",peter32@aberg.se,1975-08-28,"[[1, 1, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, 1, 1]]"
+Alice Stenberg,061-07 35 80,"Skogsgränd 1
+71507 Södertälje",stefan82@swipnet.se,1975-02-04,"[[0, 1, 0], [1, 1, 0], [0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Josefine Lindqvist,08-769 33 05,"Villagatan 150
+39355 Malmö",lars-eriksandstrom@holmberg.net,1995-06-20,"[[1, 1, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1], [1, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Maria Andersson,+46 (0)55 62 05 68,"Industrigränd 66
+69217 Örnsköldsvik",anderssonanne@googlemail.com,1994-03-23,"[[1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1], [1, 0, 1], [0, 0, 1]]"
+Erik Björklund,0864-487 12,"Strandgatan 808
+50816 Alingsås",hjohansson@googlemail.com,1976-01-24,"[[1, 1, 0], [1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 0, 0], [0, 1, 1]]"
+Erik Jansson,+46 (0)093 286 68,"Ekgatan 4
+85485 Ängelholm",pgustafsson@lundberg.net,1965-07-28,"[[1, 0, 0], [1, 0, 0], [0, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Johanna Lundgren,008-66 18 22,"Furuvägen 49
+95394 Växjö",mattssongustaf@claesson.com,1995-06-14,"[[1, 0, 1], [1, 0, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [0, 1, 1]]"
+Göran Andersson,+46 (0)459 842 70,"Aspgatan 0
+77072 Lidköping",stromgote@larsson.com,2006-04-08,"[[0, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Bror Eriksson,+46 (0)04 27 07 78,"Fabrikstorget 6
+48451 Luleå",stenmelin@live.se,2006-01-07,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 1], [1, 0, 0], [1, 0, 1]]"
+Oscar Persson,+46 (0)89 20 27 34,"Skolgatan 826
+78232 Umeå",saxelsson@yahoo.de,1959-04-24,"[[1, 0, 0], [1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Carl Carlsson,0372-842 26,"Skolvägen 903
+49795 Halmstad",hugo19@aberg.net,1984-09-30,"[[0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [1, 1, 0]]"
+Kristin Nilsson,+46 (0)811 364 70,"Trädgårdsgatan 294
+15038 Ängelholm",hakanssonbo@spray.se,1990-12-22,"[[1, 0, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 1, 1], [1, 0, 0]]"
+Karl Johansson,040-318 66 04,"Ängsgatan 20
+12550 Karlskoga",hanna98@googlemail.com,2003-05-02,"[[0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 0, 1], [1, 0, 1], [1, 0, 0]]"
+Mikael Andersson,08-656 96 13,"Skolgränd 30
+68062 Helsingborg",ellen03@spray.se,1978-10-06,"[[1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0], [1, 1, 1]]"
+Siv Månsson,076-181 67 13,"Parkgatan 998
+90196 Stockholm",carlssonthomas@gmail.com,1993-01-08,"[[1, 0, 1], [0, 0, 0], [0, 1, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1], [0, 1, 0]]"
+Nils Svensson,+46 (0)95 94 60 69,"Storgränd 785
+99124 Uppsala",ainabergman@jonsson.com,1982-10-16,"[[1, 1, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1], [1, 0, 0], [1, 1, 0], [0, 1, 0]]"
+Johanna Larsson,+46 (0)822 419 67,"Strandstigen 4
+68599 Malmö",jonssonstefan@spray.se,2006-03-14,"[[1, 0, 0], [1, 1, 1], [0, 1, 1], [1, 0, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1]]"
+Birgit Nilsson,+46 (0)8 138 942 99,"Stationsvägen 55
+20819 Uppsala",gunnarknutsson@karlsson.net,1974-02-22,"[[1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Maria Svensson,08-06 05 04,"Björkvägen 01
+44210 Malmö",dahlberglars@yahoo.de,1967-06-28,"[[1, 1, 0], [0, 1, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 1, 1]]"
+Peter Ericsson,08-57 03 20,"Industrivägen 84
+32282 Borlänge",brittrosen@klasson.org,1978-06-24,"[[1, 1, 1], [0, 0, 1], [0, 1, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1], [1, 1, 0]]"
+Asta Östlund,08-456 541 48,"Kvarnstigen 2
+79556 Trollhättan",clindblad@holmberg.se,1977-10-05,"[[0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Anna-Karin Haglund,+46 (0)289 234 90,"Kvarngatan 74
+19897 Skellefteå",borjessonkarin@karlsson.se,1988-04-07,"[[0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 0], [1, 1, 1], [1, 0, 0]]"
+Harald Jansson,+46 (0)713 557 59,"Järnvägsgatan 565
+24602 Östersund",rolofsson@telia.com,1986-07-07,"[[0, 0, 0], [1, 1, 0], [1, 0, 1], [0, 1, 0], [0, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Gunnel Bergqvist,08-647 01 44,"Skogsgatan 13
+99935 Stockholm",inge31@telia.com,1976-03-20,"[[0, 0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 0], [1, 0, 1], [0, 0, 1], [1, 1, 0]]"
+Ingeborg Lundgren,061-91 02 96,"Järnvägstorget 2
+40968 Kalmar",hanssonrut@telia.com,1988-06-18,"[[1, 1, 1], [1, 0, 1], [1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Peter Ståhl,0070-020 61,"Stationsgatan 04
+68932 Uddevalla",sylvia68@spray.se,2005-09-03,"[[0, 1, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 0], [1, 0, 1]]"
+Andreas Fredriksson,+46 (0)8 842 433 47,"Idrottsgatan 05
+75106 Västerås",nilssongunnar@telia.com,1960-09-07,"[[1, 1, 0], [1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 0, 0]]"
+Alexander Andersson,+46 (0)8 247 181 26,"Gengatan 03
+79478 Lidingö",tobias38@googlemail.com,1992-08-18,"[[0, 1, 1], [1, 1, 0], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0, 0]]"
+Ellen Gustafsson,+46 (0)541 375 54,"Trädgårdstorget 6
+73629 Stockholm",vjohansson@googlemail.com,1969-08-09,"[[0, 0, 1], [1, 1, 1], [0, 0, 0], [1, 1, 0], [0, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Joakim Gunnarsson,08-831 051 48,"Strandgränd 90
+70771 Uddevalla",elisabetandersson@bengtsson.org,1974-12-16,"[[0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0]]"
+Karin Petersson,0109-432 83,"Idrottsgatan 25
+60640 Uddevalla",jgustafsson@gunnarsson.org,1992-07-21,"[[1, 0, 1], [0, 1, 1], [0, 1, 0], [0, 1, 0], [1, 0, 0], [1, 0, 1], [0, 1, 0]]"
+Simon Berntsson,+46 (0)187 359 91,"Skogsstigen 65
+13163 Skövde",per21@pettersson.net,1960-06-18,"[[0, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Ingrid Berg,0457-91 87 29,"Trädgårdsgatan 2
+59922 Varberg",folkesvensson@telia.com,1975-06-22,"[[0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Lillemor Larsson,+46 (0)571 052 25,"Idrottstorget 8
+60354 Växjö",michaelgustafsson@telia.com,1964-06-04,"[[1, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Aina Carlsson,070-28 51 52,"Ängsgränd 026
+55396 Landskrona",sjodinbirgit@karlsson.com,1975-02-03,"[[0, 0, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 1, 1], [0, 1, 1], [0, 0, 0]]"
+Barbro Pettersson,075-394 61 01,"Storstigen 84
+11714 Motala",johanna78@spray.se,2003-10-10,"[[1, 1, 1], [1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 0, 1], [1, 1, 0], [0, 0, 0]]"
+Christina Persson,08-791 378 93,"Kyrkovägen 53
+28081 Västerås",inger62@mansson.com,1970-11-01,"[[1, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [1, 0, 1], [1, 0, 0]]"
+Lars Kristiansson,062-948 65 36,"Idrottsvägen 6
+89316 Sandviken",sven01@telia.com,1986-05-12,"[[1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [0, 0, 1], [0, 1, 0]]"
+Kerstin Lundberg,0470-05 52 27,"Genvägen 008
+59189 Nyköping",lars74@viklund.se,1963-06-27,"[[1, 0, 0], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0], [1, 1, 1]]"
+Carl Olsson,036-77 69 63,"Ringvägen 3
+62617 Alingsås",anne95@lindstrom.org,1992-07-21,"[[0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [1, 0, 1], [1, 0, 0]]"
+Torbjörn Holmgren,+46 (0)707 160 55,"Furuvägen 0
+76344 Uppsala",wallinanneli@svensson.se,2005-03-03,"[[1, 1, 0], [1, 0, 0], [0, 0, 1], [0, 0, 1], [1, 0, 1], [1, 1, 0], [0, 0, 0]]"
+Peter Melin,+46 (0)93 40 04 25,"Strandstigen 05
+15487 Lidköping",stenlund@carlsson.org,1986-06-19,"[[0, 0, 1], [0, 1, 0], [0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 0, 1], [0, 0, 1]]"
+Maj Svensson,+46 (0)010 213 28,"Backstigen 1
+16117 Örebro",zolsson@ohman.org,2005-11-12,"[[1, 1, 1], [1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 1, 1]]"
+Eva Lindqvist,069-534 11 58,"Villastigen 3
+41964 Karlskoga",anna02@googlemail.com,1966-07-16,"[[1, 0, 1], [1, 0, 1], [0, 1, 0], [1, 0, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Elisabet Aronsson,+46 (0)93 72 63 87,"Kvarnstigen 691
+47595 Landskrona",lundqvistper@eriksson.com,1989-02-18,"[[1, 1, 0], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 0, 1]]"
+Bengt Karlsson,08-69 37 89,"Industrivägen 5
+66674 Lidköping",eliselindgren@googlemail.com,1978-05-06,"[[1, 0, 0], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 1], [1, 1, 1]]"
+Georg Andersson,054-08 60 82,"Industristigen 4
+83441 Sundsvall",robertlundin@johansson.com,1968-05-22,"[[1, 0, 1], [1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, 0, 0]]"
+Kjell Andersson,0746-964 27,"Fabriksgatan 384
+21392 Växjö",lundgrensigvard@gustafsson.com,1991-12-05,"[[0, 0, 1], [1, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 0], [1, 1, 0]]"
+Pär Andersson,08-48 51 70,"Kyrkotorget 215
+95358 Örnsköldsvik",svenssongertrud@karlsson.net,1970-04-29,"[[0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1], [0, 0, 1]]"
+Rebecca Nyberg,+46 (0)37 65 95 26,"Bäcktorget 078
+36281 Skövde",mariannesundstrom@abrahamsson.com,1971-05-27,"[[1, 0, 1], [1, 1, 1], [1, 1, 1], [0, 0, 0], [1, 0, 0], [1, 1, 1], [0, 1, 1]]"
+Olof Petersson,08-53 12 30,"Ängsvägen 141
+17557 Linköping",xfransson@gunnarsson.net,1964-10-14,"[[1, 0, 1], [1, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 0], [1, 1, 0], [0, 0, 0]]"
+Bo Sandström,0792-68 66 75,"Industristigen 844
+35043 Borås",anderslindgren@moberg.com,1979-02-25,"[[1, 0, 1], [0, 0, 0], [1, 1, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0], [0, 1, 0]]"
+Joakim Karlsson,08-886 969 54,"Ektorget 8
+40793 Gävle",zknutsson@live.se,1979-05-31,"[[1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [1, 0, 0], [1, 1, 0], [1, 1, 1]]"
+Margareta Larsson,+46 (0)81 12 83 88,"Backstigen 0
+95485 Sundsvall",johanssonelisabeth@swipnet.se,1998-10-17,"[[1, 1, 1], [1, 1, 0], [0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 1, 0], [1, 0, 0]]"
+Matilda Andersson,0959-33 42 18,"Furuvägen 877
+14556 Eskilstuna",niklas21@telia.com,2004-07-27,"[[1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0]]"
+Emil Lindblom,08-244 01 49,"Backstigen 917
+75897 Piteå",john94@karlsson.org,2006-02-02,"[[1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1], [0, 1, 0]]"
+Lars Lindell,08-556 448 84,"Genvägen 144
+65311 Lidköping",lenastrom@johnsson.se,1977-05-16,"[[0, 0, 0], [1, 0, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1], [1, 0, 1], [1, 0, 1]]"
+Matilda Johansson,08-398 204 67,"Järnvägsvägen 6
+71067 Trollhättan",zbjork@gmail.com,1975-10-18,"[[1, 1, 1], [0, 1, 0], [0, 1, 0], [0, 1, 0], [0, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Harry Åkesson,08-208 294 53,"Villavägen 073
+44191 Örebro",vikstrombengt@jansson.org,1995-01-22,"[[0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 0]]"
+Jimmy Olsson,08-37 13 11,"Idrottsgatan 9
+14043 Örebro",violalarsson@hansson.com,1978-04-22,"[[1, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1]]"
+Ingrid Holmgren,+46 (0)15 22 69 56,"Nystigen 97
+39378 Luleå",abergulf@spray.se,1970-01-17,"[[0, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 1], [1, 1, 0], [1, 1, 1]]"
+Ester Jonsson,08-59 37 73,"Ekgatan 497
+94143 Kristianstad",olssontommy@hellstrom.com,1981-08-10,"[[0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 0, 0], [1, 1, 0], [1, 1, 0]]"
+Fredrik Persson,+46 (0)90 69 17 06,"Villastigen 37
+82824 Växjö",zlindqvist@sjogren.se,2005-08-08,"[[1, 1, 1], [1, 0, 0], [0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Åsa Arvidsson,08-03 23 17,"Storgatan 18
+30052 Sundsvall",zolsson@bjorklund.com,1980-09-20,"[[1, 1, 0], [0, 1, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Bertil Carlsson,+46 (0)44 13 66 77,"Skoltorget 0
+19168 Uddevalla",iris35@fransson.org,1978-10-11,"[[0, 0, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [1, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Carl Danielsson,08-511 14 47,"Villavägen 6
+10973 Kalmar",blomgustav@swipnet.se,1998-06-26,"[[1, 1, 1], [1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 1, 0], [1, 1, 1]]"
+Kurt Wikström,067-542 56 67,"Skogstorget 203
+45595 Karlstad",sofie62@live.se,1971-03-15,"[[0, 1, 0], [1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Christine Hellberg,08-997 830 73,"Furuvägen 6
+89204 Växjö",agrenmargareta@larsson.se,2005-04-23,"[[1, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 0], [1, 1, 1], [1, 1, 0], [1, 1, 1]]"
+Mikaela Eriksson,0556-51 44 25,"Idrottsgränd 7
+28214 Borlänge",kjellgustafsson@andersson.se,1992-07-30,"[[1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0]]"
+Oskar Nilsson,005-995 34 23,"Fabriksgatan 39
+33315 Skövde",gandersson@sandberg.com,1988-01-06,"[[0, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 0], [1, 1, 1]]"
+Karin Eriksson,002-70 43 17,"Trädgårdsgatan 84
+56339 Trelleborg",robertnordin@johansson.se,1996-02-07,"[[1, 0, 1], [1, 0, 0], [0, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 1], [0, 1, 0]]"
+Elisabeth Petersson,+46 (0)8 011 216 14,"Åkerstigen 884
+82073 Mölndal",fjohansson@googlemail.com,1997-11-15,"[[0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0], [1, 1, 1], [1, 0, 0], [0, 1, 0]]"
+Jimmy Berglund,+46 (0)61 87 88 65,"Backvägen 3
+54468 Borås",dstrand@spray.se,1971-12-05,"[[0, 0, 0], [1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Elisabeth Lindén,057-032 58 43,"Kvarnvägen 6
+14562 Eskilstuna",mattssonida@googlemail.com,1966-06-20,"[[0, 0, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0]]"
+Olof Larsson,043-702 37 89,"Åkervägen 89
+26886 Östersund",rolandnystrom@forsberg.se,1998-08-10,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0]]"
+Björn Svensson,0773-57 80 39,"Skolstigen 52
+58103 Umeå",bbjorkman@agren.net,1985-07-11,"[[1, 1, 1], [0, 0, 1], [0, 0, 0], [0, 0, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0]]"
+Lars-erik Andersson,08-05 89 96,"Gengränd 85
+31003 Uppsala",larssonsven@telia.com,1965-10-08,"[[1, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 1], [1, 0, 0], [1, 1, 1], [0, 1, 0]]"
+Karin Johansson,+46 (0)93 05 40 03,"Bäckvägen 103
+63319 Norrköping",svenssonkarl@nilsson.se,1967-12-09,"[[1, 1, 1], [0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 0, 0], [1, 1, 0], [0, 1, 1]]"
+Per Claesson,061-174 81 61,"Stationsgatan 93
+52614 Växjö",martinssonanna@spray.se,1967-10-20,"[[1, 1, 1], [1, 1, 0], [1, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 0]]"
+Marianne Johansson,08-686 108 21,"Åkergatan 24
+63069 Södertälje",michael53@spray.se,2004-10-06,"[[1, 0, 1], [1, 0, 1], [1, 1, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [0, 0, 1]]"
+Ingegerd Nilsson,08-765 269 46,"Skogsgatan 4
+86730 Västerås",mariakarlsson@fransson.se,1973-07-11,"[[1, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0]]"
+Maria Nilsson,+46 (0)64 55 57 93,"Backgatan 5
+11143 Lund",ljungbergmaj@live.se,1978-12-16,"[[1, 1, 1], [1, 0, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Herbert Karlsson,08-780 405 89,"Aspvägen 249
+63047 Östersund",kerlandsson@spray.se,2005-01-29,"[[0, 0, 1], [1, 1, 1], [1, 0, 0], [1, 1, 0], [0, 0, 1], [1, 1, 0], [0, 1, 0]]"
+Carina Johansson,0932-475 69,"Industrigatan 344
+41752 Motala",karlssonanders@telia.com,1976-08-02,"[[0, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1], [0, 1, 1]]"
+Åke Lindberg,08-054 76 19,"Kyrkogränd 76
+91803 Stockholm",torbjornsvensson@viklund.com,1977-01-06,"[[1, 0, 1], [1, 0, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 0]]"
+Christina Johansson,082-08 86 50,"Stationsvägen 232
+97090 Halmstad",isundin@telia.com,1991-12-06,"[[1, 1, 1], [1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1], [0, 1, 0], [0, 1, 1]]"
+Linn Isaksson,+46 (0)385 938 61,"Kyrkogatan 57
+43229 Örnsköldsvik",ellen45@gmail.com,1963-08-04,"[[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 1, 1], [0, 1, 0], [1, 0, 1], [1, 0, 1]]"
+Bo Johansson,+46 (0)606 546 52,"Åkergatan 92
+28233 Linköping",britalundberg@holmgren.se,1966-08-18,"[[1, 1, 0], [0, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1]]"
+Jan Olsson,+46 (0)8 501 111 04,"Backgatan 34
+39319 Norrköping",bergvalborg@malmberg.org,2004-11-09,"[[0, 1, 1], [0, 1, 1], [1, 1, 1], [0, 0, 1], [0, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Charlotte Forslund,038-01 14 63,"Backgränd 163
+31997 Lidköping",annika09@yahoo.de,1999-09-25,"[[0, 1, 1], [1, 0, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 0, 0]]"
+Anders Johansson,08-452 72 16,"Storvägen 4
+20014 Karlskrona",helena23@pettersson.com,1998-01-22,"[[0, 0, 0], [0, 1, 1], [0, 0, 1], [1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 1, 0]]"
+Hans Carlsson,08-08 91 05,"Backgatan 202
+49289 Sandviken",rolflindberg@yahoo.de,2000-08-06,"[[1, 0, 1], [1, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 0, 1], [0, 1, 0]]"
+Harry Lundberg,+46 (0)303 401 53,"Stationstorget 22
+65558 Lund",mobergerik@johansson.se,1989-05-17,"[[1, 1, 0], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Bo Holmberg,08-183 08 88,"Skolvägen 896
+12467 Gävle",yandersson@googlemail.com,1963-04-14,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 0], [0, 1, 1], [1, 1, 1]]"
+Ture Karlsson,038-26 60 36,"Idrottsgatan 55
+49559 Umeå",dpettersson@olsson.com,1988-10-02,"[[1, 0, 1], [0, 0, 1], [1, 1, 0], [0, 0, 0], [1, 1, 0], [1, 0, 1], [1, 1, 0]]"
+Krister Nygren,+46 (0)167 411 09,"Ekgatan 8
+25757 Helsingborg",annanoren@lofgren.se,1980-03-18,"[[1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Eva Jansson,+46 (0)827 916 47,"Bäckvägen 04
+24210 Linköping",karlssonagneta@eriksson.com,1960-03-25,"[[0, 1, 1], [1, 0, 0], [0, 1, 1], [1, 0, 1], [1, 0, 0], [0, 0, 0], [1, 0, 0]]"
+Carina Olsson,+46 (0)66 17 47 24,"Stortorget 67
+48825 Norrköping",lindahlelisabeth@eriksson.com,1966-10-25,"[[1, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0, 0]]"
+Peter Nordström,08-93 59 53,"Idrottstorget 808
+40687 Göteborg",martinssonamanda@carlsson.se,1966-08-04,"[[0, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [1, 0, 0], [0, 1, 1], [0, 0, 0]]"
+Olof Andersson,08-963 171 22,"Ekgatan 4
+14523 Eskilstuna",karlssonsven@telia.com,1988-08-01,"[[0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [1, 0, 1], [1, 1, 1], [0, 0, 0]]"
+Emma Björk,0736-177 08,"Skogsstigen 47
+85301 Karlstad",bengtssonhenrik@hakansson.se,1959-04-07,"[[0, 0, 0], [1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 1, 1], [0, 1, 1], [0, 1, 1]]"
+Pierre Lundin,08-247 401 09,"Ekstigen 40
+80914 Falun",karl41@eriksson.com,1982-04-04,"[[1, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 1, 1]]"
+Anders Eliasson,08-21 11 80,"Storgatan 096
+80191 Falun",anders17@yahoo.de,1960-08-14,"[[0, 1, 0], [0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 0, 1]]"
+Ulrika Sundqvist,000-240 18 18,"Strandgatan 8
+44506 Luleå",josefin53@live.se,1992-04-01,"[[1, 0, 0], [1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Iris Nilsson,+46 (0)55 41 08 64,"Parkgatan 48
+87417 Uppsala",jlarsson@googlemail.com,1995-01-08,"[[1, 1, 1], [1, 0, 0], [1, 0, 1], [1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 1, 1]]"
+Ellen Åkesson,004-269 91 68,"Villagatan 1
+24879 Jönköping",marie11@live.se,1978-05-21,"[[1, 1, 1], [0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 1, 1], [1, 1, 0], [0, 1, 0]]"
+Helene Söderberg,08-753 446 60,"Parkgränd 761
+76342 Landskrona",susanne52@yahoo.de,1999-08-12,"[[1, 0, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1]]"
+Charlotta Andersson,0883-996 29,"Nystigen 8
+98101 Trollhättan",sebastian46@nordstrom.com,1967-07-19,"[[0, 0, 0], [1, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 1, 1], [1, 0, 1]]"
+Angelica Lundin,08-295 82 09,"Åkergatan 46
+30810 Luleå",dlarsson@larsson.se,1984-02-17,"[[0, 0, 0], [0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 1, 0], [1, 0, 1], [0, 0, 1]]"
+Christine Olsson,049-02 67 07,"Skogsgatan 2
+37507 Borås",kristina08@yahoo.de,2002-08-10,"[[1, 0, 1], [1, 1, 0], [0, 0, 1], [0, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 0]]"
+Gösta Olsson,08-37 43 47,"Furuvägen 785
+58175 Trollhättan",andersisaksson@live.se,1988-04-26,"[[1, 0, 1], [1, 1, 0], [0, 1, 0], [1, 1, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1]]"
+Elisabet Holmqvist,+46 (0)8 716 315 93,"Kyrkvägen 204
+27812 Växjö",xjohansson@holmberg.com,1988-03-07,"[[1, 1, 1], [0, 0, 0], [1, 1, 0], [0, 0, 0], [1, 1, 1], [1, 0, 0], [0, 1, 1]]"
+Karin Eriksson,08-84 36 89,"Åkervägen 84
+39234 Norrköping",karlssongunhild@bergman.se,1970-11-21,"[[1, 0, 1], [0, 1, 0], [1, 0, 0], [1, 1, 1], [1, 0, 1], [0, 0, 0], [1, 1, 0]]"
+Bertil Johansson,0861-590 78,"Nygränd 178
+20128 Varberg",pgustavsson@andersson.net,1998-11-06,"[[0, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [1, 1, 1], [0, 0, 1]]"
+Martin Hedman,08-436 908 63,"Aspgatan 52
+27152 Östersund",sofie71@googlemail.com,1970-12-31,"[[1, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 1], [1, 1, 1], [0, 0, 0], [0, 1, 0]]"
+Karl Magnusson,+46 (0)8 435 700 58,"Stationstorget 0
+22265 Kristianstad",thansson@gunnarsson.com,2000-11-18,"[[1, 0, 1], [0, 1, 1], [1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 0, 1], [0, 1, 1]]"
+Hillevi Karlsson,+46 (0)281 773 97,"Industrivägen 9
+78359 Örnsköldsvik",margareta11@swipnet.se,1968-08-27,"[[0, 1, 0], [0, 1, 0], [1, 0, 0], [1, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 1]]"
+Bo Augustsson,08-314 932 43,"Åkergatan 2
+49116 Helsingborg",andershansson@yahoo.de,1974-01-19,"[[0, 1, 1], [0, 0, 0], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 1, 0]]"
+Kent Lindberg,0286-38 21 53,"Ringgränd 392
+20722 Gävle",elisabethjohansson@live.se,1978-04-13,"[[0, 1, 0], [1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 1]]"
+Bertil Ekberg,+46 (0)40 24 98 45,"Furugränd 791
+35841 Varberg",erikpersson@gmail.com,2003-05-21,"[[1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0]]"
+Evelina Andersson,0778-12 79 85,"Backstigen 769
+91597 Borås",mfredriksson@lundgren.se,2002-01-15,"[[0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 0], [1, 0, 1], [0, 0, 1]]"
+Linnea Andersson,08-293 25 65,"Nygatan 12
+11845 Karlstad",birgitta97@spray.se,1986-07-21,"[[1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Astrid Rosén,08-793 18 74,"Björkvägen 18
+60511 Sundsvall",erikssonlennart@googlemail.com,1999-03-07,"[[1, 0, 1], [0, 1, 1], [1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 1]]"
+Anna Pettersson,041-173 61 65,"Villavägen 47
+82483 Malmö",mkarlsson@gmail.com,1982-04-21,"[[1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0], [1, 0, 1], [1, 0, 1], [1, 0, 0]]"
+Lars Johnsson,0693-135 56,"Gentorget 41
+11511 Lund",marcus90@karlsson.se,2003-12-28,"[[1, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1]]"
+Annika Johnsson,0181-62 46 54,"Ängsstigen 3
+31417 Skövde",fredrik22@live.se,2000-10-18,"[[1, 0, 0], [0, 0, 1], [0, 0, 1], [1, 1, 0], [1, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Sofie Hedman,0745-77 71 89,"Storvägen 4
+12791 Trollhättan",holmbergragnhild@gmail.com,1995-03-17,"[[1, 1, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 0]]"
+Ingrid Berglund,+46 (0)79 36 94 02,"Skolstigen 0
+24188 Borlänge",karlssonlena@holmberg.se,1973-08-01,"[[1, 1, 1], [0, 1, 1], [1, 0, 1], [1, 1, 0], [0, 1, 1], [1, 1, 1], [1, 0, 1]]"
+Karin Nygren,0220-573 76,"Skolvägen 5
+38185 Gävle",tage24@lundberg.se,1985-11-26,"[[0, 0, 1], [1, 1, 0], [0, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 1], [1, 1, 0]]"
+Jenny Carlsson,08-812 196 66,"Nytorget 1
+96997 Mölndal",svenjohansson@hansson.net,1961-04-22,"[[0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1]]"
+Ingegerd Persson,+46 (0)19 98 71 46,"Ringgatan 7
+76551 Falun",elisabetgoransson@gmail.com,1991-11-12,"[[1, 1, 0], [1, 0, 1], [1, 1, 0], [0, 0, 0], [0, 0, 0], [0, 1, 0], [0, 0, 0]]"
+Åke Lindberg,0356-303 94,"Parkgatan 560
+86813 Jönköping",niklas99@nilsson.se,2002-12-21,"[[0, 0, 1], [0, 0, 1], [1, 1, 0], [1, 0, 0], [1, 1, 1], [1, 0, 0], [1, 0, 1]]"
+Harriet Karlsson,055-67 61 63,"Åkergatan 0
+38972 Lidköping",ullalindstrom@johansson.se,1974-12-29,"[[0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1]]"
+Kerstin Larsson,062-452 56 04,"Industrigränd 64
+12231 Trelleborg",kristinaandersson@johansson.se,1989-07-15,"[[1, 0, 1], [1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 0]]"
+Therese Olausson,094-624 78 43,"Skoltorget 8
+22379 Varberg",paulbergqvist@yahoo.de,1981-08-09,"[[0, 1, 0], [0, 1, 1], [1, 1, 1], [1, 1, 0], [0, 0, 1], [0, 0, 1], [1, 0, 0]]"
+Sven Carlsson,+46 (0)8 636 744 04,"Idrottstorget 525
+20926 Ängelholm",mariapettersson@telia.com,1980-06-22,"[[1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 1, 0]]"
+Vilhelm Olsson,+46 (0)096 740 56,"Furutorget 022
+25254 Piteå",kristina63@olsson.se,1965-01-30,"[[0, 1, 0], [0, 0, 0], [1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0]]"
+Charlotta Andersson,085-971 08 73,"Kyrkvägen 3
+65322 Sandviken",anderssonlars@gmail.com,2000-08-16,"[[0, 1, 1], [1, 1, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [0, 1, 0], [0, 1, 1]]"
+Louise Lundberg,089-56 13 81,"Strandgatan 21
+47560 Malmö",peter35@gmail.com,1994-11-06,"[[1, 0, 1], [0, 1, 0], [0, 0, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0], [1, 1, 0]]"
+Anders Johansson,08-108 595 70,"Furugränd 5
+91687 Skellefteå",magnus66@gustafsson.se,1988-01-16,"[[1, 0, 0], [1, 0, 1], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 0], [0, 1, 0]]"
+Hans Nyberg,08-147 545 49,"Gengatan 6
+69131 Malmö",christina91@yahoo.de,1970-05-08,"[[1, 1, 1], [0, 0, 1], [1, 0, 1], [1, 1, 0], [1, 1, 1], [0, 1, 0], [1, 0, 0]]"
+Maria Olsson,006-93 95 31,"Stationsgränd 4
+58810 Landskrona",ceciliafredriksson@googlemail.com,1972-05-01,"[[0, 0, 1], [1, 0, 0], [0, 0, 0], [1, 0, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Ulla Karlsson,055-467 77 84,"Ekgatan 58
+86779 Malmö",lundinjan-erik@live.se,1974-04-23,"[[0, 0, 1], [1, 1, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Peter Johansson,08-501 11 16,"Ekvägen 28
+92003 Västerås",nils77@danielsson.se,1992-09-21,"[[1, 1, 1], [0, 1, 1], [1, 0, 1], [1, 1, 0], [0, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Gustav Persson,0114-77 07 45,"Ringgatan 70
+65078 Karlstad",vandersson@nilsson.net,1978-10-05,"[[0, 1, 1], [1, 0, 0], [1, 1, 1], [1, 0, 0], [0, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Lennart Lindberg,046-83 89 33,"Strandgatan 58
+98819 Eskilstuna",ingeborg11@yahoo.de,1977-04-23,"[[0, 1, 0], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 0, 1], [1, 0, 1], [0, 0, 1]]"
+Malin Jonasson,08-52 24 63,"Industrivägen 75
+19119 Trelleborg",elisabetholsson@gmail.com,1993-06-15,"[[1, 0, 0], [0, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1]]"
+Ingrid Andersson,+46 (0)8 764 363 51,"Grangatan 86
+90469 Kalmar",oandersson@telia.com,1996-03-10,"[[0, 1, 1], [0, 0, 0], [0, 1, 0], [0, 0, 0], [1, 0, 0], [1, 1, 0], [1, 1, 0]]"
+Anna Larsson,08-837 424 33,"Parkgränd 405
+74478 Falun",olssonrune@telia.com,2002-08-14,"[[0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0], [1, 1, 1], [1, 1, 0]]"
+Elisabet Johansson,006-303 94 99,"Industrivägen 597
+72679 Borås",mattssoningeborg@persson.se,2000-08-05,"[[0, 0, 0], [1, 1, 1], [0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1]]"
+Sylvia Englund,+46 (0)8 775 795 80,"Furustigen 3
+66583 Östersund",omalm@hedstrom.org,2005-04-23,"[[1, 1, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [0, 0, 0], [0, 1, 0]]"
+Tomas Alm,08-62 76 03,"Åkervägen 5
+41224 Norrköping",albertolsson@yahoo.de,1987-09-29,"[[1, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 0, 1], [0, 1, 1]]"
+Emilia Öhman,029-088 25 64,"Genstigen 5
+40118 Växjö",wallinmaria@jonsson.se,1986-10-26,"[[1, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1]]"
+Paul Mattsson,08-32 68 41,"Parkvägen 4
+69949 Västerås",margaretaandersson@stromberg.com,1998-12-23,"[[1, 0, 1], [1, 1, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 1], [1, 1, 0]]"
+Linnéa Karlsson,0673-23 25 79,"Bäckgatan 010
+80205 Stockholm",leifolsson@andersson.com,1989-05-23,"[[0, 1, 1], [1, 0, 0], [0, 0, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0]]"
+Vilhelm Nielsen,+46 (0)807 727 37,"Ängsgränd 1
+46876 Örebro",axel28@googlemail.com,2001-05-08,"[[0, 1, 1], [1, 0, 1], [1, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 1]]"
+Margareta Eriksson,08-991 373 72,"Grantorget 30
+39045 Skövde",thomasnoren@larsson.com,1995-09-21,"[[1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0], [1, 1, 0]]"
+Henry Persson,0193-636 23,"Stationsgatan 834
+26717 Eskilstuna",ragnareriksson@live.se,1990-09-26,"[[0, 1, 0], [0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 1], [1, 0, 0]]"
+Viola Fredriksson,08-723 15 90,"Industrivägen 2
+62167 Mölndal",kristina37@live.se,1989-04-01,"[[1, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1], [1, 1, 1], [1, 0, 1], [1, 0, 1]]"
+Maria Blomqvist,+46 (0)8 728 146 52,"Kyrkgränd 4
+53716 Östersund",maria82@googlemail.com,1974-12-16,"[[1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Elsa Söderlund,08-093 10 10,"Björkgatan 79
+47184 Ängelholm",kennethlarsson@spray.se,1970-01-12,"[[0, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [0, 0, 1], [0, 0, 1]]"
+Lena Mårtensson,+46 (0)21 38 14 76,"Björktorget 74
+77613 Eskilstuna",ajansson@lundstrom.org,2004-03-03,"[[0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1], [0, 1, 0]]"
+Daniel Aronsson,08-432 989 71,"Aspgatan 7
+80030 Lidingö",edit44@googlemail.com,1965-02-20,"[[0, 0, 1], [1, 0, 1], [1, 1, 0], [1, 0, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1]]"
+Olof Bergqvist,064-671 40 27,"Villagatan 011
+78412 Södertälje",ulrika64@augustsson.com,1962-11-01,"[[1, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 0, 1], [1, 0, 0], [0, 0, 1]]"
+Peter Wikström,+46 (0)917 735 63,"Åkerstigen 9
+56274 Göteborg",perssonhanna@telia.com,1968-11-09,"[[0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Charlotte Josefsson,019-821 09 55,"Parkstigen 87
+97102 Eskilstuna",robertalm@persson.com,1972-01-08,"[[0, 1, 0], [0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0]]"
+Marianne Andersson,+46 (0)8 491 825 43,"Aspvägen 634
+98159 Sundsvall",ann37@hansson.net,1980-08-01,"[[0, 1, 1], [1, 1, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1]]"
+Karl Jonsson,050-317 88 57,"Industrigatan 4
+45050 Norrköping",christina98@johansson.se,1988-02-05,"[[0, 0, 1], [0, 0, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Kerstin Hedman,+46 (0)8 606 048 00,"Kyrkgatan 1
+18975 Karlstad",karlssonandreas@live.se,1982-09-29,"[[1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0]]"
+Gustav Näslund,08-762 657 00,"Ringtorget 9
+46087 Karlskoga",ingerberglund@jonsson.se,1961-01-29,"[[1, 1, 0], [1, 1, 1], [1, 1, 1], [1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 0, 0]]"
+Carolina Rosén,0635-768 43,"Björkgatan 50
+83710 Stockholm",peter79@jakobsson.net,2003-02-21,"[[0, 0, 1], [0, 0, 1], [1, 0, 1], [1, 1, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1]]"
+Bror Olsson,+46 (0)309 301 72,"Bäckgatan 738
+32545 Lund",stefanlindqvist@googlemail.com,2001-07-10,"[[1, 0, 0], [1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [1, 1, 0]]"
+Therese Nilsson,+46 (0)67 28 72 43,"Granstigen 5
+49924 Umeå",yhansson@danielsson.com,1980-04-13,"[[0, 1, 0], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 1, 0], [0, 0, 0], [0, 0, 1]]"
+Alice Svensson,0870-15 93 70,"Backgatan 1
+46241 Halmstad",lennart77@swipnet.se,2004-12-13,"[[0, 0, 1], [1, 0, 0], [1, 1, 1], [0, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 1]]"
+Karl Larsson,08-882 82 15,"Grangatan 720
+77434 Karlskoga",bsoderstrom@googlemail.com,2000-01-09,"[[1, 1, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 0, 0]]"
+Siv Lilja,026-463 98 07,"Ringvägen 509
+82637 Jönköping",farvidsson@skoglund.org,1964-01-30,"[[1, 0, 1], [0, 1, 1], [1, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1]]"
+Rune Söderberg,08-109 497 30,"Nygränd 4
+56987 Eskilstuna",lastrom@johansson.net,1967-02-23,"[[0, 1, 0], [1, 1, 0], [0, 0, 0], [1, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 1]]"
+Mats Andersson,+46 (0)933 067 66,"Kyrkotorget 678
+80402 Sundsvall",barbrovikstrom@googlemail.com,1995-10-01,"[[1, 1, 1], [0, 0, 1], [1, 0, 1], [0, 0, 1], [1, 0, 0], [0, 1, 0], [1, 1, 1]]"
+Rikard Hagström,08-05 92 87,"Skoltorget 8
+15557 Falun",sigvard34@andersson.net,1971-08-22,"[[0, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 0, 0], [1, 0, 1]]"
+Marie Andersson,08-94 11 56,"Fabriksgränd 3
+33410 Lund",maria39@spray.se,1973-10-27,"[[1, 1, 1], [0, 1, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Ingemar Pettersson,0532-223 22,"Kvarngatan 688
+61588 Helsingborg",rikard28@karlsson.com,1999-09-12,"[[1, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0], [0, 0, 0]]"
+Markus Höglund,+46 (0)85 97 00 49,"Aspvägen 60
+91846 Nyköping",petra23@telia.com,1994-08-17,"[[0, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 0], [1, 1, 0]]"
+Astrid Björklund,+46 (0)976 509 82,"Ekvägen 576
+56788 Nyköping",stefannilsson@olsson.se,1996-12-19,"[[0, 0, 1], [1, 1, 0], [0, 0, 1], [0, 1, 1], [0, 1, 0], [0, 0, 0], [1, 1, 1]]"
+Göte Blomqvist,0581-10 38 12,"Kvarngatan 632
+53808 Skellefteå",neriksson@googlemail.com,1998-03-17,"[[0, 0, 0], [0, 1, 1], [1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Lena Samuelsson,0523-793 68,"Skogsstigen 045
+94284 Karlstad",wallincaroline@bjork.com,1986-11-17,"[[0, 0, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1], [1, 0, 0], [1, 0, 1]]"
+Karl Karlsson,0261-763 65,"Ringstigen 837
+27518 Eskilstuna",gerdadolfsson@googlemail.com,1997-11-12,"[[1, 1, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 1, 0], [0, 1, 1]]"
+Otto Johansson,0286-56 42 75,"Trädgårdsgatan 118
+82215 Piteå",arvid24@live.se,1968-09-03,"[[0, 0, 1], [1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1]]"
+Gunnar Karlsson,030-87 36 14,"Skolvägen 34
+62145 Linköping",dgustavsson@lofgren.com,1970-06-06,"[[1, 1, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0]]"
+Lisa Strand,039-88 20 17,"Kvarnvägen 8
+70861 Karlstad",charlottablomqvist@spray.se,1977-11-16,"[[0, 0, 0], [1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 1], [1, 1, 0], [1, 0, 0]]"
+Elisabet Andersson,0098-29 41 47,"Ektorget 78
+76093 Nyköping",charlottapersson@telia.com,2003-08-23,"[[0, 0, 1], [1, 1, 1], [1, 0, 0], [1, 1, 0], [1, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Lars Jansson,+46 (0)94 45 16 01,"Järnvägsstigen 959
+85558 Västerås",franssonjan@karlsson.se,1972-04-24,"[[1, 1, 1], [0, 1, 1], [0, 0, 0], [1, 0, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1]]"
+Eva Karlsson,0774-97 38 45,"Kyrkostigen 76
+73080 Stockholm",patrikjonsson@spray.se,1959-05-25,"[[0, 1, 1], [0, 1, 0], [1, 0, 0], [1, 1, 1], [1, 1, 1], [1, 0, 1], [1, 0, 0]]"
+Erik Gustafsson,08-099 944 94,"Ekvägen 66
+81912 Halmstad",vjonasson@googlemail.com,1978-01-30,"[[1, 1, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [1, 1, 1], [0, 0, 1], [0, 0, 0]]"
+Nicklas Mårtensson,+46 (0)53 74 84 07,"Ängsstigen 283
+53655 Trelleborg",goranhenriksson@karlsson.se,1986-07-21,"[[1, 0, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1], [1, 0, 1]]"
+Ingela Josefsson,+46 (0)12 71 64 58,"Parkstigen 1
+70347 Norrköping",alfbengtsson@lindberg.org,2003-09-30,"[[0, 1, 0], [1, 1, 0], [0, 1, 1], [1, 1, 0], [1, 0, 1], [0, 1, 1], [0, 1, 0]]"
+Kristina Magnusson,08-628 333 61,"Backgränd 98
+55474 Trollhättan",mariannehjalmarsson@spray.se,1974-12-22,"[[0, 0, 1], [1, 1, 0], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0]]"
+Maria Martinsson,08-839 039 70,"Parkgatan 506
+30800 Uppsala",barbrooberg@gmail.com,1967-01-09,"[[0, 0, 1], [0, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Kjell Eriksson,+46 (0)8 941 022 03,"Industrivägen 796
+61196 Motala",ppettersson@nilsson.net,1976-09-16,"[[0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 1, 0], [0, 1, 0], [0, 0, 0], [0, 0, 1]]"
+Jonas Andersson,+46 (0)611 608 73,"Backvägen 57
+42014 Landskrona",petterssonmaud@rosen.com,1969-12-25,"[[1, 0, 0], [1, 1, 0], [1, 1, 1], [0, 1, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Ingrid Hansson,08-47 73 55,"Industristigen 318
+59201 Ängelholm",ooberg@lundgren.com,1965-04-15,"[[0, 0, 1], [1, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Nils Johansson,+46 (0)629 565 62,"Skogsstigen 55
+91645 Östersund",harald45@telia.com,1965-01-03,"[[1, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 1, 0]]"
+Gunvor Persson,0703-90 54 84,"Stationsgatan 718
+28520 Uddevalla",lindbergingrid@live.se,1981-08-11,"[[1, 0, 0], [1, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 1], [0, 0, 0], [1, 1, 0]]"
+Margareta Nilsson,08-357 41 52,"Parktorget 31
+84684 Skellefteå",magnus24@axelsson.net,2006-01-12,"[[0, 0, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 1], [1, 0, 1], [0, 1, 0]]"
+Helena Carlsson,+46 (0)707 452 52,"Furutorget 66
+94469 Piteå",hans48@swipnet.se,1984-02-11,"[[0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [1, 0, 0]]"
+Nils Strand,0916-40 49 65,"Ekvägen 01
+61904 Kristianstad",birgittaeriksson@spray.se,1960-02-01,"[[1, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 1], [0, 0, 1], [1, 1, 0]]"
+Linnéa Linder,+46 (0)66 05 66 33,"Åkerstigen 81
+39738 Göteborg",kerstin40@dahlgren.se,1976-01-05,"[[1, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0]]"
+Stefan Olsson,073-26 87 94,"Kyrkostigen 336
+41303 Uddevalla",mjohansson@swipnet.se,1995-12-15,"[[0, 0, 0], [1, 0, 0], [0, 1, 1], [1, 0, 0], [1, 0, 0], [1, 0, 0], [0, 1, 0]]"
+Tony Magnusson,+46 (0)20 51 90 67,"Granvägen 58
+88532 Karlskrona",johannalarsson@yahoo.de,1960-11-07,"[[1, 0, 0], [1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Per Andersson,098-483 59 80,"Stationsvägen 5
+74385 Gävle",qpersson@yahoo.de,2001-06-30,"[[0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1], [0, 0, 1]]"
+Maria Lindström,083-971 41 45,"Åkergatan 63
+14869 Karlskrona",erikssonhenrik@live.se,1995-10-02,"[[0, 1, 1], [1, 0, 0], [0, 0, 0], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Karin Gustavsson,+46 (0)14 52 41 22,"Järnvägsvägen 06
+77903 Piteå",sjostromeva@andersson.com,1961-07-11,"[[0, 0, 0], [1, 1, 0], [0, 1, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1], [0, 1, 1]]"
+Ingemar Persson,0865-60 35 47,"Granstigen 09
+21468 Örnsköldsvik",skarlsson@backstrom.se,1965-01-14,"[[0, 0, 1], [1, 1, 0], [1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 0, 0]]"
+Evy Andersson,+46 (0)021 852 26,"Åkervägen 960
+67056 Alingsås",dgoransson@live.se,1990-09-15,"[[1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [0, 0, 0]]"
+Gunnar Nordström,0427-896 93,"Furustigen 9
+89559 Lund",alicehagstrom@lundmark.se,2006-05-15,"[[0, 1, 0], [1, 1, 1], [1, 1, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1], [0, 0, 0]]"
+Viola Olsson,018-43 03 11,"Parkgränd 469
+88427 Gävle",nilssonbarbro@spray.se,1999-12-17,"[[1, 0, 0], [0, 0, 0], [1, 0, 0], [0, 1, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Alf Strömberg,08-93 15 50,"Skogsstigen 6
+64825 Sandviken",olofssoneva@telia.com,1994-06-29,"[[0, 0, 0], [1, 1, 1], [0, 1, 1], [0, 0, 0], [1, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Lars Lindkvist,08-639 43 23,"Backstigen 8
+96027 Kalmar",xjansson@googlemail.com,1997-08-05,"[[1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 1, 1], [1, 1, 0]]"
+Viktoria Karlsson,+46 (0)00 75 64 60,"Idrottsvägen 415
+52180 Karlstad",lennart08@johansson.org,1971-11-08,"[[1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 1, 1], [0, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Anne-Marie Karlsson,+46 (0)8 467 526 66,"Järnvägsstigen 8
+70807 Borlänge",nilssonemanuel@nilsson.se,1990-10-20,"[[0, 1, 1], [1, 1, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Elin Johansson,+46 (0)848 295 46,"Åkertorget 747
+37801 Uddevalla",elisabet93@gmail.com,1982-02-21,"[[1, 0, 1], [0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 1]]"
+Erik Jonsson,+46 (0)8 371 242 10,"Kyrkvägen 53
+51932 Uppsala",molsson@googlemail.com,1989-03-13,"[[1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0], [1, 0, 1], [0, 0, 0]]"
+Alice Alm,08-184 71 31,"Furugatan 3
+63062 Trollhättan",randersson@ohlsson.org,2002-07-03,"[[1, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 0], [1, 1, 1]]"
+John Fredriksson,08-494 270 68,"Kvarnstigen 7
+82521 Karlskoga",anderssonbengt@yahoo.de,1973-07-18,"[[1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1]]"
+Ragnar Melin,08-146 050 51,"Skolvägen 8
+49555 Halmstad",tarvidsson@josefsson.se,1975-10-11,"[[0, 1, 1], [0, 0, 1], [0, 0, 1], [1, 0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1]]"
+Johan Gustafsson,+46 (0)755 901 79,"Aspvägen 12
+66011 Örebro",carinasjoberg@danielsson.com,1978-08-28,"[[0, 1, 1], [1, 1, 0], [0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0]]"
+Christer Moberg,08-106 00 60,"Ringstigen 53
+41077 Örnsköldsvik",lisa97@andersson.org,1976-12-11,"[[0, 1, 1], [0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 1]]"
+Elisabeth Gustavsson,0609-530 79,"Furuvägen 7
+33589 Västerås",nilssonake@yahoo.de,1995-08-07,"[[1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0]]"
+Karl Andersson,08-213 95 23,"Fabriksvägen 984
+85519 Uppsala",sandbergkurt@johansson.se,1975-03-01,"[[1, 1, 0], [0, 1, 1], [1, 1, 1], [1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Wilhelm Axelsson,08-505 60 70,"Fabriksgatan 053
+57891 Växjö",sandstromjan@googlemail.com,1973-06-21,"[[1, 1, 0], [1, 1, 0], [0, 1, 0], [0, 0, 0], [0, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Margareta Eriksson,+46 (0)8 530 828 12,"Ängsvägen 87
+38106 Karlskoga",ularsson@carlsson.net,1974-01-07,"[[0, 1, 0], [1, 0, 1], [1, 1, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [0, 1, 1]]"
+Alexander Martinsson,08-41 94 58,"Kyrkogränd 57
+37452 Karlskoga",annika80@telia.com,2004-01-09,"[[0, 0, 1], [1, 0, 0], [1, 0, 0], [1, 1, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1]]"
+Maria Karlsson,+46 (0)477 356 87,"Fabrikstorget 7
+85347 Mölndal",gunnarssonpetra@nielsen.com,1965-02-24,"[[1, 1, 1], [0, 0, 0], [1, 1, 1], [1, 0, 1], [1, 1, 0], [0, 1, 1], [0, 0, 0]]"
+Mats Persson,+46 (0)8 902 554 90,"Åkergränd 54
+68112 Kristianstad",kristinaberglund@googlemail.com,1967-09-13,"[[1, 1, 0], [0, 1, 0], [1, 1, 0], [0, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1]]"
+Per Bergqvist,08-71 21 18,"Idrottsvägen 332
+77688 Skövde",hfransson@ohman.com,1995-11-17,"[[1, 1, 1], [1, 1, 0], [0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 0, 1], [0, 1, 1]]"
+Linnéa Skoglund,0605-26 18 33,"Idrottsstigen 7
+70534 Gävle",nilssonmarianne@yahoo.de,2005-11-01,"[[0, 0, 1], [0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 1, 0], [0, 0, 1], [0, 0, 0]]"
+Bernt Norberg,+46 (0)494 763 97,"Parkgränd 874
+65949 Karlskrona",kjelleriksson@erlandsson.com,1973-08-25,"[[0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Maria Nilsson,08-226 114 96,"Kyrkvägen 600
+98480 Jönköping",kcarlsson@gmail.com,1975-07-26,"[[0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Gunnar Sjögren,08-627 879 84,"Ekvägen 755
+88762 Norrköping",perssongustaf@telia.com,1973-07-04,"[[1, 0, 0], [0, 1, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Birgitta Eriksson,007-563 45 36,"Fabriksstigen 3
+65272 Västerås",arvid27@lindberg.net,1981-01-01,"[[1, 0, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0], [0, 0, 0], [0, 0, 0], [1, 1, 0]]"
+Elin Fredriksson,+46 (0)8 992 066 23,"Ekvägen 7
+52905 Varberg",karin55@berg.se,2000-03-20,"[[1, 1, 1], [1, 1, 1], [0, 0, 0], [1, 1, 1], [0, 1, 0], [0, 0, 0], [0, 1, 1]]"
+Elisabeth Öberg,058-30 92 77,"Kyrktorget 08
+14310 Uppsala",margaretastrom@gmail.com,1973-01-13,"[[1, 0, 0], [0, 1, 0], [0, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0], [0, 0, 0]]"
+Mats Paulsson,+46 (0)304 968 99,"Granvägen 9
+42978 Alingsås",thereseoskarsson@olsson.com,1960-07-09,"[[1, 0, 0], [0, 0, 1], [0, 1, 1], [0, 1, 0], [0, 0, 0], [0, 0, 1], [1, 0, 0]]"
+Kristina Hansson,0565-597 35,"Skogsstigen 05
+22875 Kalmar",harryolsson@nystrom.se,1960-05-21,"[[0, 0, 0], [1, 1, 0], [0, 1, 1], [1, 1, 1], [1, 0, 1], [0, 0, 1], [0, 0, 0]]"
+Anna Pettersson,08-137 068 41,"Skolgatan 98
+64984 Örnsköldsvik",lundqvistronny@googlemail.com,1984-06-17,"[[1, 0, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1]]"
+Elisabet Gustavsson,0233-398 74,"Industrivägen 074
+16963 Motala",astromlinda@johansson.se,1993-12-08,"[[1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1]]"
+Fredrik Jansson,+46 (0)8 144 215 30,"Industrivägen 2
+24646 Piteå",johanssonmargareta@olsson.com,1991-04-10,"[[1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 0], [0, 1, 0], [0, 1, 1]]"
+Gunilla Josefsson,023-040 34 58,"Järnvägsstigen 107
+17471 Varberg",thomas77@svensson.net,2004-11-22,"[[1, 0, 0], [1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1], [1, 1, 1]]"
+Iréne Öberg,050-40 66 15,"Ringgatan 159
+95393 Eskilstuna",petterssonagneta@eriksson.net,1986-08-07,"[[1, 0, 1], [0, 0, 0], [0, 1, 0], [0, 0, 0], [1, 0, 0], [0, 1, 1], [1, 0, 0]]"
+Axel Johansson,+46 (0)8 311 137 14,"Storgatan 044
+98035 Trollhättan",tcarlsson@persson.com,1992-08-02,"[[1, 1, 0], [0, 1, 1], [1, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 1, 0]]"
+Ulrika Persson,08-42 38 99,"Parkgatan 257
+82475 Luleå",ella51@jansson.se,1978-04-08,"[[1, 1, 0], [0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 1], [0, 1, 1], [0, 0, 1]]"
+Nina Olsson,+46 (0)79 92 08 22,"Gengatan 92
+67903 Falun",sixten58@googlemail.com,1965-08-02,"[[1, 1, 1], [0, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 0], [0, 1, 1], [0, 1, 1]]"
+Tom Petersson,08-918 98 61,"Nygatan 7
+85851 Borås",ericnordstrom@persson.se,1969-11-20,"[[1, 1, 1], [1, 0, 1], [0, 1, 0], [1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Annika Karlsson,08-864 297 34,"Kvarnvägen 5
+82406 Helsingborg",martamagnusson@swipnet.se,1988-10-07,"[[0, 0, 1], [1, 1, 0], [0, 0, 1], [1, 0, 0], [1, 1, 0], [1, 1, 1], [1, 1, 0]]"
+Bertil Bengtsson,+46 (0)34 50 22 75,"Nytorget 17
+20449 Lidingö",kristian70@telia.com,1986-05-23,"[[1, 1, 1], [1, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Thomas Pettersson,+46 (0)8 784 958 54,"Furugatan 300
+64564 Kristianstad",svenssontherese@spray.se,1961-12-30,"[[0, 0, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 0, 1], [0, 0, 0], [1, 0, 1]]"
+Margareta Eriksson,059-051 81 09,"Grangatan 94
+37218 Piteå",qkarlsson@goransson.net,1977-10-07,"[[0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 1], [1, 0, 0], [0, 1, 1]]"
+Jan Henriksson,+46 (0)951 446 78,"Ektorget 761
+49944 Lidingö",kandersson@googlemail.com,1960-11-10,"[[1, 0, 0], [1, 1, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 0], [0, 0, 0]]"
+Johanna Hedström,08-017 705 59,"Kvarntorget 10
+54256 Karlstad",svenssonfredrik@eriksson.com,1984-12-11,"[[1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0]]"
+Karl Lindgren,08-491 87 02,"Stationsgatan 71
+99915 Karlskrona",davidnilsson@gmail.com,2005-08-19,"[[0, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 1], [1, 1, 0], [1, 1, 1], [0, 0, 0]]"
+Anders Davidsson,08-107 11 07,"Parkvägen 27
+59958 Umeå",fredrik03@sjogren.com,2003-08-23,"[[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [1, 1, 0], [1, 0, 1], [1, 0, 1]]"
+Birgit Eklund,0726-842 12,"Backgatan 76
+97519 Kalmar",kristinajonsson@swipnet.se,1967-11-13,"[[1, 1, 0], [1, 1, 1], [0, 1, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1], [1, 0, 0]]"
+Elisabet Pettersson,08-840 20 98,"Björkvägen 889
+14335 Kalmar",nilssonbo@gmail.com,1975-06-11,"[[0, 0, 1], [1, 1, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0]]"
+Mats Pettersson,079-506 90 83,"Stationsvägen 6
+38254 Norrköping",magnus71@friberg.se,1991-08-20,"[[0, 1, 1], [0, 1, 0], [1, 0, 0], [0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 0]]"
+Magnus Jönsson,058-16 56 66,"Björkgränd 667
+46613 Gävle",erik38@holm.se,1992-06-03,"[[0, 1, 0], [0, 1, 0], [0, 1, 1], [0, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 1]]"
+Gustaf Persson,08-963 23 17,"Villastigen 69
+68953 Borlänge",marcus70@andersson.se,1965-11-09,"[[0, 1, 1], [1, 0, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0], [1, 0, 0]]"
+Pierre Arvidsson,08-467 45 95,"Skogsstigen 3
+55440 Sundsvall",matildapersson@norman.net,1988-11-06,"[[0, 1, 0], [0, 0, 1], [0, 1, 1], [1, 0, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Tommy Johansson,003-24 57 51,"Järnvägsgatan 0
+87877 Örnsköldsvik",nils40@yahoo.de,2000-12-22,"[[1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 1]]"
+Linnéa Ottosson,0638-955 51,"Backstigen 420
+35548 Östersund",xpersson@gmail.com,1961-09-13,"[[0, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0]]"
+Erik Johansson,0839-23 16 43,"Parkgatan 20
+86821 Malmö",lars74@johansson.se,1965-10-15,"[[0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 1, 0]]"
+Annika Strandberg,0906-28 10 31,"Aspgatan 18
+39991 Kristianstad",lblomqvist@johansson.org,2000-09-25,"[[1, 1, 0], [0, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1]]"
+Gösta Hansson,08-38 24 25,"Aspvägen 784
+71086 Borås",ljonsson@bjorklund.com,1990-01-23,"[[1, 1, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [0, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Jan Eklund,049-812 14 29,"Trädgårdsgränd 1
+31676 Karlskrona",xkarlsson@live.se,1980-08-01,"[[1, 1, 0], [1, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 0, 1]]"
+Carl Löfgren,035-591 71 53,"Åkerstigen 40
+46706 Kalmar",bengtjohansson@spray.se,1991-12-02,"[[1, 1, 1], [0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1], [0, 1, 1]]"
+Elisabet Andersson,0370-423 25,"Villagatan 7
+70321 Mölndal",bhellstrom@swipnet.se,2001-01-22,"[[1, 0, 0], [1, 0, 1], [1, 0, 1], [1, 1, 1], [1, 0, 0], [0, 1, 0], [0, 1, 0]]"
+Gerhard Augustsson,086-672 00 94,"Åkervägen 586
+78432 Lund",olssonsigne@swipnet.se,1999-07-06,"[[0, 0, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Tommy Persson,08-05 73 70,"Skogsstigen 114
+83693 Växjö",carl23@gmail.com,1969-04-25,"[[0, 0, 1], [0, 0, 0], [0, 0, 0], [0, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Birgitta Nygren,08-631 713 01,"Aspstigen 791
+19180 Södertälje",ylarsson@googlemail.com,1999-06-09,"[[0, 0, 0], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Elisabet Sundin,08-293 24 02,"Strandstigen 6
+16040 Uppsala",colsson@swipnet.se,1970-12-04,"[[0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1]]"
+Johan Eliasson,+46 (0)775 939 21,"Asptorget 1
+55937 Motala",holmqvistmargareta@telia.com,1978-06-18,"[[0, 1, 1], [1, 0, 1], [0, 1, 0], [1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Richard Lindell,0394-464 38,"Nygatan 556
+54835 Borlänge",karleriksson@swipnet.se,2006-05-03,"[[0, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 1, 1], [0, 1, 1], [0, 0, 1]]"
+Peter Nielsen,08-23 18 84,"Grangatan 047
+68934 Lidingö",anderssonlars@franzen.se,1972-04-20,"[[1, 1, 0], [0, 1, 0], [0, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 0, 0]]"
+Ingrid Englund,08-296 26 79,"Parkvägen 87
+19120 Helsingborg",tolsson@telia.com,1996-04-12,"[[0, 0, 0], [0, 1, 0], [0, 1, 0], [0, 0, 1], [0, 0, 1], [1, 1, 1], [1, 1, 1]]"
+Petra Olsson,037-16 81 20,"Aspvägen 086
+76036 Sundsvall",elisabet97@johansson.com,1997-04-04,"[[0, 0, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1]]"
+Margareta Nilsson,+46 (0)38 84 47 82,"Björkvägen 8
+30253 Trelleborg",barbro46@isaksson.com,1992-11-11,"[[1, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 1, 0]]"
+Johan Josefsson,033-36 45 20,"Genstigen 142
+37086 Borås",elisabetsjostrom@gustafsson.se,1967-01-22,"[[1, 0, 0], [1, 1, 0], [1, 1, 0], [1, 1, 0], [0, 1, 1], [1, 1, 0], [1, 1, 1]]"
+Märta Andersson,043-25 82 57,"Strandvägen 02
+76562 Alingsås",hakannilsson@karlsson.se,1978-01-05,"[[1, 1, 1], [0, 1, 0], [0, 1, 0], [0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 0, 0]]"
+Anna Andersson,+46 (0)969 944 12,"Strandvägen 09
+82359 Eskilstuna",anderssonroland@gustafsson.com,1984-10-08,"[[1, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 1]]"
+Elisabet Gustafsson,047-011 87 26,"Ringvägen 00
+47028 Helsingborg",tore77@yahoo.de,1966-04-23,"[[0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 1, 0], [1, 1, 0], [1, 1, 1], [0, 1, 0]]"
+Marcus Linder,+46 (0)957 574 91,"Idrottsgränd 69
+42712 Skövde",gustavandersson@spray.se,1965-06-11,"[[0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Bo Lindqvist,+46 (0)22 26 25 59,"Skolgatan 10
+72173 Linköping",therese10@swipnet.se,1990-06-05,"[[1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 1, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Einar Sandström,024-91 71 88,"Gengränd 65
+58312 Lidingö",margaretajohansson@forsberg.se,1985-05-01,"[[1, 0, 1], [1, 1, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1], [0, 0, 1]]"
+Britt Hansson,08-221 06 20,"Björkgränd 8
+58015 Örebro",elisabethlarsson@andersson.net,1960-05-27,"[[0, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0]]"
+Kenneth Sköld,0753-86 38 27,"Genvägen 7
+63310 Göteborg",elisabetfransson@telia.com,1962-11-28,"[[1, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Emma Jansson,08-982 12 88,"Ängsvägen 9
+80688 Västerås",olssonstig@karlsson.se,1967-07-31,"[[0, 1, 0], [0, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0], [1, 0, 0], [1, 1, 1]]"
+Kerstin Gustavsson,082-25 48 56,"Villastigen 21
+25700 Varberg",gunborg64@gmail.com,1987-07-31,"[[1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 1, 1]]"
+Elisabet Isaksson,0879-82 79 57,"Strandgatan 485
+63824 Norrköping",arne11@karlsson.com,1975-11-25,"[[1, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1]]"
+Maj-Britt Mårtensson,+46 (0)8 725 313 98,"Grangatan 916
+90953 Örnsköldsvik",ylindell@googlemail.com,1990-02-18,"[[1, 1, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 0, 1], [0, 0, 1], [1, 1, 1]]"
+Maria Karlsson,+46 (0)35 97 83 39,"Idrottsgatan 4
+37758 Skellefteå",marita95@live.se,1967-12-24,"[[0, 0, 1], [0, 1, 0], [0, 0, 1], [1, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0]]"
+Gertrud Karlsson,0306-788 53,"Ekvägen 01
+15317 Karlskrona",hagglundsusanne@googlemail.com,1960-10-10,"[[1, 0, 0], [1, 0, 0], [1, 1, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1], [0, 1, 0]]"
+Marianne Nilsson,0918-792 64,"Skolgatan 94
+19207 Varberg",dandreasson@carlsson.net,1997-07-17,"[[0, 0, 1], [1, 0, 0], [1, 0, 0], [1, 0, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0]]"
+Inge Falk,08-812 027 67,"Skoltorget 9
+56482 Skellefteå",nolsson@spray.se,1968-03-25,"[[1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1]]"
+Daniel Eriksson,096-097 65 10,"Parkstigen 7
+76192 Göteborg",elisabet41@svensson.com,1996-07-28,"[[1, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 1], [0, 0, 1], [1, 0, 0], [0, 1, 0]]"
+Bengt Olsson,0797-555 15,"Parkgatan 21
+51004 Karlskoga",gmagnusson@johansson.se,1977-05-27,"[[0, 0, 0], [1, 1, 0], [1, 0, 0], [0, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 1]]"
+Johnny Nordin,+46 (0)765 445 79,"Fabriksgatan 075
+83913 Karlstad",svenssonerik@swipnet.se,1978-12-11,"[[1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0], [1, 0, 0]]"
+Margareta Gustavsson,08-605 196 88,"Parkgatan 09
+57520 Växjö",pmartensson@larsson.com,1993-08-15,"[[1, 1, 0], [0, 1, 1], [0, 0, 0], [1, 0, 0], [1, 0, 0], [1, 1, 0], [0, 0, 0]]"
+Lennart Andersson,0119-649 67,"Kvarngatan 6
+83028 Sundsvall",bnyberg@spray.se,1999-07-13,"[[1, 0, 1], [0, 0, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 1]]"
+Birgitta Persson,0371-71 51 32,"Idrottsstigen 640
+26662 Eskilstuna",bengtolsson@yahoo.de,1972-06-05,"[[0, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 0, 1], [1, 0, 0]]"
+Tobias Johansson,+46 (0)8 029 061 97,"Industrigatan 366
+32243 Kristianstad",ingemarnystrom@telia.com,1992-07-29,"[[1, 0, 0], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Helen Nilsson,0960-055 24,"Stationstorget 26
+44037 Borlänge",georgeriksson@gmail.com,1983-09-07,"[[0, 0, 0], [0, 0, 0], [1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Ingvar Persson,+46 (0)269 242 58,"Storvägen 620
+85311 Jönköping",zandersson@googlemail.com,1968-12-30,"[[0, 0, 0], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 0], [1, 1, 0], [0, 1, 1]]"
+Holger Nilsson,+46 (0)8 173 229 74,"Industrigatan 455
+36249 Karlstad",gbjork@yahoo.de,1968-05-23,"[[0, 0, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [0, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Göran Löfgren,035-51 21 00,"Skolvägen 6
+89426 Piteå",rickard32@telia.com,1962-09-06,"[[1, 0, 1], [1, 0, 1], [1, 0, 0], [1, 0, 0], [1, 0, 1], [1, 1, 1], [0, 0, 1]]"
+Tom Andersson,+46 (0)8 494 220 10,"Industristigen 0
+36522 Skövde",mari68@eriksson.com,1997-09-30,"[[1, 1, 1], [0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Kerstin Jönsson,050-679 42 18,"Aspgränd 262
+84649 Trollhättan",rut59@live.se,1999-05-07,"[[0, 1, 0], [1, 0, 1], [1, 0, 0], [1, 0, 0], [1, 1, 1], [1, 1, 0], [1, 0, 0]]"
+Alfred Olsson,072-18 90 86,"Parkvägen 2
+91777 Sandviken",jonssonelisabet@oberg.com,1993-01-29,"[[1, 1, 1], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Valdemar Bergström,092-02 60 31,"Industrivägen 1
+10570 Norrköping",rune42@mansson.se,1993-08-14,"[[0, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Märta Johansson,08-538 855 82,"Kyrkovägen 037
+89157 Karlstad",zolsson@eriksson.se,2003-09-25,"[[0, 0, 0], [0, 0, 0], [1, 1, 0], [0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1]]"
+Ingegärd Svensson,0097-57 04 52,"Skogsvägen 785
+55767 Nyköping",zjohansson@johansson.se,1984-11-24,"[[0, 1, 1], [1, 0, 0], [1, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Elisabet Karlsson,+46 (0)607 494 68,"Ringvägen 762
+73085 Nyköping",fmagnusson@agren.com,1984-09-03,"[[0, 1, 1], [0, 0, 1], [1, 0, 0], [1, 1, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0]]"
+Lina Olsson,08-482 22 22,"Parkgatan 9
+18707 Luleå",njohansson@hagstrom.se,1963-04-21,"[[0, 1, 0], [0, 1, 1], [1, 1, 0], [1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 0]]"
+Karolina Nilsson,08-05 59 34,"Parkgatan 5
+86125 Piteå",robin53@ostlund.net,1967-03-03,"[[0, 1, 1], [1, 1, 1], [0, 1, 0], [0, 0, 0], [1, 1, 1], [0, 1, 1], [0, 0, 0]]"
+Sven Andersson,08-107 321 29,"Genvägen 6
+15540 Kalmar",ynord@lind.net,1998-05-04,"[[1, 0, 1], [1, 0, 1], [1, 0, 1], [0, 1, 1], [1, 0, 0], [0, 0, 1], [0, 0, 1]]"
+Ulrika Petersson,+46 (0)8 241 364 63,"Stationsgränd 710
+34682 Sundsvall",eeriksson@swipnet.se,1964-08-01,"[[0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0]]"
+Helena Nilsson,+46 (0)32 26 04 60,"Parkgränd 7
+72241 Motala",bengtssondan@johansson.com,1999-09-29,"[[1, 0, 0], [0, 0, 1], [1, 0, 0], [1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 0, 0]]"
+Ulrika Magnusson,08-403 86 80,"Trädgårdsvägen 874
+77285 Motala",nordstromborje@swipnet.se,1971-04-08,"[[1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Helen Berglund,0678-966 30,"Bäckstigen 7
+40879 Landskrona",jessicaolsson@googlemail.com,1992-05-10,"[[0, 1, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 0, 0], [1, 0, 0], [1, 0, 0]]"
+Robert Nilsson,08-683 536 51,"Grantorget 4
+87353 Kalmar",jimmylindell@spray.se,1972-11-09,"[[1, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Jan Larsson,+46 (0)24 85 31 02,"Trädgårdsstigen 93
+89591 Östersund",karlssonbirgitta@holmqvist.com,1990-09-19,"[[0, 0, 1], [0, 0, 1], [1, 1, 1], [1, 1, 0], [1, 0, 0], [1, 0, 0], [0, 1, 1]]"
+Patrik Björklund,+46 (0)8 822 935 89,"Nygatan 72
+38041 Skellefteå",svenssonmattias@live.se,2003-08-12,"[[1, 1, 1], [1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 1], [0, 0, 0]]"
+Birgit Bergman,+46 (0)793 358 65,"Backtorget 7
+56389 Sundsvall",mikael22@sundin.com,2003-04-26,"[[0, 0, 1], [1, 0, 1], [1, 1, 1], [0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Oskar Johansson,+46 (0)48 37 37 98,"Aspvägen 231
+81256 Kalmar",ella36@larsson.net,1970-09-22,"[[0, 1, 0], [0, 1, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 1]]"
+Mikael Persson,+46 (0)45 85 49 82,"Kyrkvägen 969
+61032 Landskrona",livarsson@pettersson.org,1968-06-05,"[[1, 1, 1], [0, 0, 1], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 1]]"
+Börje Olsson,08-13 63 56,"Skolgatan 993
+66761 Jönköping",sholmgren@berntsson.se,1965-02-26,"[[1, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 1, 1], [1, 1, 0]]"
+Irene Johansson,08-819 29 82,"Bäckgränd 8
+20432 Mölndal",ibjork@googlemail.com,2005-12-29,"[[0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1]]"
+Holger Lundqvist,0995-04 41 59,"Idrottsgatan 02
+49675 Västerås",elisabethnilsson@soderstrom.com,1973-12-27,"[[1, 1, 1], [0, 0, 1], [1, 1, 0], [1, 1, 0], [1, 0, 0], [1, 0, 0], [0, 1, 0]]"
+Gustav Hansson,+46 (0)8 663 220 95,"Industrigränd 2
+14506 Karlskoga",strombergemelie@edlund.se,1972-12-31,"[[1, 0, 1], [1, 1, 1], [0, 1, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [1, 0, 0]]"
+Gudrun Johansson,08-308 907 63,"Strandtorget 12
+42915 Trelleborg",ahallberg@linder.com,1988-11-20,"[[0, 1, 1], [1, 1, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1], [0, 0, 1], [0, 1, 0]]"
+Katarina Ottosson,+46 (0)8 272 287 78,"Industristigen 6
+19624 Norrköping",strandmargaretha@googlemail.com,1999-08-22,"[[1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Lisbeth Claesson,08-113 33 75,"Kyrkogatan 387
+45484 Eskilstuna",elisabetnoren@googlemail.com,1981-05-10,"[[0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 1], [0, 1, 0], [1, 1, 1], [1, 1, 0]]"
+Lennart Bengtsson,08-014 38 76,"Trädgårdsgränd 11
+96811 Motala",svenssonbirger@linden.com,1968-05-08,"[[0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 1], [0, 1, 1]]"
+Ingegerd Olsson,048-04 55 04,"Parkgatan 4
+63732 Södertälje",davidssonkent@telia.com,1980-05-28,"[[1, 1, 0], [0, 1, 1], [0, 0, 1], [1, 0, 0], [0, 0, 0], [1, 1, 1], [1, 0, 1]]"
+Anna Persson,0214-14 62 60,"Idrottsgatan 95
+90166 Linköping",janssonanders@svensson.com,1964-01-30,"[[1, 0, 1], [1, 1, 1], [1, 1, 1], [0, 0, 0], [1, 1, 1], [1, 0, 0], [0, 1, 0]]"
+Helena Karlsson,041-93 72 49,"Trädgårdsvägen 017
+89124 Varberg",ynilsson@swipnet.se,1959-11-08,"[[1, 1, 1], [1, 1, 0], [0, 0, 0], [0, 1, 1], [1, 1, 0], [0, 1, 1], [1, 1, 1]]"
+Nils Lindblad,+46 (0)8 897 024 89,"Strandgatan 6
+38744 Kristianstad",evy16@swipnet.se,1983-03-05,"[[1, 0, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0], [0, 1, 1], [1, 1, 0], [1, 0, 0]]"
+Katarina Olsson,+46 (0)03 75 25 58,"Järnvägstorget 507
+79476 Uppsala",astrid88@larsson.org,1997-03-28,"[[1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1], [0, 1, 0], [0, 0, 1]]"
+Kristina Bergström,0256-482 76,"Ekgatan 7
+11044 Ängelholm",irene63@swipnet.se,1990-06-11,"[[1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0]]"
+Matilda Andersson,+46 (0)8 928 556 39,"Kyrktorget 616
+74129 Södertälje",bengt15@live.se,2000-06-19,"[[1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 1, 1], [1, 0, 1], [0, 0, 0], [0, 1, 0]]"
+Erik Danielsson,08-33 31 56,"Furugatan 1
+67496 Umeå",jonssonbengt@andersson.se,1993-08-24,"[[0, 0, 1], [1, 1, 0], [1, 1, 0], [1, 1, 0], [0, 0, 1], [1, 1, 0], [0, 1, 1]]"
+Elsa Engström,08-882 48 51,"Bäckvägen 54
+61912 Lidingö",asvensson@swipnet.se,2000-07-03,"[[0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0], [0, 1, 0]]"
+Margareta Haglund,0333-96 78 79,"Industristigen 37
+87574 Karlskrona",anderssonlilly@swipnet.se,1965-12-27,"[[0, 0, 1], [0, 0, 0], [1, 1, 0], [1, 0, 0], [0, 1, 1], [0, 0, 1], [1, 1, 0]]"
+Inga Holmberg,08-772 25 43,"Gentorget 48
+89910 Ängelholm",soderstromlars@telia.com,1987-09-19,"[[0, 0, 0], [0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Verner Eriksson,023-77 80 77,"Storvägen 51
+20134 Malmö",maria69@eriksson.com,1969-07-09,"[[1, 1, 0], [1, 1, 1], [0, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Nicklas Eriksson,+46 (0)60 44 46 33,"Järnvägsstigen 17
+71698 Norrköping",andreas46@yahoo.de,1984-07-15,"[[0, 0, 1], [0, 1, 0], [1, 0, 1], [0, 0, 0], [0, 0, 0], [1, 0, 1], [1, 1, 0]]"
+Alvar Blom,013-34 57 74,"Parkgatan 9
+71573 Borlänge",kristina38@live.se,1967-03-20,"[[0, 1, 1], [1, 1, 1], [1, 0, 0], [1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1]]"
+Erik Hjalmarsson,+46 (0)526 272 18,"Ringvägen 55
+34423 Alingsås",lina17@karlsson.se,1994-03-04,"[[1, 1, 1], [0, 1, 0], [0, 1, 0], [1, 1, 1], [1, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Kenneth Karlsson,08-19 67 05,"Björkgatan 520
+79192 Uddevalla",ingvar53@googlemail.com,1993-07-22,"[[1, 0, 0], [0, 1, 0], [0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0], [1, 0, 0]]"
+Gösta Sundin,08-893 70 61,"Villavägen 990
+61429 Borlänge",alfredsundin@johansson.net,1961-03-03,"[[0, 1, 1], [0, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 1, 1]]"
+Björn Fransson,+46 (0)8 116 866 68,"Grangatan 8
+11049 Trollhättan",margaretamansson@jakobsson.se,2004-11-11,"[[0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Niklas Johansson,0232-61 62 83,"Skolgränd 67
+59704 Kalmar",hakanssonberit@jansson.com,1971-04-05,"[[1, 0, 1], [1, 1, 0], [1, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 1], [0, 0, 0]]"
+Fredrik Boström,079-36 47 40,"Trädgårdsvägen 750
+14537 Örnsköldsvik",kent47@johansson.org,2002-07-01,"[[0, 1, 1], [1, 1, 1], [1, 0, 1], [0, 0, 0], [1, 1, 1], [0, 0, 0], [1, 1, 0]]"
+Bernt Åberg,025-81 48 39,"Skolvägen 5
+19406 Borås",elisabetnilsson@andersson.net,1973-10-24,"[[0, 0, 1], [0, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 1], [1, 1, 0]]"
+Teresia Olsson,0517-002 77,"Skogsvägen 914
+66886 Kristianstad",bjohnsson@spray.se,1993-12-31,"[[1, 1, 1], [0, 1, 1], [1, 0, 0], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 1]]"
+Karl Bergman,+46 (0)82 78 04 85,"Stationsstigen 59
+24967 Skövde",jlindstrom@nilsson.se,1966-10-27,"[[1, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 1]]"
+Barbro Karlsson,062-820 41 89,"Kyrkgatan 18
+83052 Malmö",qjohansson@googlemail.com,1993-05-05,"[[0, 0, 1], [1, 0, 0], [1, 0, 1], [1, 0, 0], [1, 0, 0], [0, 1, 1], [1, 0, 1]]"
+Ulf Persson,003-76 57 83,"Grantorget 285
+34713 Lidingö",erikssonevelina@yahoo.de,1990-08-11,"[[1, 0, 0], [1, 1, 0], [0, 0, 1], [1, 1, 1], [0, 0, 1], [0, 1, 1], [0, 1, 0]]"
+Elise Olofsson,+46 (0)8 763 068 27,"Järnvägsgränd 743
+75397 Göteborg",johanssonrobin@live.se,1978-08-18,"[[1, 0, 1], [1, 1, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1], [0, 1, 0]]"
+Kent Samuelsson,08-288 21 19,"Kyrkvägen 68
+57319 Falun",sandra98@live.se,1976-04-14,"[[0, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 1], [1, 1, 0]]"
+Niklas Dahlström,08-860 75 25,"Kyrktorget 59
+66277 Lund",nilsnilsson@spray.se,1966-07-31,"[[0, 0, 0], [0, 1, 0], [1, 0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 1]]"
+Brita Andersson,+46 (0)34 68 25 08,"Parkvägen 7
+96768 Luleå",eohman@telia.com,1982-10-15,"[[1, 0, 0], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 0, 0], [0, 1, 0], [0, 1, 0]]"
+Vera Hansson,+46 (0)29 78 82 94,"Backgränd 79
+14649 Örebro",lsvensson@googlemail.com,1994-08-04,"[[1, 1, 1], [0, 1, 0], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 1, 1], [0, 1, 0]]"
+Ester Jansson,0169-795 91,"Kvarngränd 2
+72114 Halmstad",gretaforsberg@johansson.com,1967-05-25,"[[0, 1, 1], [0, 0, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [0, 0, 0], [1, 0, 0]]"
+Martina Eriksson,08-94 15 67,"Ängstorget 6
+21357 Varberg",kristinaandersson@bergstrom.com,1995-03-16,"[[1, 1, 0], [0, 0, 0], [1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0]]"
+Oscar Andersson,08-404 981 28,"Björkstigen 732
+85840 Eskilstuna",ckarlsson@spray.se,1995-06-30,"[[0, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Sven Bergström,08-14 05 80,"Storgränd 6
+16220 Karlstad",akarlsson@live.se,1982-01-06,"[[1, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Birgitta Karlsson,08-352 314 00,"Trädgårdsstigen 811
+60694 Örnsköldsvik",olssonelisabeth@svensson.se,1974-07-16,"[[0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 1], [1, 1, 0], [0, 1, 1]]"
+Aina Nilsson,038-63 04 30,"Ekgränd 095
+95992 Sundsvall",berit63@nilsson.com,1966-07-15,"[[0, 0, 0], [1, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 1], [1, 1, 0], [0, 0, 1]]"
+Leif Nilsson,08-53 80 78,"Nygatan 66
+87308 Alingsås",erik90@nilsson.se,1975-11-30,"[[0, 1, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 1, 0], [1, 0, 0]]"
+Nils Karlsson,0142-50 81 19,"Villagränd 165
+88590 Alingsås",julia66@gmail.com,1991-06-19,"[[1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Kim Hermansson,08-869 76 31,"Grangatan 7
+85299 Linköping",andreas73@swipnet.se,1978-12-13,"[[1, 1, 1], [1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 1, 1], [0, 0, 1], [1, 0, 1]]"
+Margareta Björkman,+46 (0)35 74 43 85,"Kyrkgränd 99
+96575 Östersund",strandbergper@swipnet.se,1990-02-22,"[[0, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 1], [1, 1, 1], [0, 1, 0], [0, 1, 0]]"
+Bertil Strandberg,0350-833 31,"Gengränd 37
+34128 Lidköping",leifnorberg@googlemail.com,1966-04-01,"[[0, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0]]"
+Sven Karlsson,0134-88 97 15,"Björkgatan 389
+34866 Lund",marianne17@sundberg.net,2006-09-09,"[[1, 1, 0], [1, 0, 1], [1, 1, 1], [1, 1, 1], [0, 0, 0], [1, 0, 0], [0, 1, 1]]"
+Karin Andersson,+46 (0)228 828 86,"Trädgårdsvägen 823
+86016 Karlskrona",malmlennart@andersson.se,1961-04-07,"[[1, 1, 1], [0, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [0, 1, 1]]"
+Anne-Marie Johansson,+46 (0)8 907 586 38,"Bäckgatan 9
+76861 Karlskrona",keriksson@eriksson.org,1971-08-05,"[[0, 1, 1], [0, 0, 0], [1, 1, 0], [0, 1, 1], [0, 0, 0], [0, 0, 1], [1, 1, 0]]"
+Jessica Holm,+46 (0)079 574 82,"Granvägen 984
+21929 Alingsås",anderssonmikael@swipnet.se,1992-03-31,"[[1, 1, 0], [0, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 0], [1, 1, 0], [1, 1, 1]]"
+Kjell Åberg,08-88 39 87,"Bäckvägen 70
+75086 Nyköping",vlarsson@karlsson.org,2005-11-18,"[[1, 0, 0], [0, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 1, 1]]"
+Louise Andersson,081-278 31 95,"Parkstigen 86
+29682 Östersund",emma81@ek.com,1963-11-03,"[[0, 1, 1], [1, 1, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0], [0, 0, 1]]"
+Helena Johansson,+46 (0)924 756 18,"Bäckgränd 60
+81136 Malmö",margareta55@telia.com,1996-07-07,"[[1, 1, 1], [1, 0, 0], [0, 0, 1], [1, 1, 0], [0, 0, 0], [1, 0, 0], [1, 1, 0]]"
+Karl Aronsson,0847-11 80 93,"Granvägen 348
+48288 Lidingö",filipalm@olsson.org,1960-07-15,"[[0, 0, 1], [1, 0, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Ove Johansson,032-781 38 48,"Aspvägen 44
+97690 Karlskoga",iriseriksson@googlemail.com,1994-11-13,"[[0, 0, 0], [1, 0, 0], [1, 1, 1], [1, 0, 1], [1, 1, 1], [1, 1, 1], [1, 0, 1]]"
+Iréne Holmberg,08-943 967 26,"Parkgatan 893
+54801 Malmö",lundgrenerland@yahoo.de,1980-09-13,"[[1, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 0, 1], [0, 1, 0]]"
+Evelina Löfgren,08-328 143 73,"Ringstigen 22
+52596 Örebro",dandersson@spray.se,1958-10-01,"[[1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 0, 1], [0, 0, 1], [1, 1, 0], [1, 0, 0]]"
+Eleonora Johansson,08-71 24 75,"Ektorget 18
+21716 Trelleborg",qjonsson@johansson.com,1995-03-05,"[[0, 0, 0], [1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 1, 0], [1, 0, 1]]"
+Viola Mattsson,0055-80 26 47,"Villagatan 95
+38512 Uppsala",tornqvistsofia@johansson.com,1999-10-17,"[[1, 1, 1], [1, 0, 1], [1, 0, 0], [1, 0, 1], [0, 1, 0], [1, 0, 0], [1, 0, 0]]"
+Stefan Berggren,013-99 22 87,"Industrigränd 232
+82128 Luleå",eva63@yahoo.de,1980-06-19,"[[1, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 0], [1, 0, 1], [0, 0, 0], [0, 0, 1]]"
+Peter Andersson,099-935 62 76,"Fabriksgränd 237
+76924 Östersund",leifnilsson@jansson.org,1966-12-28,"[[0, 1, 0], [0, 1, 0], [1, 1, 0], [0, 0, 1], [0, 1, 1], [1, 0, 1], [0, 0, 1]]"
+Ingrid Andersson,+46 (0)8 124 212 60,"Industristigen 5
+43779 Gävle",pekstrom@fredriksson.se,1960-04-13,"[[1, 0, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1], [1, 1, 0], [1, 0, 0], [1, 0, 1]]"
+Elisabeth Karlsson,018-064 89 92,"Industrigatan 78
+95619 Motala",rkarlsson@googlemail.com,1972-01-23,"[[0, 0, 0], [0, 1, 1], [1, 1, 1], [1, 0, 1], [0, 1, 1], [1, 1, 1], [0, 1, 1]]"
+Niklas Martinsson,08-162 851 11,"Parkgränd 6
+50471 Karlstad",gunhild95@spray.se,1983-02-07,"[[1, 1, 0], [1, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1], [0, 0, 1]]"
+Ylva Jönsson,08-81 56 60,"Industrigatan 49
+70606 Umeå",martin94@andersson.org,2001-09-17,"[[1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 0, 1], [0, 1, 1], [1, 0, 1]]"
+Jonas Vikström,08-69 42 97,"Trädgårdsvägen 3
+52396 Karlskoga",thomas07@olsson.se,2005-01-21,"[[0, 0, 1], [0, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 1]]"
+Christoffer Jönsson,+46 (0)082 581 57,"Ängsvägen 1
+12498 Piteå",sofia84@yahoo.de,1959-07-04,"[[1, 0, 0], [0, 0, 1], [1, 0, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 1, 0]]"
+Margareta Blomberg,015-36 51 82,"Skoltorget 9
+70553 Norrköping",pontus25@live.se,1985-07-23,"[[0, 1, 0], [1, 0, 0], [1, 1, 1], [1, 1, 1], [1, 1, 0], [0, 0, 1], [1, 0, 0]]"
+Olof Andersson,+46 (0)460 705 81,"Järnvägsstigen 800
+87433 Varberg",maria95@gmail.com,1974-03-27,"[[0, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 0, 1]]"
+Lennart Björklund,08-941 106 69,"Parkgränd 9
+63162 Motala",stefan32@gustafsson.se,2006-06-13,"[[1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [1, 0, 1], [1, 0, 1], [1, 1, 0]]"
+Barbro Näslund,0442-059 28,"Idrottsgränd 33
+71172 Eskilstuna",birgitta78@andersson.com,1964-08-30,"[[1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 0, 0], [1, 0, 1], [1, 0, 0], [1, 0, 0]]"
+Ester Karlsson,08-41 16 87,"Kyrktorget 62
+42720 Alingsås",lars35@bjorklund.com,1970-10-08,"[[0, 1, 0], [0, 0, 0], [1, 1, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [1, 1, 1]]"
+Ingeborg Edlund,0546-96 29 38,"Strandgatan 9
+48189 Stockholm",leif47@spray.se,1959-02-15,"[[1, 0, 1], [1, 0, 1], [1, 0, 1], [1, 0, 1], [0, 1, 0], [1, 1, 0], [1, 1, 1]]"
+Maria Persson,0973-06 56 18,"Gengränd 4
+62132 Skellefteå",henry24@carlsson.com,1985-12-21,"[[1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 0], [1, 1, 1], [1, 0, 0], [0, 1, 0]]"
+Ingrid Alm,0254-670 43,"Ängsstigen 56
+70886 Sundsvall",ulrikajohansson@googlemail.com,1983-02-23,"[[0, 1, 0], [0, 0, 0], [0, 0, 1], [1, 0, 0], [1, 0, 0], [1, 0, 0], [0, 0, 0]]"
+Sofia Johansson,08-076 306 36,"Idrottsgränd 243
+20993 Uddevalla",torbjorn01@gmail.com,1996-04-12,"[[0, 0, 1], [0, 1, 0], [0, 0, 0], [1, 0, 0], [1, 1, 1], [1, 0, 0], [1, 1, 1]]"
+Nils Hansson,+46 (0)911 896 55,"Ängsgatan 0
+23484 Lidköping",martina00@telia.com,2003-05-05,"[[0, 1, 0], [1, 1, 0], [1, 1, 1], [1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 0, 1]]"
+Klas Andersson,08-603 884 36,"Granvägen 113
+77627 Södertälje",ojohansson@swipnet.se,1991-04-18,"[[0, 0, 1], [1, 0, 0], [1, 0, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Ingegerd Johansson,0137-48 06 05,"Stationsvägen 9
+90123 Trollhättan",clarsson@lindblom.net,1964-07-23,"[[1, 1, 0], [0, 1, 1], [0, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 0], [0, 0, 0]]"
+Ulrika Friberg,08-208 99 14,"Parktorget 75
+53581 Motala",bgustavsson@nilsson.se,1981-03-01,"[[0, 1, 1], [1, 0, 0], [0, 1, 0], [0, 1, 1], [1, 0, 1], [1, 0, 0], [0, 0, 1]]"
+Hjalmar Bergström,08-14 52 35,"Parkgatan 249
+93388 Ängelholm",anderssoneva@telia.com,2004-07-02,"[[1, 1, 0], [1, 0, 1], [0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1]]"
+Elisabet Jonsson,0238-30 04 32,"Skogsgatan 4
+42270 Västerås",jolsson@holm.com,1959-12-24,"[[0, 0, 1], [1, 0, 0], [0, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 0], [0, 0, 1]]"
+Alexander Söderberg,08-06 00 42,"Kyrkgatan 5
+59688 Örebro",larssonjoakim@spray.se,1997-03-24,"[[1, 0, 0], [1, 1, 1], [1, 1, 0], [0, 0, 1], [0, 0, 1], [1, 1, 1], [0, 1, 1]]"
+Emil Lindberg,050-78 33 08,"Kyrkovägen 956
+20978 Alingsås",lundgrenklas@johnsson.se,1988-07-31,"[[1, 0, 1], [0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0]]"
+Knut Bergström,08-25 72 58,"Åkergatan 673
+69419 Sundsvall",karl04@live.se,1982-04-03,"[[0, 1, 1], [1, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 1], [0, 0, 0], [1, 0, 0]]"
+Carl Andersson,08-223 32 40,"Skogsstigen 89
+63448 Halmstad",ragnar71@jensen.se,1989-01-01,"[[1, 1, 1], [1, 1, 0], [1, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0]]"
+Niklas Kristiansson,08-967 26 22,"Storgatan 582
+44827 Mölndal",nielsenylva@karlsson.com,1983-04-06,"[[1, 0, 1], [1, 0, 1], [1, 1, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Elisabet Karlsson,094-948 86 84,"Industrigatan 1
+77006 Västerås",maria23@goransson.com,1989-09-25,"[[0, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0]]"
+Viola Blomqvist,008-205 68 44,"Backstigen 6
+91459 Mölndal",rlarsson@gmail.com,1962-12-05,"[[0, 0, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Stefan Söderlund,0971-58 44 29,"Stationstorget 39
+35894 Luleå",ulla03@yahoo.de,1992-08-04,"[[1, 0, 1], [1, 0, 1], [0, 0, 0], [1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 0, 0]]"
+Marianne Karlsson,0160-30 37 11,"Parkgatan 62
+36903 Norrköping",lundstromhenrik@googlemail.com,1967-07-02,"[[1, 0, 1], [1, 1, 0], [0, 1, 0], [1, 1, 0], [1, 1, 0], [0, 0, 1], [0, 0, 1]]"
+Anna Ekström,+46 (0)734 214 34,"Storvägen 77
+16104 Umeå",ingmar42@berg.com,1987-07-11,"[[0, 1, 1], [1, 1, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 0, 0], [1, 0, 0]]"
+Klas Andreasson,0965-668 85,"Stationsvägen 9
+89430 Umeå",laila05@andersson.com,1971-07-08,"[[0, 1, 1], [0, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0]]"
+Maria Göransson,+46 (0)41 88 27 26,"Bäckstigen 562
+11519 Sandviken",smoller@googlemail.com,1959-01-15,"[[0, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 0], [1, 0, 0], [1, 0, 1], [0, 0, 0]]"
+Anna Jönsson,0777-68 37 54,"Strandstigen 204
+63234 Mölndal",margareta28@live.se,1961-06-22,"[[1, 1, 0], [1, 0, 0], [0, 0, 0], [0, 0, 0], [0, 1, 1], [0, 1, 1], [1, 0, 1]]"
+Sara Nilsson,0952-310 58,"Backgränd 10
+80307 Karlskoga",matilda47@pettersson.com,1961-11-09,"[[0, 1, 1], [0, 0, 0], [0, 1, 1], [1, 1, 1], [0, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Elisabet Melin,0877-109 30,"Parkgränd 8
+63627 Eskilstuna",christerhakansson@larsson.se,1959-06-19,"[[0, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 0]]"
+Ingvar Andersson,+46 (0)888 313 98,"Järnvägsgatan 639
+32014 Falun",bjornjohansson@nilsson.com,1981-10-02,"[[0, 1, 0], [1, 0, 0], [1, 0, 1], [0, 1, 1], [0, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Jonathan Blomqvist,08-697 539 98,"Skolgatan 65
+89484 Göteborg",anderssonbjorn@gmail.com,1978-10-30,"[[0, 0, 0], [1, 1, 0], [1, 1, 1], [0, 0, 0], [1, 0, 1], [0, 0, 0], [1, 0, 1]]"
+Bengt Lindström,+46 (0)47 85 69 45,"Ängsgatan 8
+55451 Eskilstuna",yek@telia.com,1998-04-13,"[[1, 0, 0], [1, 1, 1], [1, 1, 1], [0, 0, 0], [1, 0, 1], [0, 1, 1], [1, 0, 1]]"
+Viktoria Olsson,+46 (0)051 836 42,"Skolvägen 038
+28696 Halmstad",asvensson@sundin.se,1963-04-06,"[[1, 1, 1], [1, 1, 1], [1, 0, 0], [1, 0, 1], [0, 1, 0], [0, 1, 1], [1, 1, 0]]"
+Amanda Svensson,075-98 57 31,"Industrigatan 55
+53076 Sundsvall",gustavandersson@swipnet.se,1992-06-11,"[[1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0]]"
+Mikael Nilsson,+46 (0)43 20 34 07,"Björkstigen 207
+73395 Ängelholm",jessicaeriksson@spray.se,1984-03-19,"[[1, 0, 1], [0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0]]"
+Christoffer Olsson,08-582 808 51,"Bäckstigen 4
+33023 Eskilstuna",bertil16@wallin.com,2001-04-17,"[[0, 1, 0], [0, 0, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0]]"
+Gunhild Strandberg,0605-433 79,"Strandgränd 75
+23450 Uppsala",snilsson@telia.com,1981-06-13,"[[0, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 0, 0]]"
+Philip Gunnarsson,0626-958 45,"Parkgatan 88
+15773 Falun",astromgunnar@spray.se,1997-02-04,"[[1, 0, 0], [1, 1, 0], [1, 0, 1], [0, 0, 1], [1, 1, 1], [0, 0, 1], [1, 0, 0]]"
+Evy Andersson,027-26 13 33,"Aspstigen 0
+45903 Linköping",jakobssondaniel@jansson.com,1997-01-08,"[[0, 1, 0], [1, 1, 0], [1, 1, 0], [1, 0, 0], [1, 0, 0], [1, 0, 0], [1, 0, 1]]"
+Christina Karlsson,0376-86 29 00,"Strandvägen 681
+17068 Umeå",ohmantommy@gmail.com,1984-12-19,"[[0, 0, 1], [1, 1, 1], [0, 0, 0], [0, 1, 1], [1, 1, 1], [1, 0, 1], [1, 1, 1]]"
+Gustav Vikström,+46 (0)61 26 83 09,"Villagränd 17
+31103 Östersund",johan37@googlemail.com,1971-05-25,"[[0, 0, 0], [1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0], [0, 1, 1], [0, 1, 1]]"
+Daniel Wallin,063-03 36 63,"Strandvägen 34
+98372 Helsingborg",deriksson@swipnet.se,1997-08-18,"[[0, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 0], [1, 0, 1], [1, 0, 0], [0, 0, 0]]"
+Daniel Andersson,08-279 68 61,"Skolvägen 6
+16798 Östersund",eric65@live.se,2001-10-29,"[[0, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 1], [1, 0, 0], [0, 1, 1]]"
+Jan Mattsson,+46 (0)204 400 42,"Fabriksgatan 3
+37688 Stockholm",matsolsson@lind.se,1986-06-05,"[[0, 0, 0], [1, 0, 1], [1, 1, 1], [1, 1, 1], [0, 0, 1], [1, 1, 0], [0, 1, 0]]"
+Göte Axelsson,+46 (0)969 928 37,"Fabriksgränd 341
+38803 Eskilstuna",bolsson@swipnet.se,2000-07-03,"[[1, 1, 1], [0, 0, 1], [0, 1, 1], [0, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 1]]"
+Viktoria Andersson,08-04 51 02,"Kvarntorget 8
+38175 Örebro",jpersson@olsson.com,1961-12-21,"[[0, 0, 0], [0, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 1]]"
+Åke Bergman,+46 (0)60 81 58 28,"Strandvägen 20
+29942 Eskilstuna",kristina88@swipnet.se,1981-12-08,"[[0, 1, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0]]"
+Inga-Lill Andersson,0982-77 68 03,"Skolgränd 7
+23821 Trollhättan",mariaeliasson@fredriksson.com,2002-06-19,"[[1, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 1], [1, 0, 1], [0, 1, 1], [1, 1, 0]]"
+Sigvard Sandberg,+46 (0)572 595 16,"Skogsgatan 75
+57470 Ängelholm",fsundberg@svensson.se,1968-06-25,"[[0, 0, 0], [1, 1, 1], [0, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 1], [0, 1, 1]]"
+Morgan Nilsson,0083-32 98 74,"Kvarngatan 7
+89047 Eskilstuna",erik80@viklund.com,1975-01-31,"[[0, 1, 1], [0, 1, 1], [1, 0, 0], [0, 0, 1], [1, 0, 0], [1, 0, 1], [0, 1, 0]]"
+Inga-Lill Johansson,08-386 98 17,"Trädgårdsvägen 4
+87551 Helsingborg",gunnel61@svensson.net,2004-08-04,"[[0, 1, 0], [0, 0, 1], [1, 1, 1], [1, 0, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1]]"
+Per Larsson,08-887 337 63,"Kyrkvägen 8
+60698 Göteborg",elindqvist@telia.com,2000-05-26,"[[1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0], [0, 1, 0]]"
+Filip Hansson,08-20 47 05,"Genvägen 5
+24162 Ängelholm",lmoberg@googlemail.com,1959-04-08,"[[0, 0, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0], [0, 0, 1], [1, 1, 0]]"
+Olov Svensson,+46 (0)8 932 767 15,"Industristigen 2
+14449 Skövde",mats31@yahoo.de,1975-08-15,"[[0, 0, 0], [1, 0, 0], [1, 1, 1], [0, 0, 1], [1, 0, 1], [1, 1, 1], [0, 0, 0]]"
+Otto Eriksson,08-437 38 90,"Grangränd 5
+59123 Luleå",gustavssonpeter@live.se,1995-06-24,"[[0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 0, 0], [1, 1, 0], [0, 0, 1], [0, 0, 1]]"
+Maria Berg,078-52 44 08,"Bäckgatan 63
+69717 Kalmar",olof05@andersson.se,1958-10-28,"[[0, 0, 1], [1, 0, 1], [0, 0, 1], [0, 1, 0], [0, 0, 1], [0, 0, 0], [1, 0, 0]]"
+Monica Johansson,+46 (0)066 973 07,"Stationsvägen 91
+37084 Luleå",ingmar87@lindberg.com,1990-06-19,"[[0, 0, 1], [1, 0, 1], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 1, 1], [1, 1, 0]]"
+Ola Johansson,+46 (0)86 63 45 55,"Kvarngatan 885
+12911 Motala",marcusandersson@googlemail.com,1970-09-14,"[[1, 0, 0], [0, 0, 1], [1, 1, 0], [1, 1, 0], [0, 1, 1], [1, 0, 1], [0, 0, 0]]"
+Anita Karlsson,+46 (0)8 867 149 07,"Backgatan 989
+21306 Kalmar",reinhold65@karlsson.com,1997-10-06,"[[1, 1, 0], [1, 0, 0], [0, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1], [0, 0, 1]]"
+Viktor Bengtsson,+46 (0)17 44 42 82,"Strandvägen 17
+56943 Alingsås",birgitta18@lundberg.com,2003-08-09,"[[0, 0, 1], [0, 1, 1], [1, 0, 0], [0, 1, 0], [1, 1, 1], [0, 0, 1], [1, 1, 1]]"
+Jens Olofsson,0286-82 99 07,"Granvägen 987
+31040 Östersund",jonssonerik@lindahl.net,1988-12-28,"[[1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 0], [0, 0, 1], [1, 0, 1], [0, 1, 1]]"
+Carl Pettersson,042-781 71 41,"Trädgårdsgatan 043
+17401 Eskilstuna",birgitta04@telia.com,1972-12-20,"[[0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 1, 0], [1, 0, 1], [1, 0, 0], [1, 0, 1]]"
+Margareta Forsberg,052-461 25 97,"Gengatan 2
+18204 Kristianstad",anderssonnils@hedlund.org,2001-05-14,"[[0, 1, 0], [1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 1]]"
+Doris Åström,023-60 78 21,"Backvägen 8
+48342 Trollhättan",hannajohansson@telia.com,1998-04-20,"[[0, 0, 1], [1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 0, 1], [1, 1, 1], [1, 0, 0]]"
+Valdemar Hermansson,08-59 89 45,"Skogsvägen 066
+17792 Norrköping",anderssonmargit@gunnarsson.org,1989-12-21,"[[0, 1, 1], [0, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 1, 0]]"
+Gunvor Davidsson,08-96 62 95,"Villavägen 753
+64219 Lidköping",viklundviola@gustafsson.com,1997-05-09,"[[0, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 0], [1, 1, 0], [0, 0, 1], [0, 1, 0]]"
+Lars Johansson,0572-26 35 41,"Ängsgränd 381
+51700 Karlskoga",johanssonmargareta@eriksson.se,1973-06-03,"[[0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 1, 0], [0, 1, 0], [0, 1, 1], [0, 1, 1]]"
+Britt Svensson,000-08 42 11,"Kvarnstigen 25
+24906 Sundsvall",bbjork@yahoo.de,1998-10-30,"[[0, 0, 0], [0, 1, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0], [0, 0, 1], [1, 1, 0]]"
+Thomas Johansson,011-01 99 48,"Bäcktorget 716
+96105 Örnsköldsvik",cbostrom@olofsson.net,1964-04-19,"[[0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 1, 0], [0, 0, 1], [0, 0, 0], [0, 1, 0]]"
+Niklas Johansson,0922-98 06 68,"Furustigen 160
+37133 Helsingborg",stinaekman@live.se,1970-01-24,"[[1, 0, 1], [0, 0, 0], [1, 0, 0], [0, 1, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Erik Olsson,0788-27 53 04,"Furustigen 61
+41445 Halmstad",margareta00@spray.se,1982-11-27,"[[1, 0, 0], [0, 0, 0], [1, 1, 0], [1, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0]]"
+Göran Berglund,004-813 18 23,"Aspgränd 926
+13329 Luleå",elisabeth51@live.se,1982-12-21,"[[1, 1, 0], [1, 0, 1], [0, 1, 0], [1, 0, 1], [0, 1, 1], [0, 0, 1], [0, 0, 1]]"
+Niclas Nilsson,0058-771 33,"Villagatan 012
+69523 Alingsås",svenssonbarbro@jansson.se,1959-08-28,"[[0, 1, 1], [0, 1, 0], [0, 0, 0], [1, 1, 0], [0, 0, 0], [0, 1, 1], [0, 1, 0]]"
+Karin Jansson,08-01 65 12,"Björkgränd 93
+72412 Borås",gostaholmberg@spray.se,2003-06-25,"[[0, 0, 0], [1, 1, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0], [1, 1, 0], [1, 1, 0]]"
+Robert Johansson,+46 (0)8 931 399 78,"Parktorget 731
+86598 Sandviken",sara36@googlemail.com,1985-12-08,"[[0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 1, 1], [0, 0, 1], [1, 1, 0], [1, 0, 1]]"
+Ulrika Björklund,08-858 017 86,"Parktorget 438
+92081 Borås",nilssoncecilia@yahoo.de,1997-02-03,"[[1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 0, 0], [0, 1, 1]]"
+Gunnar Gustafsson,08-035 314 89,"Ringgatan 531
+21604 Helsingborg",olofandersson@spray.se,1989-02-19,"[[0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 0], [0, 0, 1]]"
+Olov Mårtensson,060-33 93 38,"Storgatan 1
+91625 Lidingö",matsjohansson@gmail.com,1967-05-29,"[[1, 0, 0], [1, 0, 0], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Anita Larsson,08-844 18 00,"Stortorget 38
+83397 Mölndal",piaolsson@swipnet.se,1968-01-30,"[[1, 1, 1], [1, 0, 1], [0, 0, 1], [1, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Elin Svensson,+46 (0)07 10 26 15,"Bäckgatan 56
+39989 Linköping",jonas29@klasson.net,1981-05-02,"[[1, 1, 1], [1, 1, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1]]"
+Rune Nilsson,0825-55 26 52,"Fabriksvägen 9
+34369 Sandviken",johanssonbertil@larsson.se,1967-08-02,"[[0, 1, 1], [0, 0, 0], [0, 0, 0], [1, 0, 1], [0, 0, 1], [1, 0, 1], [1, 0, 1]]"
+Ann-Christin Bergström,08-342 12 34,"Aspvägen 02
+92409 Eskilstuna",pnilsson@googlemail.com,1990-03-21,"[[0, 0, 0], [0, 0, 0], [1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Lennart Axelsson,08-126 92 26,"Granvägen 49
+24440 Örebro",caroline91@spray.se,1988-05-13,"[[1, 0, 0], [1, 1, 0], [0, 0, 0], [1, 0, 0], [1, 0, 0], [0, 1, 1], [1, 0, 1]]"
+Alf Hedlund,026-58 50 48,"Skogstorget 97
+21969 Karlskoga",xrosen@gmail.com,1970-02-08,"[[1, 1, 0], [1, 0, 1], [1, 0, 0], [1, 1, 1], [1, 0, 1], [0, 0, 1], [1, 1, 1]]"
+Elisabet Karlsson,+46 (0)8 064 917 03,"Storvägen 958
+40456 Lund",viktoria64@live.se,1961-11-27,"[[1, 1, 1], [1, 0, 1], [0, 0, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Jan Viklund,0223-701 50,"Parktorget 679
+68999 Örnsköldsvik",mattias99@gmail.com,1984-12-12,"[[0, 0, 0], [1, 0, 1], [1, 1, 0], [1, 1, 1], [1, 0, 1], [0, 0, 0], [1, 0, 0]]"
+Maria Lindgren,08-340 030 43,"Parkgränd 961
+44198 Örebro",erikssonhakan@gunnarsson.se,1962-05-22,"[[1, 0, 1], [0, 0, 0], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 0, 0], [1, 1, 0]]"
+Stig Magnusson,+46 (0)8 980 180 00,"Skogsvägen 9
+14732 Örnsköldsvik",ypettersson@spray.se,1995-04-21,"[[0, 1, 1], [0, 0, 1], [0, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0], [1, 0, 0]]"
+Erik Josefsson,0921-236 85,"Nygatan 66
+56486 Södertälje",ivarjonsson@olsson.com,1959-03-22,"[[0, 1, 1], [0, 1, 0], [1, 0, 1], [1, 0, 1], [0, 1, 0], [1, 0, 1], [1, 0, 0]]"
+Elisabet Jönsson,+46 (0)19 95 40 58,"Björkgränd 41
+70313 Södertälje",max83@telia.com,1968-11-27,"[[1, 1, 1], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 1]]"
+Erik Pettersson,08-40 94 05,"Furuvägen 15
+79130 Västerås",robinnoren@swipnet.se,1965-12-05,"[[0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 1, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Åsa Aronsson,+46 (0)26 16 61 66,"Nygränd 072
+31122 Gävle",ceciliaskoglund@svensson.se,1962-07-23,"[[1, 1, 1], [1, 0, 1], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 1]]"
+Margareta Andersson,08-36 32 87,"Idrottsvägen 1
+29138 Mölndal",ljungsture@swipnet.se,1972-11-18,"[[1, 0, 0], [1, 1, 1], [0, 1, 1], [0, 1, 0], [0, 0, 1], [0, 0, 1], [1, 0, 0]]"
+Lina Mattsson,059-369 47 06,"Villagatan 44
+95353 Trollhättan",mariasandberg@gmail.com,1971-03-19,"[[1, 0, 1], [0, 0, 0], [0, 1, 0], [1, 1, 1], [0, 1, 1], [1, 1, 0], [1, 1, 1]]"
+Julia Berntsson,+46 (0)33 31 20 51,"Fabriksstigen 2
+28647 Växjö",verajohansson@live.se,1965-09-08,"[[1, 1, 1], [1, 1, 1], [1, 0, 1], [0, 0, 0], [0, 0, 1], [0, 1, 0], [1, 1, 1]]"
+Lena Mattsson,0119-053 72,"Fabriksgatan 57
+36483 Lidköping",rlundin@henriksson.se,1982-10-15,"[[1, 1, 0], [0, 1, 1], [1, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0]]"
+John Larsson,0814-33 44 08,"Ängsgatan 901
+31538 Trelleborg",carlssonpierre@gmail.com,1985-04-02,"[[1, 1, 1], [0, 1, 1], [1, 0, 0], [1, 0, 1], [1, 0, 1], [0, 0, 0], [0, 1, 1]]"
+Alexandra Lund,+46 (0)8 472 992 55,"Ringgränd 0
+40613 Kalmar",perssonlinnea@telia.com,1989-01-04,"[[1, 1, 0], [0, 1, 0], [0, 0, 0], [0, 0, 0], [1, 1, 1], [0, 0, 1], [0, 1, 0]]"
+Hugo Ljungberg,08-283 461 10,"Furuvägen 8
+74046 Norrköping",hfranzen@dahlberg.se,1999-12-01,"[[1, 1, 0], [1, 0, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0], [0, 0, 1], [0, 1, 0]]"
+Kristina Persson,065-25 69 57,"Järnvägsstigen 4
+11547 Borås",olof44@telia.com,1983-03-06,"[[1, 0, 1], [0, 1, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [0, 0, 0]]"
+Mari Jonsson,08-205 210 22,"Bäckgatan 40
+63978 Örnsköldsvik",anderssoningvar@live.se,1996-04-11,"[[0, 1, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [1, 1, 1], [1, 0, 1], [0, 0, 0]]"
+Ivar Pettersson,+46 (0)90 36 70 35,"Granvägen 3
+14675 Linköping",rnilsson@telia.com,1994-08-04,"[[0, 0, 1], [1, 1, 1], [1, 0, 0], [0, 0, 1], [0, 0, 0], [1, 1, 0], [1, 0, 0]]"
+Sofie Nilsson,096-35 90 51,"Parkvägen 8
+38935 Luleå",karlssonmaria@eriksson.net,1990-05-17,"[[0, 1, 1], [0, 0, 1], [1, 0, 0], [0, 1, 1], [0, 0, 0], [1, 0, 1], [1, 1, 0]]"
+Sofia Petersson,08-611 348 29,"Skolstigen 04
+87895 Nyköping",jonas57@yahoo.de,1976-05-22,"[[0, 1, 0], [0, 1, 1], [0, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0], [0, 0, 0]]"
+Lars Adolfsson,+46 (0)8 908 964 65,"Nygatan 8
+84860 Lund",bolsson@yahoo.de,2001-03-17,"[[1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 0, 1], [0, 1, 1], [1, 0, 0], [1, 0, 1]]"
+Uno Persson,0344-47 62 28,"Stationsgatan 5
+81544 Alingsås",gunnarkarlsson@spray.se,1975-09-11,"[[0, 1, 0], [0, 1, 0], [0, 1, 1], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 1, 0]]"
+Gunnar Johansson,08-48 54 92,"Strandgatan 2
+57018 Mölndal",lillemorabrahamsson@googlemail.com,1970-11-02,"[[1, 1, 0], [0, 1, 0], [0, 1, 0], [0, 0, 0], [0, 0, 1], [0, 0, 0], [0, 0, 0]]"
+Valter Andersson,08-219 784 68,"Nyvägen 280
+10248 Trelleborg",zandersson@andersson.com,2005-12-23,"[[0, 1, 0], [1, 1, 1], [0, 0, 0], [0, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 1]]"
+Sandra Karlsson,098-03 70 29,"Gengatan 66
+11474 Trollhättan",soderstrommaria@live.se,2006-03-07,"[[0, 0, 0], [1, 1, 0], [0, 0, 0], [1, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 1]]"
+Britt Nilsson,08-274 585 28,"Kyrkgatan 490
+67456 Västerås",maria92@andersson.com,1975-09-03,"[[0, 0, 1], [0, 1, 1], [0, 1, 1], [0, 0, 0], [1, 1, 0], [1, 0, 0], [1, 1, 0]]"
+Kenneth Jönsson,031-48 79 40,"Strandgatan 9
+26934 Lidköping",erik12@goransson.org,1979-10-13,"[[0, 1, 1], [1, 1, 0], [0, 0, 1], [0, 0, 1], [1, 0, 1], [1, 0, 0], [0, 1, 0]]"
+Alfred Söderström,08-744 083 30,"Järnvägsvägen 56
+42294 Linköping",mats62@googlemail.com,2002-03-31,"[[0, 0, 1], [0, 0, 1], [0, 0, 0], [0, 1, 1], [1, 0, 1], [0, 1, 1], [0, 0, 0]]"
+Fredrik Petersson,08-788 88 08,"Skogsvägen 5
+54697 Karlskrona",xlarsson@spray.se,1992-10-01,"[[0, 0, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0], [1, 0, 1], [0, 1, 0], [0, 1, 1]]"
+Inga Sundqvist,0296-12 80 17,"Furugränd 3
+21153 Sandviken",charlottablom@swipnet.se,1990-12-20,"[[0, 0, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 0], [0, 1, 0], [1, 1, 0]]"
+Leif Ivarsson,+46 (0)23 83 94 17,"Kyrkgatan 8
+78608 Landskrona",fmartinsson@nordin.se,1961-02-11,"[[1, 1, 1], [1, 1, 1], [1, 0, 1], [0, 1, 0], [0, 0, 1], [0, 1, 0], [1, 0, 0]]"
+Anna Haglund,08-450 32 91,"Skolvägen 6
+31292 Uddevalla",hnystrom@strom.com,2002-05-11,"[[1, 0, 0], [1, 0, 1], [1, 0, 0], [0, 1, 1], [0, 0, 1], [0, 1, 1], [1, 0, 0]]"
+André Lilja,+46 (0)8 273 237 20,"Fabriksgränd 58
+25841 Mölndal",monika32@live.se,1985-02-20,"[[0, 0, 1], [0, 0, 0], [0, 1, 0], [0, 1, 1], [0, 0, 0], [1, 1, 1], [1, 0, 0]]"
+Anna Persson,017-598 67 54,"Idrottsvägen 442
+53747 Kristianstad",magnuskarlsson@googlemail.com,1971-02-22,"[[1, 1, 0], [1, 0, 0], [1, 1, 0], [1, 0, 0], [1, 0, 1], [1, 1, 0], [0, 0, 1]]"
+Anders Svensson,08-999 675 74,"Trädgårdsgatan 405
+52217 Växjö",joel66@spray.se,2004-06-19,"[[1, 0, 0], [0, 0, 0], [1, 0, 1], [1, 0, 0], [1, 1, 0], [0, 0, 1], [0, 0, 1]]"
+Marita Wallin,08-932 50 63,"Ängsgränd 004
+33112 Östersund",nielsenkjell@lund.com,2006-07-30,"[[0, 1, 1], [1, 1, 0], [0, 0, 0], [1, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1]]"
+Olivia Sundberg,+46 (0)172 488 86,"Ektorget 0
+38731 Luleå",ingelahansson@gmail.com,2000-07-05,"[[0, 1, 0], [1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 0], [0, 0, 0], [0, 1, 1]]"
+Niclas Lindberg,08-652 07 30,"Granstigen 81
+87939 Varberg",carlmoberg@yahoo.de,1996-05-25,"[[0, 1, 0], [0, 0, 1], [1, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0], [0, 1, 0]]"
+Ove Karlsson,+46 (0)924 714 88,"Järnvägsvägen 699
+70668 Malmö",gunnarbergqvist@lundberg.se,1967-04-02,"[[1, 0, 1], [0, 1, 1], [1, 0, 0], [1, 1, 0], [1, 1, 1], [1, 0, 1], [1, 0, 0]]"
+Kerstin Karlsson,08-226 633 45,"Ängstorget 296
+36064 Umeå",marcusstrand@backstrom.net,1966-02-16,"[[0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 1], [1, 1, 1], [1, 0, 1]]"
+Jimmy Borg,077-943 17 58,"Storvägen 5
+83800 Malmö",yngvelundberg@spray.se,1986-06-20,"[[0, 0, 1], [0, 0, 0], [0, 0, 1], [0, 0, 1], [0, 1, 1], [0, 1, 0], [0, 1, 1]]"
+Ulla Jakobsson,0274-240 54,"Parkvägen 5
+85766 Lidingö",olssonhanna@johansson.se,1977-03-15,"[[1, 0, 1], [0, 0, 1], [1, 0, 0], [1, 0, 0], [0, 0, 1], [1, 1, 0], [0, 0, 0]]"
+Olov Ivarsson,0950-709 71,"Aspvägen 287
+23272 Uppsala",saraedlund@gmail.com,2005-04-10,"[[0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1], [1, 1, 0], [0, 0, 0]]"
