@@ -12,6 +12,7 @@ import TopicComponent from "../components/TopicComponent";
 import RedirectButton from "../routers/RedirectButton";
 import FilterBtn from "../components/FilterBtn";
 import ScheduleComponent from "../components/ScheduleComponent";
+import Dropdown from "../components/Dropdown";
 
 
 
@@ -79,7 +80,7 @@ const fetchEmployees = async () => {
 };
 const ScheduleScreen = ({ language, setLanguage }) => {
   const [schedule, setSchedule] = useState(employees);
-  const [filter, setFilter] = useState("");
+  const [filter, setFilter] = useState([]);
   const [selectedWeek, setSelectedWeek] = useState(1);
   const [currentWeekRange, setCurrentWeekRange] = useState([1, 2, 3, 4]);
 
@@ -101,12 +102,17 @@ const ScheduleScreen = ({ language, setLanguage }) => {
 
   useEffect(() => {
     getSchedulesByEmployerId("EM1").then((res) =>{
+      console.log("EM1")
+      console.log(res)
+      console.log("EM1")
       console.log(res)
       const ems = res.data.map(schedule => schedule.schedule_id)
       console.log(ems)
-      //setFilter(ems)
+      setFilter(ems)
     })
   }, [])
+
+  console.log("hej",filter)
 
   return (
     <Container maxWidth>
@@ -162,12 +168,12 @@ const ScheduleScreen = ({ language, setLanguage }) => {
           }}
         >
           <Box>
-            <FilterBtn
+            <Dropdown
               ml={1}
               state={filter}
               setState={setFilter}
-              alias={language.all}
-              values={["test"]}
+              alias={language.schedules}
+              values={filter}
             />
           </Box>
           <Box>
