@@ -146,6 +146,7 @@ class EmployeeCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the employee.")
     name: str = Field(description="Name of the employee.")
     contact: str = Field(description="Contact information of the employee.")
+    employer_id: str = Field(description="ID of the employer associated with the employee.")
     # weekly_availability: List[WeeklyAvailability] = Field(
     #     description="Weekly availability details of the employee. E.g. the time range is from 9:00 to 17:00, and the availability is [True, False, True] (3 shifts), meaning the employee is available on Monday, Wednesday and Friday from 9:00 to 17:00."
     # )
@@ -231,7 +232,7 @@ class EmployeesWriteTool(BaseTool):
     return_direct: bool = False
 
     async def _run(
-        self, id: str, name: str, contact: str, phone: str, role: str, run_manager: Optional[CallbackManagerForToolRun] = None
+        self, id: str, name: str, contact: str, phone: str, role: str, employer_id: str, run_manager: Optional[CallbackManagerForToolRun] = None
     ) -> Any:
         
         # randomly generate the weekly availabilities
@@ -259,13 +260,14 @@ class EmployeesWriteTool(BaseTool):
             "contact": contact,
             "phone": phone,
             "role": role,
+            "employer_id": employer_id,
             "weekly_availability": weekly_availability
         }
         success = await FirestoreBaseTool._create_firestore("Employees", employee_data)
         return {"success": success}
 
     async def _arun(
-        self, id: str, name: str, contact: str, phone: str, role: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
+        self, id: str, name: str, contact: str, phone: str, role: str, employer_id: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
     ) -> Any:
         return await self._run(id, name, contact, phone, role, run_manager)
 
