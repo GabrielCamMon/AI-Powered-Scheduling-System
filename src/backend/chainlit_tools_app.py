@@ -36,6 +36,12 @@ async def main(message: cl.Message):
 
     try:
 
+        # print keys of the message
+        print("MESSAGE CONTENT")
+        print(message.content)
+        print("MESSAGE ELEMENTS")
+        print(message.elements)
+
 
          # Processing images exclusively
         files = [file for file in message.elements]
@@ -66,8 +72,12 @@ async def main(message: cl.Message):
 
             print("--- New Chunk ---")
             print("Event:", chunk.get('event', 'No event'))
-            print("Data:", chunk.get('data', 'No data'))
-            print("Output:", chunk.get('output', 'No output'))
+            # print("Data:", chunk.get('data', 'No data'))
+            if chunk.get("data", None) is not None:
+                print("Data keys:", chunk["data"].keys())
+                # print data output and input
+                print("Data output:", chunk["data"].get('output', 'No output'))
+                print("Data input:", chunk["data"].get('input', 'No input'))
             print("Name:", chunk.get('name', 'No name'))
             print("------------------")
             if 'event' in chunk:

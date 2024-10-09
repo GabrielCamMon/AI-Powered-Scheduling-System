@@ -131,6 +131,14 @@ const ScheduleScreen = ({ language, setLanguage }) => {
               onClick={handleExport}
               sx={{ textTransform: "none" }}
             >
+              {language.create_schedule}
+            </Button>
+            <Button
+              variant="outlined"
+              color="primary"
+              onClick={handleExport}
+              sx={{ textTransform: "none" }}
+            >
               {language.export_schedule}
             </Button>
           </Box>

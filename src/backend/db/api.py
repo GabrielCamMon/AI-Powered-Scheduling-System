@@ -84,6 +84,12 @@ class FirestoreAPI:
         return employer
 
     # Schedule methods
+
+    def get_schedules_by_employer_id(self, employer_id: str) -> List[InputSchedule]:
+        schedules_ref = self.db.collection('Schedules').where('employer_id', '==', employer_id)
+        docs = schedules_ref.stream()
+        return [InputSchedule(**doc.to_dict()) for doc in docs]
+
     def get_schedules(self) -> List[InputSchedule]:
         schedules_ref = self.db.collection('Schedules')
         docs = schedules_ref.stream()
