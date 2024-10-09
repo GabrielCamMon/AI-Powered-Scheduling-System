@@ -93,7 +93,6 @@ class FirestoreBaseTool:
         except Exception as e:
             raise ToolException(f"Failed to delete document from Firestore: {e}")
 
-
 from app_ortools import ShiftScheduler
 from typing import List, Dict, Any
 from pydantic import BaseModel, Field

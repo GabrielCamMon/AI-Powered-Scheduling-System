@@ -59,7 +59,7 @@ class AssignedSchedule(BaseModel):
     employer_id: str
     name: str
     schedule_id: str
-    employee_schedules: List[EmployeeSchedule]
+    employee_schedules: Any#List[EmployeeSchedule]
 
 class CreateEvent(BaseModel):
     type: str  # e.g., "create"
