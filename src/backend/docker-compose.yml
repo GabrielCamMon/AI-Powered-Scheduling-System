@@ -9,7 +9,7 @@ services:
       - 8080:8080
     network_mode: host
     environment:
-      - GOOGLE_API_KEY=${GEMINI_API_KEY}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
       - GEMINI_API_KEY=${GEMINI_API_KEY}
     volumes:
       - ./:/app
