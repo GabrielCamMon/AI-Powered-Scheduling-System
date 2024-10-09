@@ -21,6 +21,24 @@ import {
   useChatInteract,
   useChatMessages
 } from '@chainlit/react-client';
+import UploadButton from '../components/uploadButton';
+
+const handleFileUpload = (payloads) => {
+  console.log('File uploaded:', payloads);
+  // Handle the uploaded file(s) here
+};
+
+const handleFileUploadError = (error) => {
+  console.error('File upload error:', error);
+  // Handle the upload error here
+};
+
+const fileSpec = {
+  // Define your file upload specifications here
+  // For example:
+  // accept: 'image/*,.pdf',
+  // maxSize: 5 * 1024 * 1024, // 5MB
+};
 
 const ChatDataComponent = () => {
   const { loading, connected, error, actions, elements } = useChatData();
@@ -206,6 +224,12 @@ const Chat = ({ language }) => {
               InputProps={{
                 endAdornment: (
                   <InputAdornment position="end">
+                    <UploadButton
+                      disabled={false}
+                      fileSpec={fileSpec}
+                      onFileUpload={handleFileUpload}
+                      onFileUploadError={handleFileUploadError}
+                    />
                     <IconButton onClick={handleSend}>
                       <ArrowForwardIcon sx={{ color: "black", fontSize: "16px" }} />
                     </IconButton>
