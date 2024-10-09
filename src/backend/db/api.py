@@ -62,7 +62,7 @@ class FirestoreAPI:
         return employees
 
     def add_employee(self, employee: Employee) -> Employee:
-        doc_ref = self.db.collection('Employees').document(employee.employe_id)
+        doc_ref = self.db.collection('Employees').document(employee.employee_id)
         doc_ref.set(employee.model_dump())
         return employee
 
