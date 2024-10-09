@@ -129,7 +129,7 @@ const readScheduleEmployee = async (employeeId) => {
 }
 
 const generateSchedule = async (scheduleData) => {
-  return await sendRequest("POST", "8000", "/generate-schedule", scheduleData);
+  return await sendRequest("POST", "8000", `/generate-schedule?schedule_id=${scheduleData}`);
 }
 
 const getSchedulesByEmployerId = async (em) => {

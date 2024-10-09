@@ -118,7 +118,7 @@ const ScheduleScreen = ({ language, setLanguage }) => {
     })
   }, [])
 
-  console.log("hej",filter)
+  console.log("hej", filter)
 
   return (
     <Container maxWidth>
