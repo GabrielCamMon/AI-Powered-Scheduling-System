@@ -17,8 +17,7 @@ import ChevronLeftIcon from "@mui/icons-material/ChevronLeft";
 import ChevronRightIcon from "@mui/icons-material/ChevronRight";
 import CalendarTodayIcon from "@mui/icons-material/CalendarToday";
 import PersonIcon from "@mui/icons-material/Person";
-import ForumIcon from "@mui/icons-material/Forum";
-import { Routes, Route, NavLink } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 const drawerWidth = 240;
 
@@ -129,17 +128,6 @@ export default function SidebarLayout({ children }) {
           </IconButton>
         </DrawerHeader>
         <List>
-          <StyledListItem
-            button
-            component={NavLink}
-            to="/"
-            activeClassName="active"
-          >
-            <ForumIcon />
-            &nbsp;&nbsp;
-            <ListItemText primary="Chat" />
-          </StyledListItem>
-
           <StyledListItem
             button
             component={NavLink}
