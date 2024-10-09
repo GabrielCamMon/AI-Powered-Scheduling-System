@@ -9,7 +9,7 @@ import SidebarLayout from "../components/SidebarLayout";
 import NotFound from "../pages/Notfound";
 import ChatRouter from "./ChatRouter";
 
-const AppRoutes = ({ nr, language, setLang }) => {
+const AppRoutes = ({ language, setLang }) => {
   return (
     <Router>
       <SidebarLayout>
@@ -45,7 +45,7 @@ const AppRoutes = ({ nr, language, setLang }) => {
           />
           <Route
             path="*"
-            element={<NotFound language={language} setLang={setLang} nr={nr} />}
+            element={<NotFound language={language} setLang={setLang} />}
           />
         </Routes>
       </SidebarLayout>

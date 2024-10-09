@@ -15,7 +15,7 @@ const NotFound = ({language, setLanguage, nr}) => {
       }}
     >
       <Typography variant="h1" component="div" gutterBottom>
-        {nr}
+        {404}
       </Typography>
       <Typography variant="h4" gutterBottom>
         {language.page_not_found}
@@ -23,7 +23,7 @@ const NotFound = ({language, setLanguage, nr}) => {
       <Typography variant="body1">
         {language.given_url_not_found}
       </Typography>
-      <Button 
+      <Button
         variant="contained" 
         color="primary" 
         component={Link} 
