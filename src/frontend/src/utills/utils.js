@@ -154,6 +154,10 @@ const applyFilterEmployee = (employees, filter) => {
   return filteredEmployeeList;
 }
 
+const openAIChat = () => {
+  document.getElementById("open-chat-button").click();
+}
+
 export {
   sendRequest,
   addEmployee,
@@ -168,5 +172,6 @@ export {
   generateSchedule,
   getFilterTypesEmployee,
   sortByName,
-  applyFilterEmployee
+  applyFilterEmployee,
+  openAIChat
 }

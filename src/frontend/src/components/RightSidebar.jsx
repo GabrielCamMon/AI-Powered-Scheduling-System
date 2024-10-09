@@ -55,6 +55,7 @@ export default function SidebarLayoutRight({ children }) {
             top: 10,
             zIndex: 2000, // Aumenta o zIndex para ficar na frente
           }}
+          id="open-chat-button"
         >
           <ModeCommentIcon />
         </IconButton>
