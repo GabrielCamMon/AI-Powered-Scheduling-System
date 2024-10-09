@@ -138,14 +138,16 @@ class GenerateScheduleTool(BaseTool):
                     shift_duration_hours: int, total_employees: int) -> List[str]:
         return self._run(employer_id, start_date, end_date, shift_duration_hours, 
                          total_employees)
-
+from datetime import datetime
+from typing import List
+from models.dbModels import WeeklyAvailability, Availability, TimeRange
 
 class EmployeeCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the employee.")
     name: str = Field(description="Name of the employee.")
     contact: str = Field(description="Contact information of the employee.")
-    # weekly_availability: List[Dict[str, Any]] = Field(
-    #     description="Weekly availability details of the employee."
+    # weekly_availability: List[WeeklyAvailability] = Field(
+    #     description="Weekly availability details of the employee. E.g. the time range is from 9:00 to 17:00, and the availability is [True, False, True] (3 shifts), meaning the employee is available on Monday, Wednesday and Friday from 9:00 to 17:00."
     # )
     phone: str = Field(description="Phone number of the employee.")
     role: str = Field(description="Role of the employee within the organization.")
@@ -155,7 +157,7 @@ class EmployeesReadInput(BaseModel):
     value: str = Field(description="Value to match in the specified field.")
 
 class EmployersReadInput(BaseModel):
-    field: str = Field(description="Field to query in the Employers collection.")
+    field: str = Field(description="Field to query in the Employers collection. Such as 'name', 'contact', 'employer_id' etc")
     value: str = Field(description="Value to match in the specified field.")
 
 
@@ -231,12 +233,33 @@ class EmployeesWriteTool(BaseTool):
     async def _run(
         self, id: str, name: str, contact: str, phone: str, role: str, run_manager: Optional[CallbackManagerForToolRun] = None
     ) -> Any:
+        
+        # randomly generate the weekly availabilities
+        weekly_availability = []
+
+        day_list = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+        for i in range(7):
+            weekly_availability.append(WeeklyAvailability(
+                time_range=TimeRange(
+                    start_time=datetime.time(hour=i*2, minute=0),
+                    end_time=datetime.time(hour=i*2+8, minute=0),
+                    start_date=datetime.date.today(hour=2),
+                    end_date=datetime.date.today(hour=22)
+                ),  
+                availabilities=[Availability(
+                    day=day_list[i],
+                    shift_availability=[True, False, True]
+                )]
+            ))
+
+
         employee_data = {
             "id": id,
             "name": name,
             "contact": contact,
             "phone": phone,
-            "role": role
+            "role": role,
+            "weekly_availability": weekly_availability
         }
         success = await FirestoreBaseTool._create_firestore("Employees", employee_data)
         return {"success": success}
@@ -367,67 +390,6 @@ class ModelBuilderToolInput(BaseModel):
     operation: str = Field(description="The operation to perform: 'create', 'update', 'delete' or 'read'.")
     data_type: str = Field(description="The type of data to perform the operation on, e.g., 'Employee'.")
     data: Dict[str, Any] = Field(description="Partial data for the model.", default={})
-
-
-class ModelBuilderTool(BaseTool):
-    """Tool to structure user input and create events for creating, updating, deleting, or reading models."""
-
-    name: str = "ModelBuilderTool"
-    description: str = (
-        "A tool to structure user input for creating, updating, deleting, or reading entries in the database. "
-        "It builds the model data ensuring all required fields are provided and valid."
-    )
-    args_schema: Type[BaseModel] = ModelBuilderToolInput
-    return_direct: bool = False
-
-    async def _run(
-        self, operation: str, data_type: str, data: Dict[str, Any], run_manager: Optional[CallbackManagerForToolRun] = None
-    ) -> Any:
-        operation = operation.lower()
-        data_type = data_type
-
-        if operation not in ["create", "update", "delete", "read"]:
-            raise ToolException("ModelBuilderTool only supports 'create', 'update', 'delete', and 'read' operations.")
-
-        if not data_type:
-            raise ToolException("'data_type' must be provided for all operations.")
-
-        # Dynamically get the model class based on data_type
-        try:
-            model_class = globals()[data_type]
-        except KeyError:
-            raise ToolException(f"Model '{data_type}' does not exist.")
-
-        event = {
-            "type": operation,
-            "data_type": data_type,
-        }
-
-        if operation in ["create", "update"]:
-            if not parsed_input.data:
-                raise ToolException("'data' must be provided for create and update operations.")
-            # Validate and construct the model
-            try:
-                model_instance = model_class(**parsed_input.data)
-                event["data"] = model_instance.dict()
-            except Exception as e:
-                raise ToolException(f"Data validation failed: {e}")
-        elif operation == "delete":
-            if not parsed_input.data or "id" not in parsed_input.data:
-                raise ToolException("'id' must be provided in 'data' for delete operation.")
-            event["id"] = parsed_input.data["id"]
-        elif operation == "read":
-            if parsed_input.data:
-                event["filter"] = parsed_input.data
-            else:
-                event["filter"] = {}
-
-        return event
-
-    async def _arun(
-        self, operation: str, data_type: str, data: Dict[str, Any], run_manager: Optional[AsyncCallbackManagerForToolRun] = None
-    ) -> Any:
-        return await self._run(operation, data_type, data, run_manager)
     
 
 class EmployeesDeleteTool(BaseTool):

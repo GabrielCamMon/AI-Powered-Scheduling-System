@@ -51,11 +51,15 @@ class FirestoreAPI:
     def get_employees(self, filter_dict: Optional[EmployeesFilter] = None) -> List[Employee]:
         employees_ref = self.db.collection('Employees')
         
-        if filter_dict:
-            employees_ref = filter_dict.apply(employees_ref)
-        
+        # Fetch all employees first
         docs = employees_ref.stream()
-        return [Employee(**doc.to_dict()) for doc in docs]
+        employees = [Employee(**doc.to_dict()) for doc in docs]
+        
+        # Apply the filter to the list of Employee objects
+        if filter_dict:
+            employees = filter_dict.apply(employees)
+        
+        return employees
 
     def add_employee(self, employee: Employee) -> Employee:
         doc_ref = self.db.collection('Employees').document(employee.employe_id)
