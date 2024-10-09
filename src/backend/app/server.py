@@ -41,6 +41,11 @@ async def get_employees():
 async def add_employee(employee: Employee):
     return db_api.add_employee(employee)
 
+# get all employer employees
+@app.get("/employees/employer/{employer_id}", response_model=List[Employee])
+async def get_employees_by_employer_id(employer_id: str):
+    return db_api.get_employees(EmployeesFilter(employer_id=employer_id))
+
 # Employer Endpoints
 @app.get("/employers", response_model=List[Employer])
 async def get_employers():
