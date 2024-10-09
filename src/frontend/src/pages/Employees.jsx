@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Box,
   Container,
@@ -13,6 +13,8 @@ import EmployeeCounter from "../components/EmployeeCounter";
 import EmployeeRow from "../components/EmployeeRow";
 import { applyFilterEmployee, getFilterTypesEmployee, sortByName } from "../utills/utils";
 import RedirectButton from "../routers/RedirectButton";
+import { getSchedulesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
+
 
 const StyledAvatar = styled(Avatar)(() => ({
   width: 97,
@@ -21,12 +23,19 @@ const StyledAvatar = styled(Avatar)(() => ({
   marginRight: 16,
 }));
 
-const Employees = ({language, setLanguage}) => {
+const Employees = ({ language, setLanguage }) => {
   const [filterLocation, setFilterLocation] = useState("");
   const [filterTitle, setFilterTitle] = useState("");
   const [filterAvailability, setFilterAvailability] = useState("");
   const [sortAsc, setSortAsc] = useState(true);
-
+  useEffect(() => {
+    readAllEmployees().then((res) => {
+      console.log(res)
+      const ems = res.data.map(employee => employee.employee_id)
+      console.log(ems)
+      //setFilter(ems)
+    })
+  }, [])
   const employees = [
     {
       id: 1,
@@ -74,7 +83,7 @@ const Employees = ({language, setLanguage}) => {
 
   const totalEmployees = employees.length;
   const filteredEmployeesCount = filteredEmployeeList.length;
-  
+
   let alphabeticalList = sortByName(filteredEmployeeList);
   if (!sortAsc) {
     alphabeticalList = alphabeticalList.reverse();
@@ -108,14 +117,14 @@ const Employees = ({language, setLanguage}) => {
             mb: 3,
           }}
         >
-          
+
           {/* Sort Button */}
           <SortingBtn
             language={language}
             sortAsc={sortAsc}
             setSortAsc={setSortAsc}
           />
-          
+
           {/* Filter Selects */}
           <FilterBtn
             ml={1}
