@@ -4,7 +4,7 @@ const sendRequest = async (met, server = "8000", route, dat, params = []) => {
     const value = param[key];
     return `${encodeURIComponent(key)}=${encodeURIComponent(value)}`;
   }).join('&');
-  const url = "http://localhost:" + server + route + "?" + query;
+  const url = "http://localhost:" + server + route + query;
   if (met === "GET") {
     try {
       const response = await fetch(url, {

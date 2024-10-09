@@ -83,7 +83,7 @@ const ScheduleScreen = ({ language, setLanguage }) => {
   const [filter, setFilter] = useState([]);
   const [selectedWeek, setSelectedWeek] = useState(1);
   const [currentWeekRange, setCurrentWeekRange] = useState([1, 2, 3, 4]);
-  const [scheduleId, setScheduleId] = useState("41af9ab1-e335-4cd6-9086-0f76f2c9177d")
+  const [scheduleId, setScheduleId] = useState("01837d1b-03e6-4108-80e6-36974c355d67")
 
   const handleExport = () => {
     console.log("Export schedule clicked");
