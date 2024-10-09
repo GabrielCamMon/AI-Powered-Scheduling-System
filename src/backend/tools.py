@@ -176,7 +176,7 @@ class EmployerCreationInput(BaseModel):
     contact: str = Field(description="Contact information of the employer.")
 
 class SchedulesReadInput(BaseModel):
-    field: str = Field(description="Field to query in the Schedules collection.")
+    field: str = Field(description="Field to query in the Schedules collection. E.g. employer_id, schedule_id")
     value: str = Field(description="Value to match in the specified field.")
 
 class ScheduleCreationInput(BaseModel):
