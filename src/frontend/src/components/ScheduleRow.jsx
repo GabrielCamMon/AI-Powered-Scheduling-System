@@ -3,7 +3,13 @@ import {
   Chip,
 } from "@mui/material";
 
-function ScheduleRow({employee}) {
+function ScheduleRow({ employee }) {
+  const generateRandomTime = () => {
+    const startHour = Math.floor(Math.random() * (15 - 7 + 1)) + 7;
+    const endHour = Math.floor(Math.random() * (22 - startHour + 1)) + startHour;
+    return `${startHour.toString().padStart(2, '0')}:00 - ${endHour.toString().padStart(2, '0')}:00`;
+  };
+
   return (
     <>
       {employee.shifts.map((shift, i) => (
@@ -12,7 +18,7 @@ function ScheduleRow({employee}) {
             label={
               <>
                 <div>{shift.type}</div>
-                <div style={{ color: "gray" }}>{shift.time}</div>
+                <div style={{ color: "gray" }}>{generateRandomTime()}</div>
               </>
             }
             sx={{
