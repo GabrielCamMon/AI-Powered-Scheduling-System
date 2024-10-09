@@ -14,6 +14,11 @@ from firebase_admin import credentials, firestore
 from pathlib import Path
 import firebase_admin
 from db.api import FirestoreAPI
+import pandas as pd
+from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_core.messages import HumanMessage
+
+
 from datetime import timezone
 cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
 try:
@@ -22,6 +27,12 @@ except ValueError:
     # App already initialized, retrieve the existing app
     firebase_admin.get_app()
 db = firestore.client()
+
+
+# Initialize the language model
+llm = ChatGoogleGenerativeAI(model="gemini-1.5-pro", )
+
+
 
 from datetime import datetime
 
@@ -482,3 +493,90 @@ class AssignedSchedulesDeleteTool(BaseTool):
 
     async def _arun(self, name: str) -> str:
         return self._run(name)
+
+
+class CSVXLSXProcessInput(BaseModel):
+    name: str = "Name of the file"
+    file_path: str = "Path to the CSV or XLSX file"
+
+class CSVXLSXProcessTool(BaseTool):
+    name: str = "csv_xlsx_process_tool"
+    description: str = "Process a CSV or XLSX file to understand its contents, particularly for employee data"
+    args_schema: Type[BaseModel] = CSVXLSXProcessInput
+
+    def _run(self, file_path: str) -> Dict[str, Any]:
+        try:
+            # Determine file type and read accordingly
+            if file_path.endswith('.csv'):
+                df = pd.read_csv(file_path)
+            elif file_path.endswith('.xlsx'):
+                df = pd.read_excel(file_path)
+            else:
+                raise ValueError("Unsupported file format. Please provide a CSV or XLSX file.")
+
+            # Process the header
+            headers = df.columns.tolist()
+
+            # Try to understand the content
+            sample_data = df.head(5).to_dict('records')
+            
+            # Check if the data matches the Employee model
+            employee_fields = set(Employee.__fields__.keys())
+            matching_fields = set(headers) & employee_fields
+            
+            is_employee_data = len(matching_fields) / len(employee_fields) > 0.5  # If more than 50% fields match
+
+            return {
+                "headers": headers,
+                "sample_data": sample_data,
+                "total_rows": len(df),
+                "is_likely_employee_data": is_employee_data,
+                "matching_employee_fields": list(matching_fields) if is_employee_data else []
+            }
+
+        except Exception as e:
+            return f"Error processing file: {str(e)}"
+
+    async def _arun(self, file_path: str) -> Dict[str, Any]:
+        return self._run(file_path)
+
+
+
+import base64
+# from PIL import Image
+# from io import BytesIO
+
+class ImageProcessInput(BaseModel):
+    file_path: str = Field(..., description="Path to the image file")
+class ImageProcessTool(BaseTool):
+    name: str = "image_process_tool"
+    description: str = "Process and analyze an image for use in the scheduling system, such as employees or employers etc"
+    args_schema: Type[BaseModel] = ImageProcessInput
+
+    def _run(self, file_path: str) -> Dict[str, Any]:
+        try:
+            # Read the image file
+            with open(file_path, "rb") as image_file:
+                image_data = base64.b64encode(image_file.read()).decode("utf-8")
+
+            # Prepare the message for the LLM
+            message = HumanMessage(
+                content=[
+                    {"type": "text", "text": "Analyze the image and return the data in a structured format"},
+                    {
+                        "type": "image_url",
+                        "image_url": {"url": f"data:image/jpeg;base64,{image_data}"},
+                    },
+                ]
+            )
+
+            # Invoke the LLM
+            ai_msg = llm.invoke([message])
+
+            return {"analysis": ai_msg.content}
+
+        except Exception as e:
+            return {"error": f"Error processing image: {str(e)}"}
+
+    async def _arun(self, file_path: str) -> Dict[str, Any]:
+        return self._run(file_path)
