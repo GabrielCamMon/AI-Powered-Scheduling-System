@@ -6,7 +6,7 @@ import ChevronRightIcon from "@mui/icons-material/ChevronRight";
 
 import ModeCommentIcon from "@mui/icons-material/ModeComment";
 
-const drawerWidth = 400;
+const drawerWidth = 600;
 
 const MainRight = styled("main", {
   shouldForwardProp: (prop) => prop !== "open",

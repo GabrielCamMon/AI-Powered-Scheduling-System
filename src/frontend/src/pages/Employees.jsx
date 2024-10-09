@@ -4,6 +4,7 @@ import {
   Container,
   Avatar,
   List,
+  Typography,
 } from "@mui/material";
 import { styled } from "@mui/material/styles";
 import TopicComponent from "../components/TopicComponent";
@@ -29,29 +30,21 @@ const Employees = ({ language, setLanguage }) => {
   const [sortAsc, setSortAsc] = useState(true);
   const [employees, setEmployees] = useState([]);
 
-  useEffect(() => {
-    const fetchEmployees = () => {
-      getEmployeesByEmployerId("EM1").then((res) => {
-        const employeeData = res.data.map((employee) => ({
-          id: employee.employee_id,
-          name: employee.name,
-          pronouns: "they/them", // Default value as pronouns are not provided in the data
-          status: employee.role,
-          location: employee.location || "Unknown", // Default value if location is not available
-          title: employee.role,
-          avatarUrl: "", // Placeholder for avatar URL
-          availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
-        }));
-        setEmployees(employeeData);
-      });
-    };
-
-    fetchEmployees(); // Initial fetch
-
-    const intervalId = setInterval(fetchEmployees, 1000); // Poll every 1 second
-
-    return () => clearInterval(intervalId); // Clean up on unmount
-  }, []);
+  // useEffect(() => {
+  //   getEmployeesByEmployerId("EM1").then((res) => {
+  //     const employeeData = res.data.map((employee) => ({
+  //       id: employee.employee_id,
+  //       name: employee.name,
+  //       pronouns: "they/them", // Default value as pronouns are not provided in the data
+  //       status: employee.role,
+  //       location: employee.location || "Unknown", // Default value if location is not available
+  //       title: employee.role,
+  //       avatarUrl: "", // Placeholder for avatar URL
+  //       availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
+  //     }));
+  //     setEmployees(employeeData);
+  //   });
+  // }, []);
 
   let filterValues = {
     location: getFilterTypesEmployee(employees, "location"),
@@ -141,18 +134,24 @@ const Employees = ({ language, setLanguage }) => {
           />
         </Box>
 
-        <List>
-          {alphabeticalList.map((employee, i) => {
-            return (
-              <EmployeeRow
-                key={i}
-                employee={employee}
-                language={language}
-                StyledAvatar={StyledAvatar}
-              />
-            );
-          })}
-        </List>
+        {alphabeticalList.length === 0 ? (
+          <Typography variant="h6" align="center" sx={{ mt: 4 }}>
+            No employees found, ask the chat to add employees
+          </Typography>
+        ) : (
+          <List>
+            {alphabeticalList.map((employee, i) => {
+              return (
+                <EmployeeRow
+                  key={i}
+                  employee={employee}
+                  language={language}
+                  StyledAvatar={StyledAvatar}
+                />
+              );
+            })}
+          </List>
+        )}
       </Box>
     </Container>
   );
