@@ -12,9 +12,67 @@ import {
 } from "@mui/material";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { useState, useRef, useEffect } from "react";
+import { useChatSession } from '@chainlit/react-client';
+import { useChatMessages } from '@chainlit/react-client';
+import { useChatInteract } from '@chainlit/react-client';
+import { useChatData } from '@chainlit/react-client';
 
 
-const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
+
+const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
+  const { connect, disconnect, chatProfile, setChatProfile } = useChatSession();
+  const { testMessages, firstUserMessage } = useChatMessages();
+  console.log("testMessages", testMessages)
+  console.log("firstUserMessage", firstUserMessage)
+  // Connect to the WebSocket server
+  useEffect(() => {
+    connect({
+      userEnv: {
+        /* user environment variables */
+      },
+    });
+
+    return () => {
+      // disconnect();
+    };
+  }, []);
+  const ChatDataComponent = () => {
+    const {
+      actions,
+      askUser,
+      avatars,
+      chatSettingsDefaultValue,
+      chatSettingsInputs,
+      chatSettingsValue,
+      connected,
+      disabled,
+      elements,
+      error,
+      loading,
+      tasklists
+    } = useChatData();
+
+    if (loading) return <p>Loading...</p>;
+    if (error) return <p>Error connecting to chat...</p>;
+    if (!connected) return <p>Disconnected...</p>;
+    if (connected) {
+      console.log("Chat Data:", {
+        actions,
+        askUser,
+        avatars,
+        chatSettingsDefaultValue,
+        chatSettingsInputs,
+        chatSettingsValue,
+        connected,
+        disabled,
+        elements,
+        tasklists
+      });
+      return <p>Connected to chat successfully!</p>;
+    }
+  };
+
+  const { sendMessage, replyMessage } = useChatInteract();
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const messagesEndRef = useRef(null);
@@ -22,41 +80,76 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
   const handleSend = () => {
     if (input.trim()) {
       // Simulate a response after sending a message
-      const newMessages = [...messages, { text: input, type: "sent" }];
-      setMessages(newMessages);
-      setInput("");
+      // const newMessages = [...messages, { text: input, type: "sent" }];
+
 
       // Simulate a response from the bot
-      setTimeout(() => {
-        setMessages([...newMessages, { text: "Resposta", type: "received" }]);
-      }, 500); // Adjust the delay as needed
+
     }
   };
-  
+  const handleSendMessage = () => {
+    const message = { output: input, id: crypto.randomUUID() };
+    let test = sendMessage(message);
+    console.log("replyMessage")
+    console.log(message)
+    console.log(test)
+    setInput("");
+    setMessages([...messages, message]);
+  };
+
+  const handleReplyMessage = async () => {
+    try {
+      const message = { output: 'Replying to your message', id: crypto.randomUUID() };
+
+      // Call replyMessage and wait for it to complete
+      replyMessage(message);
+
+      // Log the response from replyMessage
+      console.log("Reply Message Response:", replyResponse);
+
+      // Update the messages state with the new message
+      setMessages((prevMessages) => [...prevMessages, message]);
+    } catch (error) {
+      console.error("Error replying to message:", error);
+    }
+  };
+
   const handleOurButton = () => {
     console.log(input)
-    setNr(nr+1)
+    setNr(nr + 1)
   }
 
-  useEffect(() => {
-    if (messagesEndRef.current) {
-      messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
-    }
-  }, [messages]);
+  // useEffect(() => {
+  //   if (messagesEndRef.current) {
+  //     messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
+  //   }
+  // }, [messages]);
+
 
 
   return (
     <div
       className="chat-module"
     >
+      <div>
+        {messages.map((message) => (
+          <p key={message.id}>{message.content}</p>
+        ))}
+      </div>
       <Container
         maxWidth="md"
         sx={{
-          height: "100vh",
+          height: "50vh",
           display: "flex",
           flexDirection: "column",
         }}
       >
+        <div>
+          {messages.map((message) => (
+            <p key={message.id}>{message.content}</p>
+          ))}
+        </div>
+
         <Box
           sx={{
             gap: 1,
@@ -147,6 +240,7 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
             }}
           >
             <Divider />
+            <ChatDataComponent />
             <Box
               sx={{
                 marginTop: 4,
@@ -154,13 +248,15 @@ const Chat = ({nr, setNr, setOpenAI, language, setLang}) => {
                 alignItems: "center",
               }}
             >
+              <button onClick={handleReplyMessage}>Reply to Message</button>
+
               <TextField
                 variant="outlined"
                 size="small"
                 fullWidth
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                onKeyDown={(e) => e.key === "Enter" && handleSend()}
+                onKeyDown={(e) => e.key === "Enter" && handleSendMessage()}
                 placeholder={language.message_ai}
                 sx={{
                   backgroundColor: "#f0f0f0",

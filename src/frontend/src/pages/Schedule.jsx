@@ -115,7 +115,7 @@ const ScheduleScreen = ({ language, setLanguage }) => {
   };
 
   return (
-    <Container maxWidth>
+    <Container>
       <Box sx={{ my: 4 }}>
         <Box
           sx={{
