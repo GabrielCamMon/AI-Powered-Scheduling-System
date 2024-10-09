@@ -7,7 +7,7 @@ import {
 } from "@mui/material";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
-import { getSchedulesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
+import { generateSchedule, getSchedulesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
 import TopicComponent from "../components/TopicComponent";
 import RedirectButton from "../routers/RedirectButton";
 import FilterBtn from "../components/FilterBtn";
@@ -16,7 +16,7 @@ import Dropdown from "../components/Dropdown";
 
 
 
-const employees = [
+const oldemployees = [
   {
     name: "Olivia Engström",
     shifts: [
@@ -79,10 +79,11 @@ const fetchEmployees = async () => {
   }
 };
 const ScheduleScreen = ({ language, setLanguage }) => {
-  const [schedule, setSchedule] = useState(employees);
+  const [schedule, setSchedule] = useState(oldemployees);
   const [filter, setFilter] = useState([]);
   const [selectedWeek, setSelectedWeek] = useState(1);
   const [currentWeekRange, setCurrentWeekRange] = useState([1, 2, 3, 4]);
+  const [scheduleId, setScheduleId] = useState("41af9ab1-e335-4cd6-9086-0f76f2c9177d")
 
   const handleExport = () => {
     console.log("Export schedule clicked");
@@ -101,6 +102,7 @@ const ScheduleScreen = ({ language, setLanguage }) => {
   };
 
   useEffect(() => {
+    /*
     getSchedulesByEmployerId("EM1").then((res) =>{
       console.log("EM1")
       console.log(res)
@@ -109,6 +111,10 @@ const ScheduleScreen = ({ language, setLanguage }) => {
       const ems = res.data.map(schedule => schedule.schedule_id)
       console.log(ems)
       setFilter(ems)
+    })
+      */
+    generateSchedule(scheduleId).then((res) => {
+      console.log("aa", res)
     })
   }, [])
 
@@ -146,14 +152,6 @@ const ScheduleScreen = ({ language, setLanguage }) => {
               onClick={handleExport}
               sx={{ textTransform: "none" }}
             >
-              {language.create_schedule}
-            </Button>
-            <Button
-              variant="outlined"
-              color="primary"
-              onClick={handleExport}
-              sx={{ textTransform: "none" }}
-            >
               {language.export_schedule}
             </Button>
           </Box>
@@ -168,13 +166,16 @@ const ScheduleScreen = ({ language, setLanguage }) => {
           }}
         >
           <Box>
-            <Dropdown
+            {/*<Dropdown
               ml={1}
               state={filter}
               setState={setFilter}
               alias={language.schedules}
-              values={filter}
-            />
+              values={[scheduleId]}
+            />*/}
+            {
+              scheduleId
+            }
           </Box>
           <Box>
             {currentWeekRange.map((week) => (

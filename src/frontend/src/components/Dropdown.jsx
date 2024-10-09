@@ -4,7 +4,7 @@ function Dropdown(ml, state, setState, alias, values) {
   return (
     <FormControl sx={{ ml: ml }}>
       <Select
-        value={state ? state : ""}
+        value={state}
         onChange={(e) => setState(e.target.value)}
         displayEmpty
         sx={{
