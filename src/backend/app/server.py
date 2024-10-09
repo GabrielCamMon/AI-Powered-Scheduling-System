@@ -76,10 +76,10 @@ async def update_schedule(schedule_id: str, schedule: InputSchedule):
 
 # Schedule Generation Endpoint
 @app.post("/generate-schedule", response_model=AssignedSchedule)
-async def generate_schedule(schedule: InputSchedule) -> AssignedSchedule:
+async def generate_schedule(schedule_id: str) -> AssignedSchedule:
 
     # validate the schedule (so it exists in the database)
-    found_schedule = db_api.get_schedule(schedule.schedule_id)  
+    found_schedule = db_api.get_schedule(schedule_id)
     
     # check if the schedule is valid (so it exists in the database)
     if not found_schedule:
@@ -93,8 +93,8 @@ async def generate_schedule(schedule: InputSchedule) -> AssignedSchedule:
     
     # Create a AssignedSchedule object
     predicted_schedule = AssignedSchedule(
-        employer_id=schedule.employer_id,
-        schedule_id=schedule.schedule_id,
+        employer_id=found_schedule.employer_id,
+        schedule_id=found_schedule.schedule_id,
         employee_schedules=generated_schedule
     )
     
