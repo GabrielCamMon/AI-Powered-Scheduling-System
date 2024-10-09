@@ -6,11 +6,12 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
-
+.files
 node_modules
 dist
 dist-ssr
 *.local
+backend/.files/
 .yarn
 
 # Editor directories and files

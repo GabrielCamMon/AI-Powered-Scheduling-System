@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import {
   Box,
   TextField,
@@ -13,32 +13,58 @@ import {
 } from "@mui/material";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import {
-  ChainlitContext,
-  accessTokenState,
-  messagesState,
-  updateMessageById,
   useChatData,
   useChatInteract,
-  useChatMessages
+  useChatMessages,
+  useConfig,
 } from '@chainlit/react-client';
 
+import { useSetRecoilState, useRecoilState } from 'recoil';
+// import { toast } from 'sonner';
+import { v4 as uuidv4 } from 'uuid';
+import UploadButton from '../components/uploadButton';
+import { atom } from 'recoil';
 const ChatDataComponent = () => {
-  const { loading, connected, error, actions, elements } = useChatData();
-  console.log("actions", actions);
+  const { loading, connected, error, elements, tasklists } = useChatData();
   console.log("elements", elements);
-
+  // Use the data to render your component
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error connecting to chat...</p>;
   if (!connected) return <p>Disconnected...</p>;
 
-  return null; // or render something based on actions and elements
+  // Rest of your component logic
 };
+const attachmentsState = atom({
+  key: 'AttachmentsState',
+  default: []
+});
+function useUpload() {
+  const [uploading, setUploading] = useState(false);
+  const [error, setError] = useState(null);
 
+  const uploadFile = async (file) => {
+    setUploading(true);
+    try {
+      // Implement upload logic here
+      // Example: await api.upload(file);
+    } catch (err) {
+      setError(err);
+    } finally {
+      setUploading(false);
+    }
+  };
+
+  return { uploading, error, uploadFile };
+}
 const Chat = ({ language }) => {
   const [input, setInput] = useState("");
   const { sendMessage, replyMessage } = useChatInteract();
   const { messages } = useChatMessages();
   const messagesEndRef = useRef(null);
+  const { config } = useConfig();
+  const [attachments, setAttachments] = useRecoilState(attachmentsState);
+  const { uploadFile } = useChatInteract();
+  const uploadFileRef = useRef(uploadFile);
 
   useEffect(() => {
     if (messagesEndRef.current) {
@@ -46,6 +72,97 @@ const Chat = ({ language }) => {
     }
   }, [messages]);
 
+  useEffect(() => {
+    uploadFileRef.current = uploadFile;
+  }, [uploadFile]);
+
+  const fileSpec = {
+    max_size_mb: config?.features?.spontaneous_file_upload?.max_size_mb || 500,
+    max_files: config?.features?.spontaneous_file_upload?.max_files || 20,
+    accept: config?.features?.spontaneous_file_upload?.accept || ['*/*']
+  };
+  let attachements = [];
+  const onFileUpload = useCallback(
+    (payloads) => {
+      console.log('Received payloads:', payloads);
+
+      const filesArray = Array.isArray(payloads) ? payloads : [payloads];
+
+      const newAttachments = filesArray.map((file) => {
+        const id = uuidv4();
+        console.log('Processing file:', file);
+
+        if (typeof uploadFileRef.current !== 'function') {
+          console.error('uploadFileRef.current is not a function:', uploadFileRef.current);
+          return null;
+        }
+
+        const { xhr, promise } = uploadFileRef.current(file, (progress) => {
+          setAttachments((prev) =>
+            prev.map((attachment) => {
+              if (attachment.id === id) {
+                return { ...attachment, uploadProgress: progress };
+              }
+              return attachment;
+            })
+          );
+        });
+
+        promise
+          .then((res) => {
+            setAttachments((prev) =>
+              prev.map((attachment) => {
+                if (attachment.id === id) {
+                  return {
+                    ...attachment,
+                    serverId: res.id,
+                    uploaded: true,
+                    uploadProgress: 100,
+                    cancel: undefined
+                  };
+                }
+                return attachment;
+              })
+            );
+          })
+          .catch((error) => {
+            console.error(`Failed to upload ${file.name}: ${error.message}`);
+            setAttachments((prev) => prev.filter((attachment) => attachment.id !== id));
+          });
+
+        return {
+          id,
+          type: file.type,
+          name: file.name,
+          size: file.size,
+          uploadProgress: 0,
+          cancel: () => {
+            console.info(`Cancelled upload of ${file.name}`);
+            xhr.abort();
+            setAttachments((prev) => prev.filter((attachment) => attachment.id !== id));
+          },
+          remove: () => {
+            setAttachments((prev) => prev.filter((attachment) => attachment.id !== id));
+          }
+        };
+      });
+
+      const validAttachments = newAttachments.filter(attachment => attachment !== null);
+      setAttachments((prev) => [...prev, ...validAttachments]);
+    },
+    [uploadFileRef, setAttachments]
+  );
+  function onFileUploadError(error) {
+    console.error('File upload error:', error);
+    // Implement your error handling logic here
+  }
+
+  const upload = useUpload({
+    spec: fileSpec,
+    onResolved: onFileUpload,
+    onError: onFileUploadError,
+    options: { noClick: true }
+  });
   const handleSend = () => {
     const content = input.trim();
     if (content) {
@@ -54,11 +171,27 @@ const Chat = ({ language }) => {
         type: "user_message",
         output: content,
       };
-      sendMessage(message, []);
+
+      // Get the IDs of all uploaded files
+      const uploadedFileIds = attachments
+        .filter(attachment => attachment.uploaded && attachment.serverId)
+        .map(attachment => ({ id: attachment.serverId }));
+
+      sendMessage(message, uploadedFileIds);
       setInput("");
+      setAttachments([]); // Clear attachments after sending
       handleReplyMessage();
     }
   };
+  const handleFileUpload = useCallback((files) => {
+    console.log('Files uploaded:', files);
+    // Implement your file upload logic here
+  }, []);
+
+  const handleFileUploadError = useCallback((error) => {
+    console.error('File upload error:', error);
+    // Implement your error handling logic here
+  }, []);
 
   const handleReplyMessage = () => {
     const message = {
@@ -69,7 +202,7 @@ const Chat = ({ language }) => {
   };
 
   const renderMessage = (message) => {
-    if (message.output === "") return null;
+    // if (message.output === "") return null;
 
     const dateOptions = {
       hour: "2-digit",
@@ -186,6 +319,18 @@ const Chat = ({ language }) => {
               alignItems: "center",
             }}
           >
+            {attachments.length > 0 && (
+              <Box sx={{ mt: 1 }}>
+                <Typography variant="caption">Uploaded files:</Typography>
+                <List dense>
+                  {attachments.map((attachment) => (
+                    <ListItem key={attachment.id}>
+                      <ListItemText primary={attachment.name} />
+                    </ListItem>
+                  ))}
+                </List>
+              </Box>
+            )}
             <TextField
               variant="outlined"
               size="small"
@@ -205,6 +350,12 @@ const Chat = ({ language }) => {
               InputProps={{
                 endAdornment: (
                   <InputAdornment position="end">
+                    <UploadButton
+                      disabled={!config?.features?.spontaneous_file_upload?.enabled}
+                      fileSpec={fileSpec}
+                      onFileUpload={onFileUpload}
+                      onFileUploadError={onFileUploadError}
+                    />
                     <IconButton onClick={handleSend}>
                       <ArrowForwardIcon sx={{ color: "black", fontSize: "16px" }} />
                     </IconButton>

@@ -7,7 +7,7 @@ import {
 } from "@mui/material";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
-import { readAllEmployees } from "../utills/utils";
+import { getSchedulesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
 import TopicComponent from "../components/TopicComponent";
 import RedirectButton from "../routers/RedirectButton";
 import FilterBtn from "../components/FilterBtn";
@@ -99,6 +99,15 @@ const ScheduleScreen = ({ language, setLanguage }) => {
     setCurrentWeekRange(newRange);
   };
 
+  useEffect(() => {
+    getSchedulesByEmployerId("EM1").then((res) =>{
+      console.log(res)
+      const ems = res.data.map(schedule => schedule.schedule_id)
+      console.log(ems)
+      //setFilter(ems)
+    })
+  }, [])
+
   return (
     <Container maxWidth>
       <Box sx={{ my: 4 }}>
@@ -158,7 +167,7 @@ const ScheduleScreen = ({ language, setLanguage }) => {
               state={filter}
               setState={setFilter}
               alias={language.all}
-              values={["hej"]}
+              values={["test"]}
             />
           </Box>
           <Box>

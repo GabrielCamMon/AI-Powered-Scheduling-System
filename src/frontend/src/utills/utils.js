@@ -129,6 +129,10 @@ const generateSchedule = async (scheduleData) => {
   return await sendRequest("POST", "8000", "/generate-schedule", scheduleData);
 }
 
+const getSchedulesByEmployerId = async (em) => {
+  return await sendRequest("GET", "8000", `/schedules/${em}`);
+}
+
 const getFilterTypesEmployee = (employees, type) => {
   return [...new Set(employees.map(employee => employee[type]))]
 }
@@ -173,5 +177,6 @@ export {
   getFilterTypesEmployee,
   sortByName,
   applyFilterEmployee,
-  openAIChat
+  openAIChat,
+  getSchedulesByEmployerId
 }

@@ -20,6 +20,7 @@
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.2",
     "recoil": "^0.7.7",
+    "use-upload": "^1.0.4",
     "zustand": "^5.0.0-rc.2"
   },
   "devDependencies": {
