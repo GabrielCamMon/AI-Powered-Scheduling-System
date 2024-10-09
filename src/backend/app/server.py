@@ -50,6 +50,10 @@ async def get_employers():
 async def add_employer(employer: Employer):
     return db_api.add_employer(employer)
 
+@app.get("/schedules/{employer_id}", response_model=List[InputSchedule])
+async def get_schedules_by_employer_id(employer_id: str):
+    return db_api.get_schedules_by_employer_id(employer_id)
+
 # Schedule Endpoints
 @app.get("/schedules", response_model=List[InputSchedule])
 async def get_schedules():
