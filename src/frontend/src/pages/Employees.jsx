@@ -13,7 +13,7 @@ import EmployeeCounter from "../components/EmployeeCounter";
 import EmployeeRow from "../components/EmployeeRow";
 import { applyFilterEmployee, getFilterTypesEmployee, sortByName } from "../utills/utils";
 import RedirectButton from "../routers/RedirectButton";
-import { getSchedulesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
+import { getEmployeesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
 
 
 const StyledAvatar = styled(Avatar)(() => ({
@@ -29,7 +29,7 @@ const Employees = ({ language, setLanguage }) => {
   const [filterAvailability, setFilterAvailability] = useState("");
   const [sortAsc, setSortAsc] = useState(true);
   useEffect(() => {
-    readAllEmployees().then((res) => {
+    getEmployeesByEmployerId("EM1").then((res) => {
       console.log(res)
       const ems = res.data.map(employee => employee.employee_id)
       console.log(ems)

@@ -115,6 +115,9 @@ const exportScheduleAsPDF = async (scheduleId) => {
 const readAllEmployees = async () => {
   return await sendRequest("GET", "8000", "/employees");
 }
+const getEmployeesByEmployerId = async (employerId) => {
+  return await sendRequest("GET", "8000", `/employees/employer/${employerId}`);
+}
 
 const updateUser = async (userId, userData) => {
   return await sendRequest("PUT", "8000", `/employees/${userId}`, userData);
@@ -178,5 +181,6 @@ export {
   sortByName,
   applyFilterEmployee,
   openAIChat,
-  getSchedulesByEmployerId
+  getSchedulesByEmployerId,
+  getEmployeesByEmployerId
 }
