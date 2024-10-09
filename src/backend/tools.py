@@ -256,6 +256,7 @@ class EmployeesWriteTool(BaseTool):
 
         employee_data = {
             "id": id,
+            "employee_id": id,
             "name": name,
             "contact": contact,
             "phone": phone,
