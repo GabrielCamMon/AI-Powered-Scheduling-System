@@ -229,7 +229,7 @@ const Chat = ({ language }) => {
             borderRadius: "10px",
             color: message.type === "user_message" ? "black" : "white",
             padding: "8px 12px",
-            maxWidth: "45%",
+            maxWidth: "65%",
             position: "relative",
             wordWrap: "break-word",
           }}
@@ -312,6 +312,18 @@ const Chat = ({ language }) => {
         >
           <Divider />
           <ChatDataComponent />
+          {attachments.length > 0 && (
+            <Box sx={{ mt: 1 }}>
+              <Typography variant="caption">Uploaded files:</Typography>
+              <List dense>
+                {attachments.map((attachment) => (
+                  <ListItem key={attachment.id}>
+                    <ListItemText primary={attachment.name} />
+                  </ListItem>
+                ))}
+              </List>
+            </Box>
+          )}
           <Box
             sx={{
               marginTop: 4,
@@ -319,18 +331,7 @@ const Chat = ({ language }) => {
               alignItems: "center",
             }}
           >
-            {attachments.length > 0 && (
-              <Box sx={{ mt: 1 }}>
-                <Typography variant="caption">Uploaded files:</Typography>
-                <List dense>
-                  {attachments.map((attachment) => (
-                    <ListItem key={attachment.id}>
-                      <ListItemText primary={attachment.name} />
-                    </ListItem>
-                  ))}
-                </List>
-              </Box>
-            )}
+
             <TextField
               variant="outlined"
               size="small"
