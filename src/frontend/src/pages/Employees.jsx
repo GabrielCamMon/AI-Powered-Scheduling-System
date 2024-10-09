@@ -13,8 +13,7 @@ import EmployeeCounter from "../components/EmployeeCounter";
 import EmployeeRow from "../components/EmployeeRow";
 import { applyFilterEmployee, getFilterTypesEmployee, sortByName } from "../utills/utils";
 import RedirectButton from "../routers/RedirectButton";
-import { getEmployeesByEmployerId, readAllEmployees, sendRequest } from "../utills/utils";
-
+import { getEmployeesByEmployerId } from "../utills/utils";
 
 const StyledAvatar = styled(Avatar)(() => ({
   width: 97,
@@ -28,58 +27,43 @@ const Employees = ({ language, setLanguage }) => {
   const [filterTitle, setFilterTitle] = useState("");
   const [filterAvailability, setFilterAvailability] = useState("");
   const [sortAsc, setSortAsc] = useState(true);
+  const [employees, setEmployees] = useState([]);
+
   useEffect(() => {
-    getEmployeesByEmployerId("EM1").then((res) => {
-      console.log(res)
-      const ems = res.data.map(employee => employee.employee_id)
-      console.log(ems)
-      //setFilter(ems)
-    })
-  }, [])
-  const employees = [
-    {
-      id: 1,
-      name: "Irma Torres",
-      pronouns: "she/her",
-      status: "In-store, The Store",
-      location: "Stockholm, Sverige",
-      title: "CMO",
-      avatarUrl: "",
-      availability: "Full-time"
-    },
-    {
-      id: 2,
-      name: "John Doe",
-      pronouns: "he/him",
-      status: "Remote",
-      location: "London, UK",
-      title: "CFO",
-      avatarUrl: "",
-      availability: "Part-time"
-    },
-    {
-      id: 3,
-      name: "John Does",
-      pronouns: "he/him",
-      status: "Remote",
-      location: "London, UK",
-      title: "CTO",
-      avatarUrl: "",
-      availability: "Freelance"
-    },
-  ];
+    const fetchEmployees = () => {
+      getEmployeesByEmployerId("EM1").then((res) => {
+        const employeeData = res.data.map((employee) => ({
+          id: employee.employee_id,
+          name: employee.name,
+          pronouns: "they/them", // Default value as pronouns are not provided in the data
+          status: employee.role,
+          location: employee.location || "Unknown", // Default value if location is not available
+          title: employee.role,
+          avatarUrl: "", // Placeholder for avatar URL
+          availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
+        }));
+        setEmployees(employeeData);
+      });
+    };
+
+    fetchEmployees(); // Initial fetch
+
+    const intervalId = setInterval(fetchEmployees, 1000); // Poll every 1 second
+
+    return () => clearInterval(intervalId); // Clean up on unmount
+  }, []);
 
   let filterValues = {
     location: getFilterTypesEmployee(employees, "location"),
     title: getFilterTypesEmployee(employees, "title"),
-    availability: getFilterTypesEmployee(employees, "availability")
-  }
+    availability: getFilterTypesEmployee(employees, "availability"),
+  };
 
   let filteredEmployeeList = applyFilterEmployee(employees, {
     location: filterLocation,
     title: filterTitle,
-    availability: filterAvailability
-  })
+    availability: filterAvailability,
+  });
 
   const totalEmployees = employees.length;
   const filteredEmployeesCount = filteredEmployeeList.length;
@@ -117,7 +101,6 @@ const Employees = ({ language, setLanguage }) => {
             mb: 3,
           }}
         >
-
           {/* Sort Button */}
           <SortingBtn
             language={language}
@@ -167,10 +150,9 @@ const Employees = ({ language, setLanguage }) => {
                 language={language}
                 StyledAvatar={StyledAvatar}
               />
-            )
+            );
           })}
         </List>
-
       </Box>
     </Container>
   );
