@@ -52,8 +52,8 @@ const ScheduleScreen = ({ language, setLanguage }) => {
 
   useEffect(() => {
     fetchEmployees();
-    // const intervalId = setInterval(fetchEmployees, 10000); // Poll every 10 seconds
-    // return () => clearInterval(intervalId); // Clean up on unmount
+    const intervalId = setInterval(fetchEmployees, 10000); // Poll every 10 seconds
+    return () => clearInterval(intervalId); // Clean up on unmount
   }, [scheduleId]);
 
   const convertToScheduleFormat = (employees) => {
