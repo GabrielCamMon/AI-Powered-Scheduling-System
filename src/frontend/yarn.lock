@@ -188,10 +188,10 @@
     "@babel/helper-validator-identifier" "^7.25.7"
     to-fast-properties "^2.0.0"
 
-"@chainlit/react-client@^0.2.0":
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/@chainlit/react-client/-/react-client-0.2.0.tgz#0d12a1b77cd4ea4eed29bfa8dd61a25b94321aa2"
-  integrity sha512-ENfe/098X4X9Gl8LwkLwKOouixYmixL7Y9z5PWADKeHO/jlkv3WCN4/5I4a6WRmS/P6Lx/MnbDaWnVdobY+iFw==
+"@chainlit/react-client@0.1.2":
+  version "0.1.2"
+  resolved "https://registry.yarnpkg.com/@chainlit/react-client/-/react-client-0.1.2.tgz#502a9a5ca47bc1ada4f54c5048a2ab831a2bead5"
+  integrity sha512-/k4KFtfdYQ9xrKIYzUXRmd/L9n4PJmPkMLoVO6k7d6eEQpfvhbZ1SxAJ+TUX9YyVXfzVfJoII0WSkO5TjM+V5Q==
   dependencies:
     jwt-decode "^3.1.2"
     lodash "^4.17.21"

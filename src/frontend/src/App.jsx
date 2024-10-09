@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import Chat from "./pages/Chat";
 import AppRoutes from "./routers/Routes";
 import languages from "../src/assets/jsons/languages.json";
 import { RecoilRoot } from 'recoil';
