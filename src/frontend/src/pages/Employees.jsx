@@ -30,21 +30,29 @@ const Employees = ({ language, setLanguage }) => {
   const [sortAsc, setSortAsc] = useState(true);
   const [employees, setEmployees] = useState([]);
 
-  // useEffect(() => {
-  //   getEmployeesByEmployerId("EM1").then((res) => {
-  //     const employeeData = res.data.map((employee) => ({
-  //       id: employee.employee_id,
-  //       name: employee.name,
-  //       pronouns: "they/them", // Default value as pronouns are not provided in the data
-  //       status: employee.role,
-  //       location: employee.location || "Unknown", // Default value if location is not available
-  //       title: employee.role,
-  //       avatarUrl: "", // Placeholder for avatar URL
-  //       availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
-  //     }));
-  //     setEmployees(employeeData);
-  //   });
-  // }, []);
+  useEffect(() => {
+    const fetchEmployees = () => {
+      getEmployeesByEmployerId("EM1").then((res) => {
+        const employeeData = res.data.map((employee) => ({
+          id: employee.employee_id,
+          name: employee.name,
+          pronouns: "they/them", // Default value as pronouns are not provided in the data
+          status: employee.role,
+          location: employee.location || "Unknown", // Default value if location is not available
+          title: employee.role,
+          avatarUrl: "", // Placeholder for avatar URL
+          availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
+        }));
+        setEmployees(employeeData);
+      });
+    };
+
+    fetchEmployees(); // Initial fetch
+
+    const intervalId = setInterval(fetchEmployees, 10000); // Poll every 10 seconds
+
+    return () => clearInterval(intervalId); // Clean up on unmount
+  }, []);
 
   let filterValues = {
     location: getFilterTypesEmployee(employees, "location"),
