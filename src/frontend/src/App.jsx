@@ -1,16 +1,22 @@
-import { useState } from "react";
-import Chat from "./pages/Chat";
+import React, { useState } from 'react';
 import AppRoutes from "./routers/Routes";
 import languages from "../src/assets/jsons/languages.json";
-
+import { RecoilRoot } from 'recoil';
+import { ChainlitAPI, ChainlitContext } from '@chainlit/react-client';
+const CHAINLIT_SERVER_URL = 'http://localhost:8000/chainlit-tool';
+const apiClient = new ChainlitAPI(CHAINLIT_SERVER_URL, 'chainlit_tools_app');
 const App = () => {
-  const [nr, setNr] = useState(404);
-  const [openAI, setOpenAI] = useState(false);
   const [lang, setLang] = useState("en");
   const language = languages[lang];
   return (
     <>
-      <AppRoutes nr={nr} language={language} setLang={setLang} />
+      <React.StrictMode>
+        <ChainlitContext.Provider value={apiClient}>
+          <RecoilRoot>
+            <AppRoutes language={language} setLang={setLang} />
+          </RecoilRoot>
+        </ChainlitContext.Provider>
+      </React.StrictMode>
     </>
   );
 };

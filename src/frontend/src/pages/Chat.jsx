@@ -1,3 +1,4 @@
+import React, { useState, useRef, useEffect } from 'react';
 import {
   Box,
   TextField,
@@ -11,31 +12,33 @@ import {
   Container,
 } from "@mui/material";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
-import { useState, useRef, useEffect } from "react";
+import {
+  ChainlitContext,
+  accessTokenState,
+  messagesState,
+  updateMessageById,
+  useChatData,
+  useChatInteract,
+  useChatMessages
+} from '@chainlit/react-client';
 
-const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
-  const [messages, setMessages] = useState([]);
+const ChatDataComponent = () => {
+  const { loading, connected, error, actions, elements } = useChatData();
+  console.log("actions", actions);
+  console.log("elements", elements);
+
+  if (loading) return <p>Loading...</p>;
+  if (error) return <p>Error connecting to chat...</p>;
+  if (!connected) return <p>Disconnected...</p>;
+
+  return null; // or render something based on actions and elements
+};
+
+const Chat = ({ language }) => {
   const [input, setInput] = useState("");
+  const { sendMessage, replyMessage } = useChatInteract();
+  const { messages } = useChatMessages();
   const messagesEndRef = useRef(null);
-
-  const handleSend = () => {
-    if (input.trim()) {
-      // Simulate a response after sending a message
-      const newMessages = [...messages, { text: input, type: "sent" }];
-      setMessages(newMessages);
-      setInput("");
-
-      // Simulate a response from the bot
-      setTimeout(() => {
-        setMessages([...newMessages, { text: "Resposta", type: "received" }]);
-      }, 500); // Adjust the delay as needed
-    }
-  };
-
-  const handleOurButton = () => {
-    console.log(input);
-    setNr(nr + 1);
-  };
 
   useEffect(() => {
     if (messagesEndRef.current) {
@@ -43,148 +46,176 @@ const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
     }
   }, [messages]);
 
-  return (
-    <div className="chat-module">
-      <Container
-        maxWidth="md"
+  const handleSend = () => {
+    const content = input.trim();
+    if (content) {
+      const message = {
+        name: "User",
+        type: "user_message",
+        output: content,
+      };
+      sendMessage(message, []);
+      setInput("");
+      handleReplyMessage();
+    }
+  };
+
+  const handleReplyMessage = () => {
+    const message = {
+      output: 'Replying to your message',
+      type: "user_message",
+    };
+    replyMessage(message);
+  };
+
+  const renderMessage = (message) => {
+    if (message.output === "") return null;
+
+    const dateOptions = {
+      hour: "2-digit",
+      minute: "2-digit",
+    };
+    const date = new Date(message.createdAt).toLocaleTimeString(
+      undefined,
+      dateOptions
+    );
+
+    return (
+      <ListItem
+        key={message.id}
         sx={{
-          height: "100vh",
+          display: "flex",
+          flexDirection: message.type === "user_message" ? "row-reverse" : "row",
+          alignItems: "center",
+          mb: 1,
+        }}
+      >
+        <Box
+          sx={{
+            backgroundColor: message.type === "user_message" ? "#d0d0d0" : "#006C68",
+            borderRadius: "10px",
+            color: message.type === "user_message" ? "black" : "white",
+            padding: "8px 12px",
+            maxWidth: "45%",
+            position: "relative",
+            wordWrap: "break-word",
+          }}
+        >
+          <ListItemText primary={message.output} />
+          <Box
+            sx={{
+              position: "absolute",
+              bottom: "-8px",
+              left: message.type === "user_message" ? "auto" : "10px",
+              right: message.type === "user_message" ? "10px" : "auto",
+              width: 0,
+              height: 0,
+              borderLeft: "8px solid transparent",
+              borderRight: "8px solid transparent",
+              borderTop: message.type === "user_message" ? "8px solid #d0d0d0" : "8px solid #006C68",
+              borderBottom: "none",
+            }}
+          />
+        </Box>
+      </ListItem>
+    );
+  };
+
+  return (
+    <Container
+      maxWidth="md"
+      sx={{
+        height: "100vh",
+        display: "flex",
+        flexDirection: "column",
+      }}
+    >
+      <Box
+        sx={{
+          gap: 1,
+          p: 1,
+          top: 0,
+          zIndex: 1,
+          position: "sticky",
+          backgroundColor: "white",
+        }}
+      >
+        <Divider />
+      </Box>
+
+      <Box
+        sx={{
+          flex: 1,
           display: "flex",
           flexDirection: "column",
         }}
       >
         <Box
           sx={{
+            flex: 1,
+            display: "flex",
+            flexDirection: "column",
+            p: 2,
+          }}
+        >
+          <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
+            {language.chat} Chat
+          </Typography>
+          <List>
+            {messages.map((msg) => renderMessage(msg))}
+            <div ref={messagesEndRef} />
+          </List>
+        </Box>
+
+        <Box
+          sx={{
             gap: 1,
             p: 1,
-            top: 0,
+            bottom: 0,
             zIndex: 1,
             position: "sticky",
             backgroundColor: "white",
           }}
         >
           <Divider />
-        </Box>
-
-        <Box
-          sx={{
-            flex: 1,
-            display: "flex",
-            flexDirection: "column",
-          }}
-        >
+          <ChatDataComponent />
           <Box
             sx={{
-              flex: 1,
+              marginTop: 4,
               display: "flex",
-              flexDirection: "column",
-              p: 2,
+              alignItems: "center",
             }}
           >
-            <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              {language.chat} Chat
-            </Typography>
-            <List>
-              {messages.map((msg, index) => (
-                <ListItem
-                  key={index}
-                  sx={{
-                    display: "flex",
-                    flexDirection: msg.type === "sent" ? "row-reverse" : "row",
-                    alignItems: "center",
-                    mb: 1,
-                  }}
-                >
-                  <Box
-                    sx={{
-                      backgroundColor:
-                        msg.type === "sent" ? "#d0d0d0" : "#006C68", // Cinza para enviado e verde para recebido
-                      borderRadius: "10px",
-                      color: msg.type === "sent" ? "black" : "white",
-                      padding: "8px 12px",
-                      maxWidth: "45%",
-                      position: "relative",
-                      wordWrap: "break-word",
-                    }}
-                  >
-                    <ListItemText primary={msg.text} />
-                    <Box
-                      sx={{
-                        position: "absolute",
-                        bottom: "-8px",
-                        left: msg.type === "sent" ? "auto" : "10px",
-                        right: msg.type === "sent" ? "10px" : "auto",
-                        width: 0,
-                        height: 0,
-                        borderLeft: "8px solid transparent",
-                        borderRight: "8px solid transparent",
-                        borderTop:
-                          msg.type === "sent"
-                            ? "8px solid #d0d0d0"
-                            : "8px solid #006C68",
-                        borderBottom: "none",
-                      }}
-                    />
-                  </Box>
-                </ListItem>
-              ))}
-              <div ref={messagesEndRef} />
-            </List>
-          </Box>
-
-          <Box
-            sx={{
-              gap: 1,
-              p: 1,
-              bottom: 0,
-              zIndex: 1,
-              position: "sticky",
-              backgroundColor: "white",
-            }}
-          >
-            <Divider />
-            <Box
+            <TextField
+              variant="outlined"
+              size="small"
+              fullWidth
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              onKeyDown={(e) => e.key === "Enter" && handleSend()}
+              placeholder={language.message_ai}
               sx={{
-                marginTop: 4,
-                display: "flex",
-                alignItems: "center",
+                backgroundColor: "#f0f0f0",
+                fontSize: "16px",
+                borderRadius: "20px",
+                "& fieldset": {
+                  border: "none",
+                },
               }}
-            >
-              <TextField
-                variant="outlined"
-                size="small"
-                fullWidth
-                value={input}
-                onChange={(e) => setInput(e.target.value)}
-                onKeyDown={(e) => e.key === "Enter" && handleSend()}
-                placeholder={language.message_ai}
-                sx={{
-                  backgroundColor: "#f0f0f0",
-                  fontSize: "16px",
-                  borderRadius: "20px",
-                  "& fieldset": {
-                    border: "none",
-                  },
-                }}
-                slotProps={{
-                  input: {
-                    endAdornment: (
-                      <InputAdornment position="end">
-                        <IconButton onClick={handleSend}>
-                          <ArrowForwardIcon
-                            sx={{ color: "black", fontSize: "16px" }}
-                          />
-                        </IconButton>
-                      </InputAdornment>
-                    ),
-                  },
-                }}
-              />
-            </Box>
+              InputProps={{
+                endAdornment: (
+                  <InputAdornment position="end">
+                    <IconButton onClick={handleSend}>
+                      <ArrowForwardIcon sx={{ color: "black", fontSize: "16px" }} />
+                    </IconButton>
+                  </InputAdornment>
+                ),
+              }}
+            />
           </Box>
         </Box>
-      </Container>
-    </div>
+      </Box>
+    </Container>
   );
 };
 

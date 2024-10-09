@@ -25,7 +25,17 @@
       "go_to_home": "Go to Home",
       "edit": "Edit",
       "phone": "Phone",
-      "week": "Week"
+      "week": "Week",
+      "employees": "employees",
+      "weekdays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
   },
   "sv": {
 

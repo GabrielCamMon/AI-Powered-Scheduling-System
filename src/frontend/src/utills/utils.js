@@ -129,6 +129,31 @@ const generateSchedule = async (scheduleData) => {
   return await sendRequest("POST", "8000", "/generate-schedule", scheduleData);
 }
 
+const getFilterTypesEmployee = (employees, type) => {
+  return [...new Set(employees.map(employee => employee[type]))]
+}
+
+const sortByName = (employees) => {
+  return employees.sort((a, b) => a.name.localeCompare(b.name));
+};
+
+const applyFilterEmployee = (employees, filter) => {
+  let filteredEmployeeList = [];
+  let filterTypes = Object.keys(filter);
+  employees.forEach(employee => {
+    let passedFilters = 0;
+    filterTypes.forEach((filterType) => {
+      if (filter[filterType] === "" || filter[filterType] === employee[filterType]) {
+        passedFilters++;
+      }
+      if (passedFilters === filterTypes.length) {
+        filteredEmployeeList.push(employee);
+      }
+    })
+  });
+  return filteredEmployeeList;
+}
+
 export {
   sendRequest,
   addEmployee,
@@ -140,5 +165,8 @@ export {
   readAllEmployees,
   updateUser,
   readScheduleEmployee,
-  generateSchedule
+  generateSchedule,
+  getFilterTypesEmployee,
+  sortByName,
+  applyFilterEmployee
 }

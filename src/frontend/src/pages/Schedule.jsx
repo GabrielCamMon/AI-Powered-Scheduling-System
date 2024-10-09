@@ -2,26 +2,16 @@ import { useEffect, useState } from "react";
 import {
   Box,
   Container,
-  Typography,
   Button,
-  Table,
-  TableBody,
-  TableCell,
-  TableContainer,
-  TableHead,
-  TableRow,
-  Paper,
-  Avatar,
-  Chip,
-  MenuItem,
-  Select,
-  FormControl,
   IconButton,
 } from "@mui/material";
-import { Person as PersonIcon } from "@mui/icons-material";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
 import { readAllEmployees } from "../utills/utils";
+import TopicComponent from "../components/TopicComponent";
+import RedirectButton from "../routers/RedirectButton";
+import FilterBtn from "../components/FilterBtn";
+import ScheduleComponent from "../components/ScheduleComponent";
 
 
 
@@ -29,52 +19,52 @@ const employees = [
   {
     name: "Olivia Engström",
     shifts: [
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
-      { type: "Shift 2", time: "11:00-17:00", color: "#FFB100" },
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 2", time: "11:00-17:00", color: "#FFB100" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Shift 2", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 2", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
     ],
     image: "", // URL da imagem (vazia para teste)
   },
   {
     name: "Ibrahim Ali",
     shifts: [
-      { type: "Shift 2", time: "11:00-17:00", color: "#FFB100" },
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 2", time: "11:00-17:00", color: "#FFB100" },
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 1", time: "11:00-17:00", color: "#FFB100" },
+      { type: "Shift 2", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 2", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 1", time: "11:00-17:00", color: "#00CCFF" },
     ],
     image: "https://via.placeholder.com/40",
   },
   {
     name: "Irma Torres",
     shifts: [
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
-      { type: "Shift 2", time: "11:00-17:00", color: "#FFB100" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 2", time: "11:00-17:00", color: "#FFB100" },
-      { type: "Shift 1", time: "17:00-22:00", color: "#CCCCCC" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Shift 2", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 2", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 1", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
     ],
     image: "",
   },
   {
     name: "Peter Dahl",
     shifts: [
-      { type: "Shift 1", time: "11:00-17:00", color: "#CCCCCC" },
-      { type: "Shift 2", time: "17:00-22:00", color: "#FFB100" },
-      { type: "Shift 1", time: "11:00-17:00", color: "#CCCCCC" },
-      { type: "Shift 2", time: "17:00-22:00", color: "#FFB100" },
-      { type: "Unavailable", time: "All day", color: "#006C68" },
-      { type: "Shift 1", time: "11:00-17:00", color: "#CCCCCC" },
-      { type: "Shift 2", time: "17:00-22:00", color: "#FFB100" },
+      { type: "Shift 1", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 2", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Shift 1", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 2", time: "17:00-22:00", color: "#00CCFF" },
+      { type: "Unavailable", time: "All day", color: "#CCCCCC" },
+      { type: "Shift 1", time: "11:00-17:00", color: "#00CCFF" },
+      { type: "Shift 2", time: "17:00-22:00", color: "#00CCFF" },
     ],
     image: "https://via.placeholder.com/40",
   },
@@ -90,13 +80,8 @@ const fetchEmployees = async () => {
 const ScheduleScreen = ({ language, setLanguage }) => {
   const [schedule, setSchedule] = useState(employees);
   const [filter, setFilter] = useState("");
-  const [monthYear, setMonthYear] = useState("Jun 2024");
   const [selectedWeek, setSelectedWeek] = useState(1);
   const [currentWeekRange, setCurrentWeekRange] = useState([1, 2, 3, 4]);
-
-  const handleAddEmployee = () => {
-    console.log("Add employee clicked");
-  };
 
   const handleExport = () => {
     console.log("Export schedule clicked");
@@ -124,24 +109,22 @@ const ScheduleScreen = ({ language, setLanguage }) => {
             alignItems: "center",
           }}
         >
-          <Box>
-            <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              {language.manage_your_schedule}
-            </Typography>
-            <Typography variant="subtitle1" gutterBottom>
-              {language.how_would_you_schedule}
-            </Typography>
-          </Box>
-          <Box>
+          <TopicComponent
+            topic={language.manage_your_schedule}
+            subtopic={language.how_would_you_schedule}
+          />
+          <Box
+            sx={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+            }}
+          >
             <Button onClick={() => readAllEmployees()}>Fetch Employees</Button>
-            <Button
-              variant="contained"
-              color="primary"
-              onClick={handleAddEmployee}
-              sx={{ textTransform: "none", mr: 1 }}
-            >
-              {language.add_employee}
-            </Button>
+            <RedirectButton
+              to="/employees/addemployees"
+              text={language.add_employee}
+            />
             <Button
               variant="outlined"
               color="primary"
@@ -162,44 +145,13 @@ const ScheduleScreen = ({ language, setLanguage }) => {
           }}
         >
           <Box>
-            <FormControl>
-              <Select
-                value={filter}
-                onChange={(e) => setFilter(e.target.value)}
-                displayEmpty
-                sx={{
-                  backgroundColor: "transparent",
-                  border: "none",
-                  boxShadow: "none",
-                  "& .MuiOutlinedInput-notchedOutline": { border: 0 },
-                }}
-                renderValue={(selected) => (selected ? selected : "Filter")}
-              >
-                <MenuItem value="">
-                  <em>{language.all}</em>
-                </MenuItem>
-                <MenuItem value="Shift 1">Shift 1</MenuItem>
-                <MenuItem value="Shift 2">Shift 2</MenuItem>
-                <MenuItem value="Unavailable">Unavailable</MenuItem>
-              </Select>
-            </FormControl>
-
-            <FormControl>
-              <Select
-                value={monthYear}
-                onChange={(e) => setMonthYear(e.target.value)}
-                sx={{
-                  backgroundColor: "transparent",
-                  border: "none",
-                  boxShadow: "none",
-                  "& .MuiOutlinedInput-notchedOutline": { border: 0 },
-                }}
-              >
-                <MenuItem value="Jun 2024">Jun 2024</MenuItem>
-                <MenuItem value="Jul 2024">Jul 2024</MenuItem>
-                <MenuItem value="Aug 2024">Aug 2024</MenuItem>
-              </Select>
-            </FormControl>
+            <FilterBtn
+              ml={1}
+              state={filter}
+              setState={setFilter}
+              alias={language.all}
+              values={["hej"]}
+            />
           </Box>
           <Box>
             {currentWeekRange.map((week) => (
@@ -228,72 +180,11 @@ const ScheduleScreen = ({ language, setLanguage }) => {
           </Box>
         </Box>
 
-        <TableContainer
-          component={Paper}
-          sx={{
-            mt: 3
-          }}
-        >
-          <Table>
-            <TableHead>
-              <TableRow>
-                <TableCell>Week</TableCell>
-                <TableCell>Mon 1</TableCell>
-                <TableCell>Tue 2</TableCell>
-                <TableCell>Wed 3</TableCell>
-                <TableCell>Thu 4</TableCell>
-                <TableCell>Fri 5</TableCell>
-                <TableCell>Sat 6</TableCell>
-                <TableCell>Sun 7</TableCell>
-              </TableRow>
-            </TableHead>
-            <TableBody>
-              {schedule.map((employee, index) => (
-                <TableRow key={index} sx={{ borderBottom: "1px solid #ddd" }}>
-                  <TableCell
-                    sx={{
-                      display: "flex",
-                      alignItems: "center",
-                      borderBottom: "none",
-                      paddingRight: 0,
-                    }}
-                  >
-                    <Avatar
-                      alt={employee.name}
-                      src={employee.image || undefined}
-                      sx={{ width: 40, height: 40, mr: 1, borderRadius: 0 }}
-                    >
-                      <PersonIcon />
-                    </Avatar>
-                    {employee.name}
-                  </TableCell>
-                  {employee.shifts.map((shift, i) => (
-                    <TableCell key={i} sx={{ padding: 0, margin: 0 }}>
-                      <Chip
-                        label={
-                          <>
-                            <div>{shift.type}</div>
-                            <div style={{ color: "gray" }}>{shift.time}</div>
-                          </>
-                        }
-                        sx={{
-                          height: "auto",
-                          width: "120px",
-                          fontSize: "16px",
-                          backgroundColor: `${shift.color}26`,
-                          border: `2px solid ${shift.color}`,
-                          borderRadius: "8px",
-                          paddingY: 0.5,
-                          margin: 0
-                        }}
-                      />
-                    </TableCell>
-                  ))}
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </TableContainer>
+        <ScheduleComponent
+          schedule={schedule}
+          language={language}
+          weeknumber={selectedWeek}
+        />
       </Box>
     </Container>
   );

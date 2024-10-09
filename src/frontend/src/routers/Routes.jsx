@@ -5,11 +5,21 @@ import Schedule from "../pages/Schedule";
 import Employees from "../pages/Employees";
 import EmployeeProfile from "../pages/EmployeeProfile";
 import SidebarLayout from "../components/SidebarLayout";
+import { useEffect } from "react";
 
+import { sessionState, useChatSession } from "@chainlit/react-client";
+import { useRecoilValue } from "recoil";
 import NotFound from "../pages/Notfound";
 import ChatRouter from "./ChatRouter";
-
-const AppRoutes = ({ nr, language, setLang }) => {
+const CHAINLIT_SERVER = "http://localhost:8000/chainlit-tool"
+const userEnv = {
+  /* user environment variables */
+};
+const AppRoutes = ({ language, setLang }) => {
+  const { connect } = useChatSession();
+  useEffect(() => {
+    connect({ userEnv, });
+  }, [connect]);
   return (
     <Router>
       <SidebarLayout>
@@ -45,7 +55,7 @@ const AppRoutes = ({ nr, language, setLang }) => {
           />
           <Route
             path="*"
-            element={<NotFound language={language} setLang={setLang} nr={nr} />}
+            element={<NotFound language={language} setLang={setLang} />}
           />
         </Routes>
       </SidebarLayout>
