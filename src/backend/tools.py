@@ -269,7 +269,7 @@ class EmployeesWriteTool(BaseTool):
     async def _arun(
         self, id: str, name: str, contact: str, phone: str, role: str, employer_id: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
     ) -> Any:
-        return await self._run(id, name, contact, phone, role, run_manager)
+        return await self._run(id, name, contact, phone, role, employer_id, run_manager)
 
 class EmployersReadTool(BaseTool):
     """Tool to read data from the Employers collection in Firestore."""
