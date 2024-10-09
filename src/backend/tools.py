@@ -17,9 +17,11 @@ from db.api import FirestoreAPI
 import pandas as pd
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.messages import HumanMessage
+from typing import List
+from models.dbModels import WeeklyAvailability, Availability, TimeRange
 
 
-from datetime import timezone
+from datetime import timezone, datetime, timedelta
 cred = credentials.Certificate(Path(__file__).parent / 'db' / 'scheduling-sys-db-firebase.json')
 try:
     firebase_admin.initialize_app(cred)
@@ -34,7 +36,6 @@ llm = ChatGoogleGenerativeAI(model="gemini-1.5-pro", )
 
 
 
-from datetime import datetime
 
 class FirestoreBaseTool:
     """Base tool for interacting with Firestore."""
@@ -64,6 +65,8 @@ class FirestoreBaseTool:
     @staticmethod
     async def _create_firestore(collection: str, data: Dict[str, Any]) -> bool:
         try:
+            print("DATA FOR CREATE")
+            print(data)
             doc_ref = db.collection(collection).document()
             doc_ref.set(data)
             return True
@@ -138,9 +141,6 @@ class GenerateScheduleTool(BaseTool):
                     shift_duration_hours: int, total_employees: int) -> List[str]:
         return self._run(employer_id, start_date, end_date, shift_duration_hours, 
                          total_employees)
-from datetime import datetime
-from typing import List
-from models.dbModels import WeeklyAvailability, Availability, TimeRange
 
 class EmployeeCreationInput(BaseModel):
     id: str = Field(description="Internal ID for the employee.")
@@ -241,16 +241,16 @@ class EmployeesWriteTool(BaseTool):
         for i in range(7):
             weekly_availability.append(WeeklyAvailability(
                 time_range=TimeRange(
-                    start_time=datetime.time(hour=i*2, minute=0),
-                    end_time=datetime.time(hour=i*2+8, minute=0),
-                    start_date=datetime.date.today(hour=2),
-                    end_date=datetime.date.today(hour=22)
-                ),  
+                        start_time=datetime.now(timezone.utc),
+                        end_time=datetime.now(timezone.utc) + timedelta(days=7),
+                        start_date=datetime.now(timezone.utc),
+                        end_date=datetime.now(timezone.utc) + timedelta(days=7)
+                    ),
                 availabilities=[Availability(
                     day=day_list[i],
                     shift_availability=[True, False, True]
                 )]
-            ))
+            ).model_dump())
 
 
         employee_data = {
