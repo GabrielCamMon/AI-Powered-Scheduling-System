@@ -17,7 +17,7 @@ def generate_sample_data(num_employees=50):
             "contact": f"employee{i+1}@example.com",
             "phone": f"+1-555-{random.randint(100, 999)}-{random.randint(1000, 9999)}",
             "role": random.choice(roles),
-            "employer_id": "EMP001",  # Assuming all employees belong to the same employer
+            "employer_id": "EM1",  # Assuming all employees belong to the same employer
         }
         employees.append(employee)
     
