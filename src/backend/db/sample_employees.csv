@@ -1,0 +1,51 @@
+id,name,contact,phone,role,employer_id
+EMP001,Employee 1,employee1@example.com,+1-555-509-1474,Customer Service,EMP001
+EMP002,Employee 2,employee2@example.com,+1-555-912-4089,Customer Service,EMP001
+EMP003,Employee 3,employee3@example.com,+1-555-413-4201,Cashier,EMP001
+EMP004,Employee 4,employee4@example.com,+1-555-894-9645,Sales Associate,EMP001
+EMP005,Employee 5,employee5@example.com,+1-555-795-7878,Cashier,EMP001
+EMP006,Employee 6,employee6@example.com,+1-555-164-1861,Cashier,EMP001
+EMP007,Employee 7,employee7@example.com,+1-555-828-8413,Stock Clerk,EMP001
+EMP008,Employee 8,employee8@example.com,+1-555-537-6766,Sales Associate,EMP001
+EMP009,Employee 9,employee9@example.com,+1-555-836-6607,Stock Clerk,EMP001
+EMP010,Employee 10,employee10@example.com,+1-555-602-6749,Cashier,EMP001
+EMP011,Employee 11,employee11@example.com,+1-555-771-3533,Sales Associate,EMP001
+EMP012,Employee 12,employee12@example.com,+1-555-925-2595,Stock Clerk,EMP001
+EMP013,Employee 13,employee13@example.com,+1-555-673-8601,Sales Associate,EMP001
+EMP014,Employee 14,employee14@example.com,+1-555-953-9498,Sales Associate,EMP001
+EMP015,Employee 15,employee15@example.com,+1-555-870-5608,Stock Clerk,EMP001
+EMP016,Employee 16,employee16@example.com,+1-555-734-7727,Manager,EMP001
+EMP017,Employee 17,employee17@example.com,+1-555-791-3508,Customer Service,EMP001
+EMP018,Employee 18,employee18@example.com,+1-555-309-5312,Stock Clerk,EMP001
+EMP019,Employee 19,employee19@example.com,+1-555-179-5302,Stock Clerk,EMP001
+EMP020,Employee 20,employee20@example.com,+1-555-960-7851,Stock Clerk,EMP001
+EMP021,Employee 21,employee21@example.com,+1-555-153-7345,Customer Service,EMP001
+EMP022,Employee 22,employee22@example.com,+1-555-623-2392,Sales Associate,EMP001
+EMP023,Employee 23,employee23@example.com,+1-555-538-7557,Manager,EMP001
+EMP024,Employee 24,employee24@example.com,+1-555-460-9829,Customer Service,EMP001
+EMP025,Employee 25,employee25@example.com,+1-555-860-2477,Stock Clerk,EMP001
+EMP026,Employee 26,employee26@example.com,+1-555-336-1951,Stock Clerk,EMP001
+EMP027,Employee 27,employee27@example.com,+1-555-498-3619,Sales Associate,EMP001
+EMP028,Employee 28,employee28@example.com,+1-555-121-6341,Sales Associate,EMP001
+EMP029,Employee 29,employee29@example.com,+1-555-192-3003,Sales Associate,EMP001
+EMP030,Employee 30,employee30@example.com,+1-555-506-2968,Manager,EMP001
+EMP031,Employee 31,employee31@example.com,+1-555-956-9714,Cashier,EMP001
+EMP032,Employee 32,employee32@example.com,+1-555-259-4530,Stock Clerk,EMP001
+EMP033,Employee 33,employee33@example.com,+1-555-231-3501,Stock Clerk,EMP001
+EMP034,Employee 34,employee34@example.com,+1-555-160-6756,Cashier,EMP001
+EMP035,Employee 35,employee35@example.com,+1-555-296-2167,Manager,EMP001
+EMP036,Employee 36,employee36@example.com,+1-555-967-1062,Cashier,EMP001
+EMP037,Employee 37,employee37@example.com,+1-555-948-8717,Customer Service,EMP001
+EMP038,Employee 38,employee38@example.com,+1-555-495-6769,Stock Clerk,EMP001
+EMP039,Employee 39,employee39@example.com,+1-555-728-5598,Manager,EMP001
+EMP040,Employee 40,employee40@example.com,+1-555-752-7939,Cashier,EMP001
+EMP041,Employee 41,employee41@example.com,+1-555-380-7468,Cashier,EMP001
+EMP042,Employee 42,employee42@example.com,+1-555-159-8660,Sales Associate,EMP001
+EMP043,Employee 43,employee43@example.com,+1-555-354-4969,Sales Associate,EMP001
+EMP044,Employee 44,employee44@example.com,+1-555-283-2936,Stock Clerk,EMP001
+EMP045,Employee 45,employee45@example.com,+1-555-131-9676,Sales Associate,EMP001
+EMP046,Employee 46,employee46@example.com,+1-555-289-4448,Customer Service,EMP001
+EMP047,Employee 47,employee47@example.com,+1-555-302-9608,Customer Service,EMP001
+EMP048,Employee 48,employee48@example.com,+1-555-846-4228,Manager,EMP001
+EMP049,Employee 49,employee49@example.com,+1-555-133-4662,Customer Service,EMP001
+EMP050,Employee 50,employee50@example.com,+1-555-782-8983,Manager,EMP001
