@@ -67,8 +67,9 @@ class FirestoreBaseTool:
         try:
             print("DATA FOR CREATE")
             print(data)
-            doc_ref = db.collection(collection).document()
+            doc_ref = db.collection(collection).document(data.get("id"))
             doc_ref.set(data)
+
             return True
         except Exception as e:
             raise ToolException(f"Failed to create document in Firestore: {e}")
@@ -91,7 +92,6 @@ class FirestoreBaseTool:
             return True
         except Exception as e:
             raise ToolException(f"Failed to delete document from Firestore: {e}")
-
 
 from app_ortools import ShiftScheduler
 from typing import List, Dict, Any
@@ -175,7 +175,7 @@ class EmployerCreationInput(BaseModel):
     contact: str = Field(description="Contact information of the employer.")
 
 class SchedulesReadInput(BaseModel):
-    field: str = Field(description="Field to query in the Schedules collection.")
+    field: str = Field(description="Field to query in the Schedules collection. E.g. employer_id, schedule_id")
     value: str = Field(description="Value to match in the specified field.")
 
 class ScheduleCreationInput(BaseModel):
@@ -256,6 +256,7 @@ class EmployeesWriteTool(BaseTool):
 
         employee_data = {
             "id": id,
+            "employee_id": id,
             "name": name,
             "contact": contact,
             "phone": phone,
@@ -269,7 +270,7 @@ class EmployeesWriteTool(BaseTool):
     async def _arun(
         self, id: str, name: str, contact: str, phone: str, role: str, employer_id: str, run_manager: Optional[AsyncCallbackManagerForToolRun] = None
     ) -> Any:
-        return await self._run(id, name, contact, phone, role, run_manager)
+        return await self._run(id, name, contact, phone, role, employer_id, run_manager)
 
 class EmployersReadTool(BaseTool):
     """Tool to read data from the Employers collection in Firestore."""
@@ -489,6 +490,41 @@ class CSVXLSXProcessTool(BaseTool):
             matching_fields = set(headers) & employee_fields
             
             is_employee_data = len(matching_fields) / len(employee_fields) > 0.5  # If more than 50% fields match
+
+            # Upload the data to the database
+            for index, row in df.iterrows():
+
+
+                # randomly generate the weekly availabilities   
+                weekly_availability = []
+
+                day_list = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+                for i in range(7):
+                    weekly_availability.append(WeeklyAvailability(
+                        time_range=TimeRange(
+                            start_time=datetime.now(timezone.utc),
+                            end_time=datetime.now(timezone.utc) + timedelta(days=7),
+                            start_date=datetime.now(timezone.utc),
+                            end_date=datetime.now(timezone.utc) + timedelta(days=7)
+                        ),
+                        availabilities=[Availability(
+                            day=day_list[i],
+                            shift_availability=[True, False, True]
+                        )]
+                    ).model_dump()) 
+
+
+                employee_data = {
+                    "id": row.get("id"),
+                    "employee_id": row.get("id"),
+                    "name": row.get("name"),
+                    "contact": row.get("contact"),
+                    "phone": row.get("phone"),
+                    "role": row.get("role"),
+                    "employer_id": row.get("employer_id"),
+                    "availability": weekly_availability
+                }
+                FirestoreBaseTool._create_firestore("Employees", employee_data)
 
             return {
                 "headers": headers,

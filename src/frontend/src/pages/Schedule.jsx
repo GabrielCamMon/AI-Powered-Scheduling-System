@@ -2,18 +2,15 @@ import { useEffect, useState } from "react";
 import { Box, Container, Button, IconButton } from "@mui/material";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
-import {
-  getSchedulesByEmployerId,
-  readAllEmployees,
-  sendRequest,
-} from "../utills/utils";
+
+import { generateSchedule, readAllEmployees } from "../utills/utils";
 import TopicComponent from "../components/TopicComponent";
 import RedirectButton from "../routers/RedirectButton";
 import FilterBtn from "../components/FilterBtn";
 import ScheduleComponent from "../components/ScheduleComponent";
 import Dropdown from "../components/Dropdown";
 
-const employees = [
+const oldemployees = [
   {
     name: "Olivia Engström",
     shifts: [
@@ -76,10 +73,13 @@ const fetchEmployees = async () => {
   }
 };
 const ScheduleScreen = ({ language, setLanguage }) => {
-  const [schedule, setSchedule] = useState(employees);
+  const [schedule, setSchedule] = useState(oldemployees);
   const [filter, setFilter] = useState([]);
   const [selectedWeek, setSelectedWeek] = useState(1);
   const [currentWeekRange, setCurrentWeekRange] = useState([1, 2, 3, 4]);
+  const [scheduleId, setScheduleId] = useState(
+    "01837d1b-03e6-4108-80e6-36974c355d67"
+  );
 
   const handleExport = () => {
     console.log("Export schedule clicked");
@@ -98,14 +98,19 @@ const ScheduleScreen = ({ language, setLanguage }) => {
   };
 
   useEffect(() => {
-    getSchedulesByEmployerId("EM1").then((res) => {
-      console.log("EM1");
-      console.log(res);
-      console.log("EM1");
-      console.log(res);
-      const ems = res.data.map((schedule) => schedule.schedule_id);
-      console.log(ems);
-      setFilter(ems);
+    /*
+    getSchedulesByEmployerId("EM1").then((res) =>{
+      console.log("EM1")
+      console.log(res)
+      console.log("EM1")
+      console.log(res)
+      const ems = res.data.map(schedule => schedule.schedule_id)
+      console.log(ems)
+      setFilter(ems)
+    })
+      */
+    generateSchedule(scheduleId).then((res) => {
+      console.log("aa", res);
     });
   }, []);
 
@@ -136,7 +141,6 @@ const ScheduleScreen = ({ language, setLanguage }) => {
               to="/employees/addemployees"
               text={language.add_employee}
             />
-
             <Button
               variant="outlined"
               color="primary"
@@ -157,13 +161,14 @@ const ScheduleScreen = ({ language, setLanguage }) => {
           }}
         >
           <Box>
-            <Dropdown
+            {/*<Dropdown
               ml={1}
               state={filter}
               setState={setFilter}
               alias={language.schedules}
-              values={filter}
-            />
+              values={[scheduleId]}
+            />*/}
+            {scheduleId}
           </Box>
           <Box>
             {currentWeekRange.map((week) => (

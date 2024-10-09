@@ -1,9 +1,10 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Box,
   Container,
   Avatar,
   List,
+  Typography,
 } from "@mui/material";
 import { styled } from "@mui/material/styles";
 import TopicComponent from "../components/TopicComponent";
@@ -13,6 +14,7 @@ import EmployeeCounter from "../components/EmployeeCounter";
 import EmployeeRow from "../components/EmployeeRow";
 import { applyFilterEmployee, getFilterTypesEmployee, sortByName } from "../utills/utils";
 import RedirectButton from "../routers/RedirectButton";
+import { getEmployeesByEmployerId } from "../utills/utils";
 
 const StyledAvatar = styled(Avatar)(() => ({
   width: 97,
@@ -21,60 +23,52 @@ const StyledAvatar = styled(Avatar)(() => ({
   marginRight: 16,
 }));
 
-const Employees = ({language, setLanguage}) => {
+const Employees = ({ language, setLanguage }) => {
   const [filterLocation, setFilterLocation] = useState("");
   const [filterTitle, setFilterTitle] = useState("");
   const [filterAvailability, setFilterAvailability] = useState("");
   const [sortAsc, setSortAsc] = useState(true);
+  const [employees, setEmployees] = useState([]);
 
-  const employees = [
-    {
-      id: 1,
-      name: "Irma Torres",
-      pronouns: "she/her",
-      status: "In-store, The Store",
-      location: "Stockholm, Sverige",
-      title: "CMO",
-      avatarUrl: "",
-      availability: "Full-time"
-    },
-    {
-      id: 2,
-      name: "John Doe",
-      pronouns: "he/him",
-      status: "Remote",
-      location: "London, UK",
-      title: "CFO",
-      avatarUrl: "",
-      availability: "Part-time"
-    },
-    {
-      id: 3,
-      name: "John Does",
-      pronouns: "he/him",
-      status: "Remote",
-      location: "London, UK",
-      title: "CTO",
-      avatarUrl: "",
-      availability: "Freelance"
-    },
-  ];
+  useEffect(() => {
+    const fetchEmployees = () => {
+      getEmployeesByEmployerId("EM1").then((res) => {
+        const employeeData = res.data.map((employee) => ({
+          id: employee.employee_id,
+          name: employee.name,
+          pronouns: "they/them", // Default value as pronouns are not provided in the data
+          status: employee.role,
+          location: employee.location || "Unknown", // Default value if location is not available
+          title: employee.role,
+          avatarUrl: "", // Placeholder for avatar URL
+          availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
+        }));
+        setEmployees(employeeData);
+      });
+    };
+
+    fetchEmployees(); // Initial fetch
+
+    const intervalId = setInterval(fetchEmployees, 10000); // Poll every 10 seconds
+
+    return () => clearInterval(intervalId); // Clean up on unmount
+  }, []);
 
   let filterValues = {
     location: getFilterTypesEmployee(employees, "location"),
     title: getFilterTypesEmployee(employees, "title"),
-    availability: getFilterTypesEmployee(employees, "availability")
-  }
+    availability: getFilterTypesEmployee(employees, "availability"),
+  };
 
   let filteredEmployeeList = applyFilterEmployee(employees, {
     location: filterLocation,
     title: filterTitle,
-    availability: filterAvailability
-  })
+    availability: filterAvailability,
+  });
 
   const totalEmployees = employees.length;
   const filteredEmployeesCount = filteredEmployeeList.length;
-  
+
   let alphabeticalList = sortByName(filteredEmployeeList);
   if (!sortAsc) {
     alphabeticalList = alphabeticalList.reverse();
@@ -108,14 +102,13 @@ const Employees = ({language, setLanguage}) => {
             mb: 3,
           }}
         >
-          
           {/* Sort Button */}
           <SortingBtn
             language={language}
             sortAsc={sortAsc}
             setSortAsc={setSortAsc}
           />
-          
+
           {/* Filter Selects */}
           <FilterBtn
             ml={1}
@@ -149,19 +142,24 @@ const Employees = ({language, setLanguage}) => {
           />
         </Box>
 
-        <List>
-          {alphabeticalList.map((employee, i) => {
-            return (
-              <EmployeeRow
-                key={i}
-                employee={employee}
-                language={language}
-                StyledAvatar={StyledAvatar}
-              />
-            )
-          })}
-        </List>
-
+        {alphabeticalList.length === 0 ? (
+          <Typography variant="h6" align="center" sx={{ mt: 4 }}>
+            No employees found, ask the chat to add employees
+          </Typography>
+        ) : (
+          <List>
+            {alphabeticalList.map((employee, i) => {
+              return (
+                <EmployeeRow
+                  key={i}
+                  employee={employee}
+                  language={language}
+                  StyledAvatar={StyledAvatar}
+                />
+              );
+            })}
+          </List>
+        )}
       </Box>
     </Container>
   );

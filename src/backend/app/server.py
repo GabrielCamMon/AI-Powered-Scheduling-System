@@ -88,14 +88,23 @@ async def update_schedule(schedule_id: str, schedule: InputSchedule):
 async def generate_schedule(schedule_id: str) -> AssignedSchedule:
 
     # validate the schedule (so it exists in the database)
-    found_schedule = db_api.get_schedule(schedule_id)
+    found_schedule = db_api.get_schedule_by_id(schedule_id)
     
     # check if the schedule is valid (so it exists in the database)
     if not found_schedule:
         raise HTTPException(status_code=400, detail="Valid Schedule ID is required")
 
-    # Generate schedule using ortools
-    scheduler = ShiftScheduler(db_api.get_employees(EmployeesFilter(employer_id=found_schedule.employer_id)))
+    # Generate schedule using ShiftScheduler
+    employees = db_api.get_employees(EmployeesFilter(employer_id=found_schedule.employer_id))
+    employees = [employee.model_dump() for employee in employees]
+
+    scheduler = ShiftScheduler(
+        employees,
+        start_date=found_schedule.start_date,
+        end_date=found_schedule.end_date,
+        shift_duration_hours=found_schedule.shift_duration,
+        total_employees=len(employees)
+    )
 
     # get the weekly availability of all employees
     generated_schedule = scheduler.create_shift_schedule()
@@ -104,6 +113,7 @@ async def generate_schedule(schedule_id: str) -> AssignedSchedule:
     predicted_schedule = AssignedSchedule(
         employer_id=found_schedule.employer_id,
         schedule_id=found_schedule.schedule_id,
+        name="Generated | " + found_schedule.name,
         employee_schedules=generated_schedule
     )
     

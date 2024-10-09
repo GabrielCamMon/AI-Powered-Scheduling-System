@@ -4,7 +4,7 @@ const sendRequest = async (met, server = "8000", route, dat, params = []) => {
     const value = param[key];
     return `${encodeURIComponent(key)}=${encodeURIComponent(value)}`;
   }).join('&');
-  const url = "http://localhost:" + server + route + "?" + query;
+  const url = "http://localhost:" + server + route + query;
   if (met === "GET") {
     try {
       const response = await fetch(url, {
@@ -115,6 +115,9 @@ const exportScheduleAsPDF = async (scheduleId) => {
 const readAllEmployees = async () => {
   return await sendRequest("GET", "8000", "/employees");
 }
+const getEmployeesByEmployerId = async (employerId) => {
+  return await sendRequest("GET", "8000", `/employees/employer/${employerId}`);
+}
 
 const updateUser = async (userId, userData) => {
   return await sendRequest("PUT", "8000", `/employees/${userId}`, userData);
@@ -126,7 +129,7 @@ const readScheduleEmployee = async (employeeId) => {
 }
 
 const generateSchedule = async (scheduleData) => {
-  return await sendRequest("POST", "8000", "/generate-schedule", scheduleData);
+  return await sendRequest("POST", "8000", `/generate-schedule?schedule_id=${scheduleData}`);
 }
 
 const getSchedulesByEmployerId = async (em) => {
@@ -178,5 +181,6 @@ export {
   sortByName,
   applyFilterEmployee,
   openAIChat,
-  getSchedulesByEmployerId
+  getSchedulesByEmployerId,
+  getEmployeesByEmployerId
 }
