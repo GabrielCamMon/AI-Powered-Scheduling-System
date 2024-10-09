@@ -38,6 +38,7 @@ const Chat = ({ language }) => {
   const [input, setInput] = useState("");
   const { sendMessage, replyMessage } = useChatInteract();
   const { messages } = useChatMessages();
+  console.log("messages", messages)
   const messagesEndRef = useRef(null);
 
   useEffect(() => {
@@ -69,7 +70,7 @@ const Chat = ({ language }) => {
   };
 
   const renderMessage = (message) => {
-    if (message.output === "") return null;
+    // if (message.output === "") return null;
 
     const dateOptions = {
       hour: "2-digit",
