@@ -12,24 +12,37 @@ import {
 } from "@mui/material";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { useState, useRef, useEffect } from "react";
+import { useChatSession, useChatMessages, useChatInteract } from '@chainlit/react-client';
 
 const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
+  const { sendMessage, replyMessage } = useChatInteract();
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const messagesEndRef = useRef(null);
+  const { connect, disconnect, chatProfile, setChatProfile } = useChatSession();
+  const { testMessages, firstUserMessage } = useChatMessages();
+  console.log("testMessages", testMessages)
+  console.log("firstUserMessage", firstUserMessage)
+  // Connect to the WebSocket server
+  useEffect(() => {
+    connect({
+      userEnv: {
+        /* user environment variables */
+      },
+    });
 
-  const handleSend = () => {
-    if (input.trim()) {
-      // Simulate a response after sending a message
-      const newMessages = [...messages, { text: input, type: "sent" }];
-      setMessages(newMessages);
-      setInput("");
-
-      // Simulate a response from the bot
-      setTimeout(() => {
-        setMessages([...newMessages, { text: "Resposta", type: "received" }]);
-      }, 500); // Adjust the delay as needed
-    }
+    return () => {
+      // disconnect();
+    };
+  }, []);
+  const handleSendMessage = () => {
+    const message = { output: input, id: crypto.randomUUID() };
+    let test = sendMessage(message);
+    console.log("replyMessage")
+    console.log(message)
+    console.log(test)
+    setInput("");
+    setMessages([...messages, message]);
   };
 
   const handleOurButton = () => {
@@ -156,7 +169,7 @@ const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
                 fullWidth
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                onKeyDown={(e) => e.key === "Enter" && handleSend()}
+                onKeyDown={(e) => e.key === "Enter" && handleSendMessage()}
                 placeholder={language.message_ai}
                 sx={{
                   backgroundColor: "#f0f0f0",
@@ -170,7 +183,7 @@ const Chat = ({ nr, setNr, setOpenAI, language, setLang }) => {
                   input: {
                     endAdornment: (
                       <InputAdornment position="end">
-                        <IconButton onClick={handleSend}>
+                        <IconButton onClick={handleSendMessage}>
                           <ArrowForwardIcon
                             sx={{ color: "black", fontSize: "16px" }}
                           />
