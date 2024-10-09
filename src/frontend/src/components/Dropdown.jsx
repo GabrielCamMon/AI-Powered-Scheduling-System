@@ -1,16 +1,10 @@
-import {
-  Select,
-  MenuItem,
-  FormControl,
-} from "@mui/material";
+import { Select, MenuItem, FormControl } from "@mui/material";
 
 function Dropdown(ml, state, setState, alias, values) {
   return (
     <FormControl sx={{ ml: ml }}>
       <Select
-        value={
-          state ? state : ""
-        }
+        value={state ? state : ""}
         onChange={(e) => setState(e.target.value)}
         displayEmpty
         sx={{
@@ -24,21 +18,17 @@ function Dropdown(ml, state, setState, alias, values) {
         <MenuItem value="">
           <em>{alias}</em>
         </MenuItem>
-        {
+        {values &&
           values.map((value, i) => {
             return (
-              <MenuItem
-                key={i}
-                value={value}
-              >
+              <MenuItem key={i} value={value}>
                 {value}
               </MenuItem>
-            )
-          })
-        }
+            );
+          })}
       </Select>
     </FormControl>
-  )
+  );
 }
 
-export default Dropdown
+export default Dropdown;
