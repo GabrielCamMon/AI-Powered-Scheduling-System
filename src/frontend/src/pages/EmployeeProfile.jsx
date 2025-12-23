@@ -23,8 +23,10 @@ import AccountCircleIcon from "@mui/icons-material/AccountCircle";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
 import { useState } from "react";
+import FilterBtn from "../components/FilterBtn";
+import ScheduleRow from "../components/ScheduleRow";
 
-const ProfileEmployee = () => {
+const ProfileEmployee = ({language, setLanguage}) => {
   const user = {
     name: "Peter Dahl",
     pronouns: "(he/him)",
@@ -46,50 +48,50 @@ const ProfileEmployee = () => {
 
   const handleNextWeek = () => {};
 
-  const weeks = [
+  const employee = [
     {
       weekNumber: "1",
       shifts: [
         {
           type: "Shift 1",
           time: "17:00-22:00",
-          color: "#FFB100",
+          color: "#00CCFF",
           day: "Mon 1",
         },
         {
           type: "Shift 2",
           time: "11:00-17:00",
-          color: "#CCCCCC",
+          color: "#00CCFF",
           day: "Tue 2",
         },
         {
           type: "Shift 1",
           time: "17:00-22:00",
-          color: "#FFB100",
+          color: "#00CCFF",
           day: "Wed 3",
         },
         {
           type: "Unavailable",
           time: "All day",
-          color: "#006C68",
+          color: "#CCCCCC",
           day: "Thu 4",
         },
         {
           type: "Shift 2",
           time: "11:00-17:00",
-          color: "#CCCCCC",
+          color: "#00CCFF",
           day: "Fri 5",
         },
         {
           type: "Unavailable",
           time: "All day",
-          color: "#006C68",
+          color: "#CCCCCC",
           day: "Sat 6",
         },
         {
           type: "Shift 1",
           time: "17:00-22:00",
-          color: "#FFB100",
+          color: "#00CCFF",
           day: "Sun 7",
         },
       ],
@@ -100,43 +102,43 @@ const ProfileEmployee = () => {
         {
           type: "Unavailable",
           time: "All day",
-          color: "#006C68",
+          color: "#CCCCCC",
           day: "Mon 1",
         },
         {
           type: "Shift 1",
           time: "15:00-22:00",
-          color: "#FFB100",
+          color: "#00CCFF",
           day: "Tue 2",
         },
         {
           type: "Shift 2",
           time: "09:00-17:00",
-          color: "#CCCCCC",
+          color: "#00CCFF",
           day: "Wed 3",
         },
         {
           type: "Shift 1",
           time: "17:00-22:00",
-          color: "#FFB100",
+          color: "#00CCFF",
           day: "Thu 4",
         },
         {
           type: "Shift 2",
           time: "11:00-17:00",
-          color: "#CCCCCC",
+          color: "#00CCFF",
           day: "Fri 5",
         },
         {
           type: "Unavailable",
           time: "All day",
-          color: "#006C68",
+          color: "#CCCCCC",
           day: "Sat 6",
         },
         {
           type: "Shift 1",
           time: "17:00-22:00",
-          color: "#FFB100",
+          color: "#00CCFF",
           day: "Sun 7",
         },
       ],
@@ -200,27 +202,27 @@ const ProfileEmployee = () => {
                   color="primary"
                   sx={{ textTransform: "none", px: 3 }}
                 >
-                  Edit
+                  {language.edit}
                 </Button>
               </Grid>
 
               <Grid item xs={11} sm={5}>
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  Phone:{" "}
+                  {language.phone}:{" "}
                   <Box component="span" fontWeight={300}>
                     {user.phone}
                   </Box>
                 </Typography>
 
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  Email:
+                  {language.email}:
                   <Box component="span" fontWeight={300}>
                     {" "}
                     {user.email}
                   </Box>
                 </Typography>
                 <Typography variant="body1" fontWeight={500}>
-                  Address:
+                  {language.address}:
                   <Box component="span" fontWeight={300}>
                     {" "}
                     {user.address}
@@ -230,14 +232,14 @@ const ProfileEmployee = () => {
 
               <Grid item xs={11} sm={5}>
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  Date of birth:
+                  {language.date_of_birth}:
                   <Box component="span" fontWeight={300}>
                     {" "}
                     {user.dob}
                   </Box>
                 </Typography>
                 <Typography variant="body1" fontWeight={500} sx={{ mb: 0.5 }}>
-                  In case of emergency contact:
+                  {language.emergency_contact}:
                 </Typography>
                 <Typography variant="body1" fontWeight={300}>
                   {user.emergencyContact.name}, {user.emergencyContact.relation}
@@ -256,29 +258,13 @@ const ProfileEmployee = () => {
           mb: 3,
         }}
       >
-        <Box>
-          <FormControl>
-            <Select
-              value={filter}
-              onChange={(e) => setFilter(e.target.value)}
-              displayEmpty
-              sx={{
-                backgroundColor: "transparent",
-                border: "none",
-                boxShadow: "none",
-                "& .MuiOutlinedInput-notchedOutline": { border: 0 },
-              }}
-              renderValue={(selected) => (selected ? selected : "Filter")}
-            >
-              <MenuItem value="">
-                <em>All</em>
-              </MenuItem>
-              <MenuItem value="Shift 1">Shift 1</MenuItem>
-              <MenuItem value="Shift 2">Shift 2</MenuItem>
-              <MenuItem value="Unavailable">Unavailable</MenuItem>
-            </Select>
-          </FormControl>
-        </Box>
+        <FilterBtn
+              ml={1}
+              state={filter}
+              setState={setFilter}
+              alias={language.all}
+              values={["hej"]}
+            />
         <Box>
           <IconButton onClick={handlePreviousWeek}>
             <ArrowBackIosIcon />
@@ -290,12 +276,12 @@ const ProfileEmployee = () => {
       </Box>
       <Divider sx={{ my: 2 }} />
 
-      {weeks.map((week) => (
+      {employee.map((week) => (
         <TableContainer key={week.weekNumber} sx={{ mt: 3 }}>
           <Table>
             <TableHead>
               <TableRow>
-                <TableCell>Week {week.weekNumber}</TableCell>
+                <TableCell>{language.week + " " + week.weekNumber}</TableCell>
                 {week.shifts.map((shift, i) => (
                   <TableCell key={i}>{shift.day}</TableCell>
                 ))}
@@ -312,28 +298,9 @@ const ProfileEmployee = () => {
                     paddingY: 5,
                   }}
                 ></TableCell>
-                {week.shifts.map((shift, i) => (
-                  <TableCell key={i} sx={{ padding: 0, margin: 0 }}>
-                    <Chip
-                      label={
-                        <>
-                          <div>{shift.type}</div>
-                          <div style={{ color: "gray" }}>{shift.time}</div>
-                        </>
-                      }
-                      sx={{
-                        height: "auto",
-                        width: "120px",
-                        fontSize: "16px",
-                        backgroundColor: `${shift.color}26`,
-                        border: `2px solid ${shift.color}`,
-                        borderRadius: "8px",
-                        paddingY: 0.5,
-                        margin: 0,
-                      }}
-                    />
-                  </TableCell>
-                ))}
+                <ScheduleRow
+                  employee={week}
+                />
               </TableRow>
             </TableBody>
           </Table>

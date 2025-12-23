@@ -13,7 +13,13 @@ import {
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { useState, useRef, useEffect } from "react";
 
-const Chat = () => {
+/*
+import { GoogleLogin } from "@react-oauth/google";
+import * as JWT_Decode from "jwt-decode";
+import { useGoogleLogin } from "@react-oauth/google";
+*/
+
+const Home = ({ language, setLanguage }) => {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState("");
   const messagesEndRef = useRef(null);
@@ -41,6 +47,12 @@ const Chat = () => {
     }
   }, [messages]);
 
+  /*
+  const login = useGoogleLogin({
+    onSuccess: (tokenResponse) => console.log(tokenResponse)
+  });
+  */
+
   return (
     <Container
       maxWidth="md"
@@ -50,6 +62,24 @@ const Chat = () => {
         flexDirection: "column",
       }}
     >
+      {/* 
+        <GoogleLogin 
+          onSuccess={(credentialResponse) => {
+            let credentialResponseDecoded = JWT_Decode.jwtDecode(credentialResponse.credential);
+            console.log(credentialResponseDecoded);
+          }}
+          onError={() => {
+            console.log("Login failed mannen");
+          }}
+        />
+          
+        <div
+          onClick={() => login()}
+        >
+          {language.log_in}
+        </div>
+       */}
+
       <Box
         sx={{
           gap: 1,
@@ -77,7 +107,7 @@ const Chat = () => {
           }}
         >
           <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-            Onboarding
+            Skip this page for now
           </Typography>
           <List>
             {messages.map((msg, index) => (
@@ -151,7 +181,7 @@ const Chat = () => {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && handleSend()}
-              placeholder="Message AI"
+              placeholder={language.message_ai}
               sx={{
                 backgroundColor: "#f0f0f0",
                 fontSize: "16px",
@@ -181,4 +211,4 @@ const Chat = () => {
   );
 };
 
-export default Chat;
+export default Home;

@@ -1,42 +1,20 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Box,
   Container,
-  Typography,
-  Button,
-  Select,
-  MenuItem,
-  FormControl,
-  IconButton,
   Avatar,
   List,
-  ListItem,
-  ListItemAvatar,
-  ListItemText,
+  Typography,
 } from "@mui/material";
-import ArrowUpwardIcon from "@mui/icons-material/ArrowUpward";
-import ArrowDownwardIcon from "@mui/icons-material/ArrowDownward";
-import PersonIcon from "@mui/icons-material/Person";
 import { styled } from "@mui/material/styles";
-
-const employees = [
-  {
-    id: 1,
-    name: "Irma Torres",
-    pronouns: "she/her",
-    status: "In-store, The Store",
-    location: "Stockholm, Sverige",
-    avatarUrl: "",
-  },
-  {
-    id: 2,
-    name: "John Doe",
-    pronouns: "he/him",
-    status: "Remote",
-    location: "London, UK",
-    avatarUrl: "",
-  },
-];
+import TopicComponent from "../components/TopicComponent";
+import SortingBtn from "../components/SortingBtn";
+import FilterBtn from "../components/FilterBtn";
+import EmployeeCounter from "../components/EmployeeCounter";
+import EmployeeRow from "../components/EmployeeRow";
+import { applyFilterEmployee, getFilterTypesEmployee, sortByName } from "../utills/utils";
+import RedirectButton from "../routers/RedirectButton";
+import { getEmployeesByEmployerId } from "../utills/utils";
 
 const StyledAvatar = styled(Avatar)(() => ({
   width: 97,
@@ -45,20 +23,56 @@ const StyledAvatar = styled(Avatar)(() => ({
   marginRight: 16,
 }));
 
-const Employees = () => {
-  const [filterName, setFilterName] = useState("");
+const Employees = ({ language, setLanguage }) => {
   const [filterLocation, setFilterLocation] = useState("");
   const [filterTitle, setFilterTitle] = useState("");
   const [filterAvailability, setFilterAvailability] = useState("");
   const [sortAsc, setSortAsc] = useState(true);
+  const [employees, setEmployees] = useState([]);
 
-  const totalEmployees = 54;
-  const filteredEmployeesCount = employees.length;
+  useEffect(() => {
+    const fetchEmployees = () => {
+      getEmployeesByEmployerId("EM1").then((res) => {
+        const employeeData = res.data.map((employee) => ({
+          id: employee.employee_id,
+          name: employee.name,
+          pronouns: "they/them", // Default value as pronouns are not provided in the data
+          status: employee.role,
+          location: employee.location || "Unknown", // Default value if location is not available
+          title: employee.role,
+          avatarUrl: "", // Placeholder for avatar URL
+          availability: employee.weekly_availability[0]?.type || "Unknown", // Assuming weekly_availability is an array
+        }));
+        setEmployees(employeeData);
+      });
+    };
 
-  const handleSortClick = () => {
-    setSortAsc((prev) => !prev);
-    console.log("Sorting by name", sortAsc ? "ascending" : "descending");
+    fetchEmployees(); // Initial fetch
+
+    const intervalId = setInterval(fetchEmployees, 10000); // Poll every 10 seconds
+
+    return () => clearInterval(intervalId); // Clean up on unmount
+  }, []);
+
+  let filterValues = {
+    location: getFilterTypesEmployee(employees, "location"),
+    title: getFilterTypesEmployee(employees, "title"),
+    availability: getFilterTypesEmployee(employees, "availability"),
   };
+
+  let filteredEmployeeList = applyFilterEmployee(employees, {
+    location: filterLocation,
+    title: filterTitle,
+    availability: filterAvailability,
+  });
+
+  const totalEmployees = employees.length;
+  const filteredEmployeesCount = filteredEmployeeList.length;
+
+  let alphabeticalList = sortByName(filteredEmployeeList);
+  if (!sortAsc) {
+    alphabeticalList = alphabeticalList.reverse();
+  }
 
   return (
     <Container maxWidth="lg">
@@ -70,28 +84,14 @@ const Employees = () => {
             alignItems: "center",
           }}
         >
-          <Box>
-            <Typography variant="h5" gutterBottom sx={{ fontWeight: "bold" }}>
-              Manage your employees
-            </Typography>
-            <Typography
-              variant="subtitle1"
-              gutterBottom
-              sx={{ color: "#666", mt: "-8px" }}
-            >
-              Let me know if you need any help
-            </Typography>
-          </Box>
-          <Box>
-            <Button
-              variant="contained"
-              color="primary"
-              onClick={() => console.log("Add Employee clicked")}
-              sx={{ textTransform: "none", mr: 1 }}
-            >
-              Add Employee
-            </Button>
-          </Box>
+          <TopicComponent
+            topic={language.manage_your_employees}
+            subtopic={language.let_me_know_for_help}
+          />
+          <RedirectButton
+            to="/employees/addemployees"
+            text={language.add_employee}
+          />
         </Box>
         <Box
           sx={{
@@ -103,171 +103,63 @@ const Employees = () => {
           }}
         >
           {/* Sort Button */}
-
-          <IconButton
-            onClick={handleSortClick}
-            sx={{
-              p: 0,
-              backgroundColor: "transparent",
-              "&:hover": { backgroundColor: "transparent" },
-            }}
-          >
-            <Typography variant="body1" sx={{ mr: 0.5, color: "black" }}>
-              Name
-            </Typography>
-            {sortAsc ? (
-              <ArrowUpwardIcon sx={{ color: "black" }} />
-            ) : (
-              <ArrowDownwardIcon sx={{ color: "black" }} />
-            )}
-          </IconButton>
+          <SortingBtn
+            language={language}
+            sortAsc={sortAsc}
+            setSortAsc={setSortAsc}
+          />
 
           {/* Filter Selects */}
-          <FormControl sx={{ ml: 1 }}>
-            <Select
-              value={filterLocation}
-              onChange={(e) => setFilterLocation(e.target.value)}
-              displayEmpty
-              sx={{
-                backgroundColor: "transparent",
-                border: "none",
-                "& .MuiOutlinedInput-notchedOutline": { border: 0 },
-                "&:hover .MuiOutlinedInput-notchedOutline": { border: 0 },
-              }}
-              inputProps={{ "aria-label": "Location" }}
-            >
-              <MenuItem value="">
-                <em>Location</em>
-              </MenuItem>
-              <MenuItem value="New York">New York</MenuItem>
-              <MenuItem value="London">London</MenuItem>
-              <MenuItem value="Tokyo">Tokyo</MenuItem>
-            </Select>
-          </FormControl>
+          <FilterBtn
+            ml={1}
+            state={filterLocation}
+            setState={setFilterLocation}
+            alias={language.location}
+            values={filterValues.location}
+          />
 
-          <FormControl sx={{ ml: 0.5 }}>
-            <Select
-              value={filterTitle}
-              onChange={(e) => setFilterTitle(e.target.value)}
-              displayEmpty
-              sx={{
-                backgroundColor: "transparent",
-                border: "none",
-                "& .MuiOutlinedInput-notchedOutline": { border: 0 },
-                "&:hover .MuiOutlinedInput-notchedOutline": { border: 0 },
-              }}
-              inputProps={{ "aria-label": "Title" }}
-            >
-              <MenuItem value="">
-                <em>Title</em>
-              </MenuItem>
-              <MenuItem value="Engineer">Engineer</MenuItem>
-              <MenuItem value="Manager">Manager</MenuItem>
-              <MenuItem value="Designer">Designer</MenuItem>
-            </Select>
-          </FormControl>
+          <FilterBtn
+            ml={0.5}
+            state={filterTitle}
+            setState={setFilterTitle}
+            alias={language.title}
+            values={filterValues.title}
+          />
 
-          <FormControl sx={{ ml: 0.5 }}>
-            <Select
-              value={filterAvailability}
-              onChange={(e) => setFilterAvailability(e.target.value)}
-              displayEmpty
-              sx={{
-                backgroundColor: "transparent",
-                border: "none",
-                "& .MuiOutlinedInput-notchedOutline": { border: 0 },
-                "&:hover .MuiOutlinedInput-notchedOutline": { border: 0 },
-              }}
-              inputProps={{ "aria-label": "Availability" }}
-            >
-              <MenuItem value="">
-                <em>Availability</em>
-              </MenuItem>
-              <MenuItem value="Full-time">Full-time</MenuItem>
-              <MenuItem value="Part-time">Part-time</MenuItem>
-              <MenuItem value="Freelance">Freelance</MenuItem>
-            </Select>
-          </FormControl>
+          <FilterBtn
+            ml={0.5}
+            state={filterAvailability}
+            setState={setFilterAvailability}
+            alias={language.availability}
+            values={filterValues.availability}
+          />
 
-          <Typography
-            variant="body2"
-            sx={{
-              color: "#999",
-              ml: "auto",
-              whiteSpace: "nowrap",
-            }}
-          >
-            {filteredEmployeesCount} / {totalEmployees} employees
-          </Typography>
+          {/* Employee counter */}
+          <EmployeeCounter
+            filteredEmployeesCount={filteredEmployeesCount}
+            totalEmployees={totalEmployees}
+            language={language}
+          />
         </Box>
 
-        <List>
-          {employees.map((employee) => (
-            <ListItem
-              key={employee.id}
-              sx={{
-                backgroundColor: "#F2F2F2",
-                mb: 1,
-                borderRadius: "8px",
-                display: "flex",
-                justifyContent: "space-between",
-                padding: 1,
-              }}
-            >
-              <Box sx={{ display: "flex", alignItems: "center" }}>
-                <ListItemAvatar>
-                  <StyledAvatar src={employee.avatarUrl} alt={employee.name}>
-                    <PersonIcon />
-                  </StyledAvatar>
-                </ListItemAvatar>
-                <ListItemText
-                  primary={
-                    <Box>
-                      <Typography
-                        variant="body1"
-                        sx={{ fontWeight: "bold", mb: 0.5 }}
-                      >
-                        {employee.name}{" "}
-                        <Typography
-                          component="span"
-                          variant="body2"
-                          sx={{ color: "#666666" }}
-                        >
-                          ({employee.pronouns})
-                        </Typography>
-                      </Typography>
-                      <Typography
-                        variant="body2"
-                        sx={{ color: "#666666", mb: 0.5 }}
-                      >
-                        {employee.status}
-                      </Typography>
-                      <Typography variant="body2" sx={{ color: "#666666" }}>
-                        {employee.location}
-                      </Typography>
-                    </Box>
-                  }
+        {alphabeticalList.length === 0 ? (
+          <Typography variant="h6" align="center" sx={{ mt: 4 }}>
+            No employees found, ask the chat to add employees
+          </Typography>
+        ) : (
+          <List>
+            {alphabeticalList.map((employee, i) => {
+              return (
+                <EmployeeRow
+                  key={i}
+                  employee={employee}
+                  language={language}
+                  StyledAvatar={StyledAvatar}
                 />
-              </Box>
-              <Box>
-                <Button
-                  variant="contained"
-                  sx={{
-                    backgroundColor: "#F594B4",
-                    color: "black",
-                    textTransform: "none",
-                    "&:hover": {
-                      backgroundColor: "#f582a0",
-                    },
-                    mr: 2,
-                  }}
-                >
-                  Profile
-                </Button>
-              </Box>
-            </ListItem>
-          ))}
-        </List>
+              );
+            })}
+          </List>
+        )}
       </Box>
     </Container>
   );
